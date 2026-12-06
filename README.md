@@ -92,8 +92,8 @@ Tests: `.\.venv\Scripts\python.exe -m pytest -n 6` and, in `frontend\`, `pnpm ve
 1. **The dashboard:** drag cards in edit mode, switch light and dark, and open a card's settings.
 2. **Agents:** the live board of (made-up) sessions. Open a run to see its tree of sub-agents and background work.
    Find a "Needs you" item, snooze it, and press "Seen" on a failed run.
-3. **Launches:** open a saved job. In the real app, starting it needs a Windows Hello approval that shows exactly
-   what will run; the demo shows the approval step without a real launch.
+3. **Launches:** press "Saved jobs", pick one and press "Review the job". That screen is exactly what Windows Hello
+   is asked to approve in the real app; in the demo nothing starts.
 4. **Loops:** open a loop to see its candidates, the frozen grader's scores, the gates a version must pass, and the
    lineage and timeline of what was kept and why.
 5. **Privacy levels:** switch the privacy setting and watch names and details fold into counts.
