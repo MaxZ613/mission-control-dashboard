@@ -1,0 +1,28 @@
+.screen {
+  min-height: calc(100vh - var(--titlebar-h, 0px)); /* below the custom title bar in Tauri */
+  display: grid;
+  place-items: center;
+  padding: var(--page-pad);
+  box-sizing: border-box;
+}
+
+.card {
+  max-width: 520px;
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+
+.message {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-body);
+  overflow-wrap: anywhere;
+}

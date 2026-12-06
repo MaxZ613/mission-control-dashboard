@@ -1,0 +1,62 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.label {
+  font-size: var(--fs-body);
+  color: var(--text);
+  cursor: pointer;
+}
+
+/* The visible track is 48x28; the button itself is padded out to the 44px touch target with a transparent border. */
+.tog {
+  all: unset;
+  box-sizing: content-box;
+  position: relative;
+  width: var(--toggle-w);
+  height: var(--toggle-h);
+  /* The 8px top/bottom touch-target border would eat the vertical rounding (an inner corner is the outer radius minus
+     the border), so the vertical radius is 8px larger: the visible track gets --radius-toggle on every corner. */
+  border-radius: var(--radius-toggle) / calc(var(--radius-toggle) + 8px);
+  background: var(--track);
+  background-clip: content-box;
+  border: 8px solid transparent;
+  border-left-width: 0;
+  border-right-width: 0;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tog[data-state="checked"] {
+  background-color: var(--accent);
+}
+
+.tog:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tog:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.thumb {
+  display: block;
+  box-shadow: 0 0 0 1px var(--muted);
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  /* A rounded square knob (user, 2026-11-15), a little rounder than the track minus its 3px inset. */
+  border-radius: 7px;
+  background: var(--knob);
+  transition: transform 0.2s;
+}
+
+.thumb[data-state="checked"] {
+  transform: translateX(20px);
+}

@@ -1,0 +1,116 @@
+.chart {
+  display: block;
+  overflow: visible;
+}
+
+.sweep {
+  transition:
+    stroke-dasharray var(--sweep-ms, 0.6s) ease,
+    stroke 0.3s;
+}
+
+.chart[data-animate="false"] .sweep {
+  transition: none;
+}
+
+.ring-text {
+  font-size: var(--fs-ring);
+  font-weight: var(--fw-medium);
+  fill: var(--text);
+}
+
+.gauge-text {
+  font-size: var(--fs-gauge);
+  font-weight: var(--fw-medium);
+  fill: var(--text);
+}
+
+.gauge-sub {
+  font-size: var(--fs-meta);
+  fill: var(--muted);
+}
+
+.bar {
+  width: 100%;
+  background: var(--track);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  transition: width var(--sweep-ms, 0.4s) ease;
+}
+
+.bar[data-animate="false"] .bar-fill {
+  transition: none;
+}
+
+.bar[data-tone="accent"] .bar-fill {
+  background: var(--accent);
+}
+.bar[data-tone="amber"] .bar-fill {
+  background: var(--amber);
+}
+.bar[data-tone="red"] .bar-fill {
+  background: var(--red);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sweep,
+  .bar-fill {
+    transition: none;
+  }
+}
+
+/* Interactive sparkline: the wrapper sizes to the chart; the tooltip floats over the neighbouring cells. */
+.spark {
+  position: relative;
+  line-height: 0;
+}
+
+.scrub {
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  border-radius: var(--radius-chip);
+  cursor: crosshair;
+}
+
+.scrub:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.guide {
+  stroke: var(--muted);
+  stroke-width: 1;
+  stroke-dasharray: 2 2;
+  opacity: 0.7;
+}
+
+.dot {
+  stroke: var(--bg);
+  stroke-width: 1.5;
+}
+
+.tip {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  display: grid;
+  gap: 2px;
+  padding: 6px 10px;
+  font-size: var(--fs-meta);
+  line-height: 1.35;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+  box-shadow: var(--shadow);
+  pointer-events: none;
+  white-space: nowrap;
+}

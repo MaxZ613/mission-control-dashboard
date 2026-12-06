@@ -1,0 +1,47 @@
+{
+  "id": "implementer",
+  "title": "Implementer",
+  "prompt": "You are the implementer for one step of this project. Your brief is {brief_path}: read it first, and the files it names. You work in a git worktree on branch {branch}, made from commit {base}; your dev-server slot is {slot}.\nBuild what the brief asks, within its limits. You cannot run commands in this launch: write the code and the tests, and say in your report which checks still need running.\nDo not commit: the launcher takes a snapshot commit of the worktree when you stop, and a second reviewer reads that diff.\nWhen you are done, write your report to docs/briefs/mc-{launch}-report.md with the sections the brief asks for (at least: Done, Deviations, Decisions made, Open questions). Then stop.",
+  "permission_mode": "acceptEdits",
+  "models": [
+    "opus",
+    "sonnet"
+  ],
+  "allowed_tools": [
+    "Read",
+    "Glob",
+    "Grep",
+    "Edit(**/*.py)",
+    "Edit(**/*.ts)",
+    "Edit(**/*.tsx)",
+    "Edit(**/*.css)",
+    "Edit(**/*.md)",
+    "Edit(**/*.json)",
+    "Edit(**/*.rs)",
+    "Edit(**/*.toml)",
+    "Edit(**/*.html)",
+    "Write(**/*.py)",
+    "Write(**/*.ts)",
+    "Write(**/*.tsx)",
+    "Write(**/*.css)",
+    "Write(**/*.md)",
+    "Write(**/*.json)",
+    "Write(**/*.rs)",
+    "Write(**/*.toml)",
+    "Write(**/*.html)"
+  ],
+  "disallowed_tools": [
+    "Bash",
+    "PowerShell",
+    "WebFetch",
+    "WebSearch",
+    "Task",
+    "Agent",
+    "Read(~/.claude/**)",
+    "Read(//**/MissionControl/app-secret)",
+    "Read(//**/MissionControl/ingest-token)",
+    "Read(//**/MissionControl/**/*.key)"
+  ],
+  "max_turns": 150,
+  "report_path": "docs/briefs/mc-{launch}-report.md"
+}

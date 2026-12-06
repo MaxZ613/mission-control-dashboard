@@ -1,0 +1,142 @@
+/* Edit mode's own look (stage 2, G2): tokens only. */
+
+.handles {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: -6px -6px -6px 0;
+}
+
+.grip,
+.remove {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-chip);
+  color: var(--muted);
+  border: 1px solid var(--card-border);
+  background: var(--card);
+}
+
+.grip {
+  cursor: grab;
+  touch-action: none;
+}
+
+.grip:hover,
+.remove:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.remove {
+  cursor: pointer;
+}
+
+.grip:focus-visible,
+.remove:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* Picked up with the keyboard. */
+.grip[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* ---------- the edit bar ---------- */
+
+.bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sep {
+  width: 1px;
+  align-self: stretch;
+  background: var(--card-border);
+  margin: 4px 2px;
+}
+
+.badge {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.error {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--red);
+}
+
+.notice {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.toast {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+  padding: 4px 6px 4px 12px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  background: var(--card);
+}
+
+/* ---------- the confirmation dialog ---------- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 40;
+}
+
+.dialog {
+  position: fixed;
+  z-index: 41;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(440px, calc(100vw - 32px));
+  box-sizing: border-box;
+  display: grid;
+  gap: 14px;
+  padding: 22px 24px;
+  color: var(--text);
+  background: linear-gradient(var(--card), var(--card)), var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.dialogTitle {
+  margin: 0;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+}
+
+.dialogText {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-body);
+}
+
+.dialogButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

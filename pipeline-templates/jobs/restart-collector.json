@@ -1,0 +1,10 @@
+{
+  "id": "restart-collector",
+  "kind": "job",
+  "title": "Restart the collector",
+  "about": "Stops the collector and lets its logon task start it again; running agents keep going and are picked up again.",
+  "env": "real",
+  "special": "collector-restart",
+  "params": {},
+  "commands": []
+}

@@ -1,0 +1,99 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "./theme/tokens.css";
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+/* The page's scrollbar never appears or disappears: the grid measures its width once and must not jump when it does. */
+html {
+  font-size: var(--fs-base);
+  color-scheme: dark;
+  scrollbar-gutter: stable;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: var(--glow);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+/*
+ * wi-h1: native dropdowns. Every select in the app gives itself a see-through fill (var(--card) or var(--hover)) and a
+ * pale var(--text). A native select's open list is drawn in a separate popup that can't show the page through it, so it
+ * painted that see-through fill over white, and the options, which inherit the pale colour and have no fill of their
+ * own, were near-invisible. Here each option gets a solid fill and the theme's text colour (a select's own rule never
+ * styles its options, so this applies everywhere), and every select names its colour scheme for the popup's frame and
+ * scrollbar. A select with no rule of its own also gets a solid fill.
+ *
+ * Second review: the open list's frame takes the select's own background-color, so that must be solid too. The app's
+ * selects (their local rules) layer their see-through token as an image over a solid --select-ground colour: the
+ * theme's solid surface (var(--bg) in dark, where --card is see-through; var(--card), solid white, in light). The closed
+ * select looks as before, and the popup only ever sees a solid colour.
+ */
+:root {
+  --select-ground: var(--bg);
+}
+
+html[data-theme="light"] {
+  --select-ground: var(--card);
+}
+
+select {
+  color-scheme: dark;
+  color: var(--text);
+  background-color: var(--select-ground);
+}
+
+select option,
+select optgroup {
+  color: var(--text);
+  background-color: var(--select-ground);
+}
+
+select option:disabled {
+  color: var(--muted);
+}
+
+html[data-theme="light"] select {
+  color-scheme: light;
+}
+
+/* Every number is mono with tabular figures, so columns of values do not jitter. */
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

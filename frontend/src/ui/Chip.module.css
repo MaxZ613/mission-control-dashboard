@@ -1,0 +1,21 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-medium);
+  color: var(--chip-text);
+  background: var(--chip);
+  border-radius: var(--radius-chip);
+  padding: 3px 8px;
+}
+
+.chip[data-tone="green"] {
+  /* The text is the token pulled toward --text, so it keeps 4.5:1 on its own tint in both themes (axe). */
+  color: color-mix(in srgb, var(--green) 65%, var(--text));
+  background: color-mix(in srgb, var(--green) 14%, transparent);
+}
+
+.chip[data-tone="red"] {
+  color: color-mix(in srgb, var(--red) 65%, var(--text));
+  background: color-mix(in srgb, var(--red) 14%, transparent);
+}

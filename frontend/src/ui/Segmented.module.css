@@ -1,0 +1,67 @@
+.seg-group {
+  position: relative;
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--track);
+  border-radius: calc(var(--radius-seg) + 4px);
+}
+
+.seg {
+  position: relative;
+  z-index: 1;
+  font: inherit;
+  font-size: var(--fs-button);
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-seg);
+  padding: 8px 14px;
+  min-height: var(--seg-height);
+  min-width: var(--target);
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.seg:hover:not(:disabled) {
+  color: var(--text);
+}
+
+.seg[data-state="on"] {
+  color: var(--text);
+}
+
+/* The one highlight that slides to the chosen segment (Segmented.tsx measures and positions it). */
+.indicator {
+  position: absolute;
+  left: 0;
+  pointer-events: none;
+  box-sizing: border-box;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-seg);
+}
+
+.seg-group[data-disabled] .indicator {
+  opacity: 0.5;
+}
+
+/* High contrast drops backgrounds and shadows: the chosen segment keeps a visible border without the indicator. */
+@media (forced-colors: active) {
+  .seg[data-state="on"] {
+    border-color: Highlight;
+    forced-color-adjust: none;
+    color: HighlightText;
+    background: Highlight;
+  }
+
+  .indicator {
+    display: none;
+  }
+}
+
+.seg:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

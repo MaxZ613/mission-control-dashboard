@@ -1,0 +1,16 @@
+{
+  "name": "toy-arithmetic",
+  "goal": "Answer small arithmetic questions correctly",
+  "item_noun": "question",
+  "primary": "accuracy",
+  "direction": "max",
+  "baseline": "initial",
+  "splits": {"train": 6, "dev": 4, "holdout": 12},
+  "rung": "5A",
+  "budgets": {"iterations": 10, "plateau": 4, "cost_cap_usd": 8, "max_file_lines": 400, "max_total_lines": 1500,
+              "max_patch_lines": 40, "fixed_margin": 0.02, "max_files": 200},
+  "models": {"proposer": "sonnet", "eval": "haiku"},
+  "best_of": 1,
+  "default_repeats": 2,
+  "runs_candidate_code": false
+}

@@ -1,0 +1,496 @@
+/* Shared by the three agents widgets. Tokens only. */
+
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.group + .group {
+  border-top: 1px solid var(--card-border);
+  padding-top: 4px;
+  margin-top: 4px;
+}
+
+.run {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: var(--fs-body);
+}
+
+.child {
+  padding-left: 22px;
+}
+
+.child .who > span:first-child::before {
+  content: "↳ ";
+  color: var(--muted);
+}
+
+.who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.who > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sub {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.num {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: var(--fw-semibold);
+  color: var(--accent);
+  background: var(--track);
+  flex: none;
+}
+
+.icon[data-kind="antigravity"] {
+  color: var(--accent2);
+}
+
+/* A3d: the enterprise install (Claude-3p): Claude's initial, ringed */
+.icon[data-kind="claude-code-3p"] {
+  box-shadow: inset 0 0 0 1.5px currentColor;
+}
+
+.empty {
+  margin: auto 0;
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.note {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--amber);
+}
+
+.counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.counts dt {
+  display: inline;
+}
+
+.counts dd {
+  display: inline;
+  margin: 0 0 0 6px;
+  color: var(--text);
+  font-weight: var(--fw-medium);
+}
+
+/* usage */
+.kind {
+  display: grid;
+  gap: 8px;
+}
+
+.kind + .kind {
+  border-top: 1px solid var(--card-border);
+  padding-top: 10px;
+}
+
+.kindHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: var(--fw-medium);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+}
+
+.stats dt {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.stats dd {
+  margin: 2px 0 0;
+  font-size: 16px;
+  font-weight: var(--fw-medium);
+}
+
+.cost {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.cost .mono {
+  color: var(--text);
+}
+
+.attention {
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+}
+
+@media (max-width: 720px) {
+  .run {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .run > .num:not(.keep) {
+    display: none;
+  }
+
+  .run.attention {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+  }
+}
+
+/* A3b: names */
+.title {
+  font-weight: var(--fw-medium);
+}
+
+.rename {
+  all: unset;
+  cursor: pointer;
+  border-radius: var(--radius-chip);
+  text-decoration: underline dotted var(--muted);
+  text-underline-offset: 3px;
+}
+
+.rename:hover {
+  color: var(--accent);
+}
+
+.rename:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* the inline name box (widgets and Settings) */
+.renameBox {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.renameInput {
+  min-width: 0;
+  width: 14ch;
+  flex: 1 1 10ch;
+  padding: 2px 6px;
+  font: inherit;
+  color: var(--text);
+  background: var(--hover);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+}
+
+.renameInput:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.renameInput[aria-invalid="true"] {
+  border-color: var(--red);
+}
+
+.renameError {
+  flex-basis: 100%;
+  font-size: var(--fs-secondary);
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* A3b: the stale runs, behind one line */
+.older {
+  display: grid;
+  gap: 2px;
+}
+
+.olderToggle {
+  all: unset;
+  cursor: pointer;
+  justify-self: start;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.olderToggle:hover {
+  color: var(--text);
+}
+
+.olderToggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-chip);
+}
+
+.stale {
+  /* (B6a fix round) was opacity 0.6, which failed axe color-contrast (light theme): the older runs sit in their own folded list, muted by their idle pills */
+  opacity: 1;
+}
+
+/* A4: the run(s) a clicked notification was about, and the note when none of them waits any more */
+.highlight {
+  background: var(--chip);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  border-radius: var(--radius-toggle);
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.alertNote {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+/* A3c: the empty attention card's one line, centred both ways in the space the grid gives the card */
+.allClear {
+  flex: 1;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+/* B5 + B6a: a row's controls ("Open in Claude"; on the Agents page also "Run details"), always the last column, so the
+   numbers of every row line up whether or not a row has a control. */
+.run[data-actions] {
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto auto;
+}
+
+.actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  min-width: 32px;
+}
+
+.details {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-toggle);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.details:hover,
+.details[aria-expanded="true"] {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.details:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.run[data-selected] {
+  background: var(--hover);
+  border-radius: var(--radius-toggle);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+@media (max-width: 720px) {
+  .run[data-actions] {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+  }
+}
+
+/* HR: "Hidden (N)" beside "older idle", and its list with "Show again" */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 4px 16px;
+}
+
+/* an open fold takes its own row (its tree needs the width) */
+.footer > .older:has(> [aria-expanded="true"]) {
+  flex-basis: 100%;
+}
+
+.hiddenBody {
+  display: grid;
+  gap: 4px;
+}
+
+.hiddenRun {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+  font-size: var(--fs-body);
+}
+
+.showAgain {
+  font: inherit;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+}
+
+.showAgain:disabled {
+  cursor: default;
+  color: var(--muted);
+}
+
+.showAgain:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-chip);
+}
+
+/* 5.2 BG: an idle pill whose run's background work is still going. A ring around the idle dot (the StatusPill's first
+ * child): a dashed blue one for a test run (--bg-tests; blue, not teal, so it never reads as green, and dashed, as the
+ * editor panel's constellation is: ETA fix round), a solid lighter neutral for any other work. The pill's words say the
+ * same, so the ring is never the only sign. */
+.bgOther {
+  --bg-ring: var(--ring-neutral);
+  --bg-ring-style: solid; /* set here too: a custom property inherits, so a nested pill never takes a dashed one */
+}
+
+.bgTests {
+  --bg-ring: var(--bg-tests);
+  --bg-ring-style: dashed;
+}
+
+/* The ring is a round border on a layer over the dot, not an outline: a dashed outline on an 8px circle breaks into a
+ * few uneven dashes with a gap at one side. The test-run ring turns slowly (still under reduced motion, index.css). */
+.bgTests > :first-child,
+.bgOther > :first-child {
+  position: relative;
+}
+
+.bgTests > :first-child::after,
+.bgOther > :first-child::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 2px var(--bg-ring-style, solid) var(--bg-ring);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.bgTests > :first-child::after {
+  animation: bgRingTurn 6s linear infinite;
+}
+
+/* 5.2 TL: a test run within its usual time: the blue ring fills clockwise from the top like a progress circle, as far
+ * as --bg-fill (0 to 1, set by the pill from the estimate, changed at most at the caller's tick), over a faint track.
+ * It is information, so it shows under reduced motion too; it never turns. Same geometry as the dashed ring: a 2px band
+ * 4px outside the 8px dot (a conic fill cut to a ring by a radial mask). Past the usual time the pill takes bgTests. */
+.bgProgress > :first-child {
+  position: relative;
+}
+
+.bgProgress > :first-child::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: conic-gradient(
+    var(--bg-tests) calc(var(--bg-fill, 0) * 1turn),
+    color-mix(in srgb, var(--bg-tests) 28%, transparent) 0
+  );
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 2px));
+}
+
+@keyframes bgRingTurn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 5.2 FE: a Waiting for you pill's background words, the quieter second part ("· tests running · ~12 min left") */
+.bgWords {
+  color: var(--muted);
+}
+
+/* 5.2 FE: an idle session's family line beside its pill ("Waiting on 3 helpers · next result in ~8 min"), in the
+ * muted secondary size; it wraps under the pill on a narrow row */
+.family {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+/* the Idle count's "(1 background)": a part of it, in the muted secondary size */
+.countNote {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  font-family: var(--font-sans);
+}

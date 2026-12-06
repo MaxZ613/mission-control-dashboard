@@ -1,0 +1,99 @@
+/* A column, so a body may take the card's spare height (Weather centres, Markets spreads its rows). */
+.panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* (wi-k: a header too narrow for its title and meta wraps the meta under the title: ui/Card.module.css .header.) */
+.meta {
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meta-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.small-icon {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  margin: -6px -6px -6px 0;
+}
+
+/* The pill is a button only so the tooltip can be reached with the keyboard. */
+.stale {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: help;
+  border-radius: var(--radius-chip);
+}
+
+.note {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--text);
+}
+
+.reason {
+  margin: 4px 0 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.skeleton {
+  display: grid;
+  gap: 10px;
+}
+
+.line,
+.line-short,
+.block {
+  display: block;
+  border-radius: var(--radius-chip);
+  background: var(--track);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+.line {
+  height: 14px;
+  width: 70%;
+}
+
+.line-short {
+  height: 14px;
+  width: 40%;
+}
+
+.block {
+  height: 72px;
+  width: 100%;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.crash {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.crash-title {
+  margin: 0;
+  font-size: var(--fs-body);
+}

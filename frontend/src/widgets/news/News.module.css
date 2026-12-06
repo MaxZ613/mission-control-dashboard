@@ -1,0 +1,124 @@
+/* Tighter than a normal card body: the ticker is one line. The grid's card is two rows tall, and the line sits in the
+   middle of the spare room (auto margins in the Panel's column body). */
+.ticker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: auto 0;
+  min-width: 0;
+}
+
+.chip {
+  flex: none;
+  letter-spacing: 0.06em;
+}
+
+.empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-body);
+}
+
+.marquee,
+.static {
+  flex: 1;
+  min-width: 0;
+}
+
+.marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 24px,
+    black calc(100% - 24px),
+    transparent
+  );
+  mask-image: linear-gradient(to right, transparent, black 24px, black calc(100% - 24px), transparent);
+}
+
+.static {
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll var(--marquee-duration, 60s) linear infinite;
+}
+
+.marquee:hover .track,
+.marquee:focus-within .track {
+  animation-play-state: paused;
+}
+
+.copy {
+  display: flex;
+  flex: none;
+  white-space: nowrap;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.headline {
+  color: var(--text);
+  font-size: var(--fs-body);
+  text-decoration: none;
+}
+
+a.headline:hover {
+  text-decoration: underline;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  margin: 0 18px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+}
+
+/* Held still (focus inside, or the Pause button): no motion, scrollable, so a focused link can be reached. */
+.still {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.still .track {
+  animation: none;
+}
+
+.pause {
+  flex: none;
+  font: inherit;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  background: none;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+.pause:hover {
+  color: var(--text);
+}

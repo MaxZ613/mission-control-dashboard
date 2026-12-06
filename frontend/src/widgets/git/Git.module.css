@@ -1,0 +1,138 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.project {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.project + .project {
+  padding-top: 14px;
+  border-top: 1px solid var(--card-border);
+}
+
+.top,
+.branchline {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.name {
+  min-width: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  overflow-wrap: anywhere;
+}
+
+.branch {
+  min-width: 0;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.arrows {
+  flex: none;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.arrows [data-active="true"] {
+  /* pulled toward --text so it keeps 4.5:1 in the light theme too (axe) */
+  color: color-mix(in srgb, var(--accent) 55%, var(--text));
+}
+
+.muted {
+  flex: none;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-medium);
+  border-radius: var(--radius-chip);
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+/* The text is the token pulled toward --text, so it keeps 4.5:1 on its own tint in both themes (axe), as ui/Chip does. */
+.chip[data-tone="calm"] {
+  color: color-mix(in srgb, var(--green) 60%, var(--text));
+  background: color-mix(in srgb, var(--green) 12%, transparent);
+}
+
+.chip[data-tone="amber"] {
+  color: color-mix(in srgb, var(--amber) 45%, var(--text));
+  background: color-mix(in srgb, var(--amber) 16%, transparent);
+}
+
+.chip[data-tone="red"] {
+  color: color-mix(in srgb, var(--red) 60%, var(--text));
+  background: color-mix(in srgb, var(--red) 14%, transparent);
+}
+
+.line,
+.note {
+  margin: 0;
+  font-size: var(--fs-secondary);
+}
+
+.line {
+  color: var(--text);
+}
+
+.line[data-tone="waiting"] {
+  color: color-mix(in srgb, var(--amber) 45%, var(--text));
+}
+
+.note {
+  color: var(--muted);
+}
+
+.prs {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 10px;
+  display: grid;
+  gap: 2px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.pr {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.number {
+  color: var(--text);
+}
+
+.draft,
+.more {
+  color: var(--muted);
+}
+
+.empty {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--muted);
+}

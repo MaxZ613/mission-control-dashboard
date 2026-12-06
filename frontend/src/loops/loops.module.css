@@ -1,0 +1,1131 @@
+/* Stage 5.1 C6: the loop UI (Loops list, loop page, promotion card, guided setup). Tokens only (plan §4). */
+
+.muted {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+  margin: 0;
+}
+
+.stack {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+/* 5.2 UV (VP+): a part never makes the column wider than the window. A grid item's automatic minimum is its widest
+   content (a chart's width attribute, a long option), which widened the whole Agents page at 360 px; with 0 the chart
+   is measured at the column's width and drawn to fit it. */
+.stack > * {
+  min-width: 0;
+}
+
+.headRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 12px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.rowMain {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.rowGoal {
+  font-weight: var(--fw-medium);
+  overflow-wrap: anywhere;
+}
+
+.rowMeta {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.openButton {
+  justify-self: end;
+}
+
+.empty {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* --- s5-loops-list: one card per loop task ------------------------------------------------------------------------------ */
+
+.tasks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.task {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-seg);
+}
+
+.taskHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.taskTitle {
+  margin: 0;
+  flex: 1 1 16rem;
+  min-width: 0;
+  font-size: var(--fs-panel);
+  font-weight: var(--fw-medium);
+  overflow-wrap: anywhere;
+}
+
+.taskNew {
+  display: grid;
+  gap: 2px;
+  justify-items: end;
+  text-align: right;
+}
+
+.facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 6px 14px;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+  padding-top: 1px;
+}
+
+.facts dd {
+  margin: 0;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 720px) {
+  .facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .facts dd + dt {
+    margin-top: 6px;
+  }
+}
+
+.nowRuns {
+  display: grid;
+  gap: 10px;
+}
+
+/* a run on now: its words on the left, Open and Stop… on the right; the buttons (and Stop's confirming line) wrap
+   under the words when there is no room */
+.nowRun {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nowRun + .nowRun {
+  padding-top: 10px;
+  border-top: 1px solid var(--card-border);
+}
+
+.nowText {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+
+.history {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.historyLine {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 12px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--card-border);
+  font-size: var(--fs-secondary);
+  overflow-wrap: anywhere;
+}
+
+.historyLine:last-child {
+  border-bottom: 0;
+}
+
+/* --- the loop page ------------------------------------------------------------------------------------------------------ */
+
+.back {
+  justify-self: start;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: var(--fs-panel);
+  font-weight: var(--fw-medium);
+}
+
+.pageTitle:focus {
+  outline: none;
+}
+
+.pageTitle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.story {
+  margin: 0;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 6px 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-seg);
+}
+
+.story dt {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+  padding-top: 1px;
+}
+
+.story dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 720px) {
+  .story {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.notice {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: var(--radius-seg);
+  border: 1px solid color-mix(in srgb, var(--amber) 50%, transparent);
+  background: color-mix(in srgb, var(--amber) 10%, transparent);
+}
+
+/* 5.2 LX: an advice pill and its "Suggested next moves" fold, stacked as blocks with a gap (never overlapping) */
+.adviceItem {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+/* 5.2 LX: the A/B pickers' options are longer now ("version 12 · 0.777 check · approved · run 12"): a select may
+   shrink below its longest option instead of widening the page at 360 px */
+.confirm select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.adviceItem > .notice {
+  overflow-wrap: anywhere;
+}
+
+.problem {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}
+
+.subhead {
+  margin: 0 0 6px;
+  font-size: var(--fs-secondary);
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* --- the chart ---------------------------------------------------------------------------------------------------------- */
+
+.chartFigure {
+  margin: 0;
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.chartWrap {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.chartWrap svg,
+.costChart {
+  display: block;
+  overflow: visible;
+}
+
+.band {
+  fill: color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+.baseline {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+/* 5.2 D6: a new dataset version starts here */
+.segment {
+  stroke: var(--text);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  opacity: 0.7;
+}
+
+.practiceLine {
+  fill: none;
+  stroke: var(--accent2);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+}
+
+.unseenLine {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.point {
+  fill: var(--accent);
+  stroke: var(--bg);
+  stroke-width: 1.5;
+  cursor: pointer;
+}
+
+.point[data-tone="worse"] {
+  fill: var(--red);
+}
+
+.point[data-tone="within_noise"] {
+  fill: var(--amber);
+}
+
+.point[data-tone="better"] {
+  fill: var(--green);
+}
+
+/* C9 U-1: a version that did not pass is neutral (a grey square), never green, whatever its numbers */
+.point[data-tone="not_passed"] {
+  fill: var(--muted);
+}
+
+.pointPractice {
+  fill: var(--accent2);
+}
+
+.practiceRing {
+  fill: none;
+  stroke: var(--accent2);
+  stroke-width: 1.5;
+  pointer-events: none;
+}
+
+.point:focus {
+  outline: none;
+}
+
+.point:focus-visible {
+  stroke: var(--text);
+  stroke-width: 2.5;
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 2;
+  width: 240px;
+  padding: 8px 10px;
+  border-radius: var(--radius-chip);
+  border: 1px solid var(--card-border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: var(--fs-secondary);
+  pointer-events: none;
+  box-shadow: var(--shadow);
+}
+
+.legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 0;
+  padding: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.keyUnseen,
+.keyPractice,
+.keyBaseline,
+.keyBand {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 2px solid var(--accent);
+}
+
+.keyPractice {
+  border-top: 2px dashed var(--accent2);
+}
+
+.keyBaseline {
+  border-top: 2px dashed var(--muted);
+}
+
+.keyBand {
+  height: 10px;
+  border: 0;
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+.keyRing {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--accent2);
+  border-radius: 50%;
+}
+
+.keyMark {
+  font-size: 11px;
+  line-height: 1;
+}
+
+.keyBetter {
+  color: var(--green);
+}
+
+.keyWithin {
+  color: var(--amber);
+}
+
+.keyWorse {
+  color: var(--red);
+}
+
+.keyNotPassed {
+  color: var(--muted);
+}
+
+.costBar {
+  fill: color-mix(in srgb, var(--accent2) 60%, transparent);
+}
+
+.costLabel {
+  fill: var(--muted);
+  font-size: 11px;
+}
+
+.costWrap {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.costCaption {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+/* --- 5.2 UV: the trust parts (one fold each: a name and a summary line; the detail opens on purpose) ------------------ */
+
+.trustList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-seg);
+}
+
+.trustPart {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--card-border);
+  min-width: 0;
+}
+
+.trustPart:last-child {
+  border-bottom: 0;
+}
+
+/* the name above its line at every width: a column of names beside long lines would squeeze them at 360 px */
+.trustSummary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 8px;
+  cursor: pointer;
+  list-style: none;
+  padding: 2px 4px;
+  border-radius: var(--radius-chip);
+}
+
+.trustSummary::-webkit-details-marker {
+  display: none;
+}
+
+.trustSummary::before {
+  content: "▸" / ""; /* not read aloud: the details element says open or closed */
+  color: var(--muted);
+  grid-row: 1 / span 2;
+}
+
+.tryFold[open] > .trustSummary::before {
+  content: "▾" / "";
+}
+
+.trustSummary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.trustName {
+  font-weight: var(--fw-medium);
+}
+
+.trustLine {
+  grid-column: 2;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+  overflow-wrap: anywhere;
+}
+
+.trustLine[data-needs-user] {
+  color: var(--text);
+}
+
+.trustBody {
+  display: grid;
+  gap: 10px;
+  padding: 8px 4px 6px 18px;
+  min-width: 0;
+}
+
+.trustBody > * {
+  min-width: 0;
+}
+
+/* a D3/D5 panel inside its fold: no card frame or heading of its own (the fold names it) */
+.partBody {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+/* the detail's lists (weak slices, A/B answers, put-back versions) read at the secondary size, like the text around them */
+.trustBody .list {
+  font-size: var(--fs-secondary);
+}
+
+.sliceList {
+  list-style: disc;
+  margin: 4px 0 0;
+  padding-left: 20px;
+}
+
+/* the A/B pickers: a label beside each picker, the pickers shrinking to the width (long options never widen the page) */
+.abForm {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 6px 10px;
+  align-items: center;
+  max-width: 560px;
+}
+
+.abForm select {
+  min-width: 0;
+  width: 100%;
+}
+
+.abForm > button {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+/* the trade-off chart */
+.tradeoffPoint {
+  fill: var(--accent);
+  stroke: var(--bg);
+  stroke-width: 1.5;
+}
+
+.tradeoffNotPassed {
+  fill: var(--muted);
+}
+
+.liveRing {
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 2;
+}
+
+.tradeoffLabel {
+  fill: var(--muted);
+  font-size: 11px;
+}
+
+/* --- the feed ----------------------------------------------------------------------------------------------------------- */
+
+.feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0;
+  max-height: 420px;
+  overflow: auto;
+}
+
+.feedLine {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--card-border);
+  display: grid;
+  gap: 2px;
+}
+
+.feedLine:last-child {
+  border-bottom: 0;
+}
+
+.feedHead {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+/* 5.2 LX2: a try folded into one line (summary level) that opens to its own lines (detail level) */
+.trySummary {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  justify-content: space-between;
+  cursor: pointer;
+  list-style: none;
+  padding: 2px 4px;
+  border-radius: var(--radius-chip);
+}
+
+.trySummary::-webkit-details-marker {
+  display: none;
+}
+
+/* the open/closed mark (the default marker needs display: list-item, which the flex row replaces) */
+.trySummary::before {
+  content: "▸" / ""; /* not read aloud: the details element says open or closed (review 4) */
+  color: var(--muted);
+  flex: none;
+}
+
+.tryFold[open] > .trySummary::before {
+  content: "▾" / "";
+}
+
+.trySummary > .feedText {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* inset, so the feed's scroll box never cuts the ring */
+.trySummary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.tryLines {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0 0 0 18px;
+  border-left: 2px solid var(--card-border);
+  margin-left: 6px;
+  display: grid;
+}
+
+.feedText[data-kind="crash"] {
+  color: color-mix(in srgb, var(--red) 75%, var(--text));
+}
+
+.feedText[data-kind="turn-down"] {
+  color: color-mix(in srgb, var(--amber) 70%, var(--text));
+}
+
+.feedAt {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+  white-space: nowrap;
+}
+
+.details {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.details summary {
+  cursor: pointer;
+  width: max-content;
+  max-width: 100%;
+  border-radius: var(--radius-chip);
+}
+
+.details summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* D9 P-5: the fold under the story card's short "Smallest visible gain" */
+.gainFold {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.gainFold summary {
+  cursor: pointer;
+  width: max-content;
+  max-width: 100%;
+  border-radius: var(--radius-chip);
+}
+
+.gainFold summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.gainFold p {
+  margin: 4px 0 0;
+}
+
+.kv {
+  margin: 4px 0 0;
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 2px 10px;
+}
+
+.kv dt {
+  color: var(--muted);
+}
+
+.kv dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* --- the promotion card ------------------------------------------------------------------------------------------------- */
+
+.card {
+  display: grid;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-seg);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--chip);
+}
+
+.card[data-status="superseded"] {
+  border-color: var(--card-border);
+  background: none;
+}
+
+/* D9 P-5 (the user, 2026-12-02: the glance fits one screen): in Needs you, a waiting card is two short rows on a wide
+   screen: which loop (with the Details fold at its end), then the one-line question with the choices beside it. An
+   opened Details takes its own full row below. A narrow screen keeps the stacked card. */
+[data-loop-cards] .card > .rowMeta {
+  margin: 0;
+}
+
+[data-loop-cards] .stack {
+  gap: 8px;
+}
+
+@media (min-width: 1000px) {
+  [data-loop-cards] .card[data-status="pending"] {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "meta fold"
+      "question actions"
+      "problem problem";
+    gap: 4px 12px;
+    align-items: center;
+    padding: 8px 14px;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > .rowMeta {
+    grid-area: meta;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > .question {
+    grid-area: question;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > .actions,
+  [data-loop-cards] .card[data-status="pending"] > [role="status"] {
+    grid-area: actions;
+    justify-self: end;
+    margin: 0;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > .actions {
+    gap: 6px;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > .actions button {
+    padding-inline: 12px;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > [role="alert"] {
+    grid-area: problem;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > details {
+    grid-area: fold;
+    justify-self: end;
+  }
+
+  [data-loop-cards] .card[data-status="pending"] > details[open] {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    justify-self: stretch;
+  }
+}
+
+.question {
+  margin: 0;
+  font-weight: var(--fw-medium);
+}
+
+.gateList {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.gateList li[data-passed="false"] {
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}
+
+/* S5 item 2: the changed rules (the harness diff), read-only */
+.patchFold {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+
+.patchNote {
+  margin: 0;
+}
+
+.patch {
+  margin: 0;
+  width: 100%;
+  max-height: 360px;
+  overflow: auto;
+  padding: 6px 8px;
+  border-radius: var(--radius-chip);
+  border: 1px solid var(--card-border);
+  background: var(--bg);
+  color: var(--text);
+  white-space: pre;
+}
+
+.patchLine[data-kind="add"] {
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 12%, transparent);
+}
+
+.patchLine[data-kind="del"] {
+  color: var(--red);
+  background: color-mix(in srgb, var(--red) 12%, transparent);
+}
+
+.patchLine[data-kind="hunk"],
+.patchLine[data-kind="meta"] {
+  color: var(--muted);
+}
+
+.confirm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* --- guided setup ------------------------------------------------------------------------------------------------------- */
+
+.steps {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0 0 12px;
+  padding: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.steps li[aria-current="step"] {
+  color: var(--text);
+  font-weight: var(--fw-medium);
+}
+
+.fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.fieldset legend {
+  padding: 0;
+  margin-bottom: 4px;
+  font-weight: var(--fw-medium);
+}
+
+.choice {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px 10px;
+  align-items: start;
+  padding: 8px 10px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-seg);
+}
+
+.choice input {
+  margin-top: 4px;
+}
+
+.field {
+  display: grid;
+  gap: 4px;
+}
+
+.field label {
+  font-weight: var(--fw-medium);
+}
+
+.field input,
+.field select {
+  justify-self: start;
+  min-height: 36px;
+  min-width: 120px;
+  padding: 4px 8px;
+  font: inherit;
+  color: var(--text);
+  /* wi-h1: the see-through token over a solid ground, so a select's open list never draws its frame over white */
+  background: linear-gradient(var(--card), var(--card)) var(--select-ground);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+}
+
+.field input:focus-visible,
+.field select:focus-visible,
+.choice input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.files {
+  margin: 0;
+  padding-left: 18px;
+  max-height: 180px;
+  overflow: auto;
+  font-size: var(--fs-secondary);
+}
+
+.table {
+  width: 100%;
+  margin-top: 6px;
+  border-collapse: collapse;
+  font-size: var(--fs-secondary);
+}
+
+.table th {
+  text-align: left;
+  font-weight: var(--fw-medium);
+  color: var(--muted);
+  padding: 4px 8px 4px 0;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.table td {
+  padding: 4px 8px 4px 0;
+  border-bottom: 1px solid var(--card-border);
+  color: var(--text);
+}
+
+/* --- 5.2 U1: the version history ---------------------------------------------------------------------------------------- */
+.history {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.history [data-history-count] {
+  font-weight: normal;
+}
+
+/* the live line (summary level): one chip per version, wrapping, an arrow between them */
+.liveLine {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  font-size: var(--fs-secondary);
+}
+
+.liveLine > li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.liveNode,
+.liveBetween {
+  padding: 2px 8px;
+  border-radius: var(--radius-chip);
+  border: 1px solid var(--card-border);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.liveBetween {
+  color: var(--muted);
+  border-style: dashed;
+}
+
+.liveLine > li[data-state="active"] > .liveNode {
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+/* the arrow sits between two chips, outside both */
+.liveLine > li + li::before {
+  content: "→" / "";
+  color: var(--muted);
+  flex: none;
+}
+
+/* the tree (detail level): a flat list; aria-level carries the depth, the indent grows only where a version branches */
+.tree {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+  color: var(--text);
+}
+
+.treeItem {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding-left: 0;
+  border-left: 2px solid transparent;
+}
+
+.treeItem[data-state="active"] {
+  border-left-color: var(--accent);
+  padding-left: 6px;
+}
+
+/* one 12 px step per level, at most MAX_INDENT (5) steps (LoopHistory.tsx) */
+.treeItem[data-indent="1"] {
+  margin-left: 12px;
+}
+.treeItem[data-indent="2"] {
+  margin-left: 24px;
+}
+.treeItem[data-indent="3"] {
+  margin-left: 36px;
+}
+.treeItem[data-indent="4"] {
+  margin-left: 48px;
+}
+.treeItem[data-indent="5"] {
+  margin-left: 60px;
+}
+
+.treeItem > .details > .tree {
+  border-left: 2px solid var(--card-border);
+  padding-left: 10px;
+}
+
+.treeStart {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
+  margin-top: 2px;
+}

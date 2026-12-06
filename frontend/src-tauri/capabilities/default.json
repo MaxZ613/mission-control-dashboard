@@ -1,0 +1,42 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permissions of the main window: core defaults (this includes event listening, for backend-exited, and reading the window state), the custom title bar and fullscreen (minimise, toggle maximise, close, drag, set fullscreen), the three sidecar commands, the two agents signing commands (the key stays in Rust), B5's open_desktop_session (a desktop id in, Rust builds and opens the one claude:// session link: no URL permission), A4's notifications (read and request the permission, show a toast, listen for a click on one: nothing else of the plugin), HC-app's toast_identity (whether this copy's toasts carry the app's own name: no input), B1's three Windows Hello commands (status, enrol, sign for a fixed list of purposes: Rust checks the key against the collector's before any dialog), SS's taskbar dot and window title (set the overlay icon, drawn in code with core:image's default `new`, and set the title: a count, no names), and opening http(s) links in the system browser (the window-state plugin needs no JS permission).",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-close",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-fullscreen",
+    "core:window:allow-set-overlay-icon",
+    "core:window:allow-set-title",
+    "allow-get-api-base",
+    "allow-backend-status",
+    "allow-restart-backend",
+    "allow-sign-request",
+    "allow-verify-response",
+    "allow-open-desktop-session",
+    "allow-toast-identity",
+    "allow-presence-status",
+    "allow-presence-enroll",
+    "allow-presence-sign",
+    "notification:allow-is-permission-granted",
+    "notification:allow-request-permission",
+    "notification:allow-notify",
+    "notification:allow-register-listener",
+    "notification:allow-remove-listener",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [
+        {
+          "url": "https://*"
+        },
+        {
+          "url": "http://*"
+        }
+      ]
+    }
+  ]
+}

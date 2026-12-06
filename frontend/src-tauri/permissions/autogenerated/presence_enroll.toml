@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-presence-enroll"
+description = "Enables the presence_enroll command without any pre-configured scope."
+commands.allow = ["presence_enroll"]
+
+[[permission]]
+identifier = "deny-presence-enroll"
+description = "Denies the presence_enroll command without any pre-configured scope."
+commands.deny = ["presence_enroll"]

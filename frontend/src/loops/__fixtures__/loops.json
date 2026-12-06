@@ -1,0 +1,5059 @@
+{
+ "format": 1,
+ "generated_by": "tools/gen_loop_fixtures.py",
+ "list": [
+  {
+   "active_version": 1,
+   "cost_cap_usd": 8.0,
+   "crashes": 0,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 0,
+   "iterations": 10,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": null,
+   "run_id": "2f1c0a9e-5b7d-4c3a-9e10-000000000c01",
+   "spent_usd": 0.16,
+   "started_at": 1763800000.0,
+   "status": "setting_up",
+   "step": "setting_up",
+   "stop_reason": null,
+   "trying_version": null,
+   "turndowns": 0
+  },
+  {
+   "active_version": 3,
+   "cost_cap_usd": 25.0,
+   "crashes": 0,
+   "goal": "Writes small dashboard steps that pass their hidden tests",
+   "iteration": 5,
+   "iterations": 10,
+   "name": "pipeline",
+   "noun_plural": "tasks",
+   "pending_version": null,
+   "run_id": "7a3e9d10-2c44-4f8b-8d21-000000000c02",
+   "spent_usd": 2.0300000000000002,
+   "started_at": 1763800000.0,
+   "status": "running",
+   "step": "scoring_practice",
+   "stop_reason": null,
+   "trying_version": 8,
+   "turndowns": 3
+  },
+  {
+   "active_version": 1,
+   "cost_cap_usd": 8.0,
+   "crashes": 3,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 3,
+   "iterations": 10,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": null,
+   "run_id": "c4b2a8f0-91d3-4e6a-b7c5-000000000c03",
+   "spent_usd": 0.5980000000000001,
+   "started_at": 1763713600.0,
+   "status": "stopped",
+   "step": "stopped",
+   "stop_reason": "crashes",
+   "trying_version": null,
+   "turndowns": 0
+  },
+  {
+   "active_version": 1,
+   "cost_cap_usd": 15.0,
+   "crashes": 0,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 2,
+   "iterations": 10,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": 3,
+   "run_id": "9d0e7c21-3a5b-4f6e-8c9d-000000000c04",
+   "spent_usd": 2.1460000000000004,
+   "started_at": 1763800000.0,
+   "status": "running",
+   "step": "proposing",
+   "stop_reason": null,
+   "trying_version": null,
+   "turndowns": 0
+  },
+  {
+   "active_version": 3,
+   "cost_cap_usd": 25.0,
+   "crashes": 0,
+   "goal": "Writes small dashboard steps that pass their hidden tests",
+   "iteration": 3,
+   "iterations": 10,
+   "name": "pipeline",
+   "noun_plural": "tasks",
+   "pending_version": 5,
+   "run_id": "e8f7d6c5-b4a3-4291-8f7e-000000000c05",
+   "spent_usd": 1.0680000000000003,
+   "started_at": 1763800000.0,
+   "status": "running",
+   "step": "proposing",
+   "stop_reason": null,
+   "trying_version": null,
+   "turndowns": 0
+  },
+  {
+   "active_version": 2,
+   "cost_cap_usd": 8.0,
+   "crashes": 0,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 3,
+   "iterations": 3,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": null,
+   "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06",
+   "spent_usd": 2.1940000000000004,
+   "started_at": 1763627200.0,
+   "status": "stopped",
+   "step": "stopped",
+   "stop_reason": "iterations",
+   "trying_version": null,
+   "turndowns": 2
+  },
+  {
+   "active_version": 5,
+   "cost_cap_usd": 8.0,
+   "crashes": 0,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 3,
+   "iterations": 4,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": 7,
+   "run_id": "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07",
+   "spent_usd": 1.932,
+   "started_at": 1763800000.0,
+   "status": "running",
+   "step": "proposing",
+   "stop_reason": null,
+   "trying_version": null,
+   "turndowns": 0
+  },
+  {
+   "active_version": 1,
+   "cost_cap_usd": 4.0,
+   "crashes": 0,
+   "goal": "Answers small arithmetic questions correctly",
+   "iteration": 1,
+   "iterations": 10,
+   "name": "arithmetic",
+   "noun_plural": "questions",
+   "pending_version": null,
+   "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c10",
+   "spent_usd": 0.2,
+   "started_at": 1763756800.0,
+   "status": "running",
+   "step": "proposing",
+   "stop_reason": null,
+   "trying_version": null,
+   "turndowns": 0
+  },
+  {
+   "active_version": 1,
+   "cost_cap_usd": 8.0,
+   "crashes": 0,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 3,
+   "iterations": 6,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": null,
+   "run_id": "3b4c5d6e-7f80-4a91-b2c3-000000000c08",
+   "spent_usd": 2.0980000000000003,
+   "started_at": 1763540800.0,
+   "status": "stopped",
+   "step": "stopped",
+   "stop_reason": "plateau",
+   "trying_version": null,
+   "turndowns": 3
+  },
+  {
+   "active_version": 1,
+   "cost_cap_usd": 8.0,
+   "crashes": 0,
+   "goal": "Schedules your day to match your calendar",
+   "iteration": 2,
+   "iterations": 10,
+   "name": "calendar",
+   "noun_plural": "days",
+   "pending_version": null,
+   "run_id": "6e7f8091-a2b3-4c4d-9e5f-000000000c09",
+   "spent_usd": 1.046,
+   "started_at": 1763368000.0,
+   "status": "stopped",
+   "step": "stopped",
+   "stop_reason": "user",
+   "trying_version": null,
+   "turndowns": 1
+  }
+ ],
+ "loops": {
+  "2f1c0a9e-5b7d-4c3a-9e10-000000000c01": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": null,
+     "baseline": {
+      "check": null,
+      "practice": 0.61,
+      "unseen": null,
+      "unseen_mean": null,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.16
+      }
+     ],
+     "noise_band": null,
+     "points": [
+      {
+       "bar": null,
+       "check": null,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.61,
+       "status": "start",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 1
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763800070.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.610"
+     },
+     {
+      "at": 1763800000.0,
+      "details": {
+       "run_id": "2f1c0a9e-5b7d-4c3a-9e10-000000000c01"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": null,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 20,
+     "margin": 0.02,
+     "points": false,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": null,
+     "unseen_items": 12
+    },
+    "headroom": null,
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": null,
+     "looks": 0,
+     "overridden": false,
+     "pin_looks": 0,
+     "readable": true,
+     "room": 12,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 1,
+     "practice": 1,
+     "unseen": 0
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "5bf1502d3ec3d5348a49b4292ee39eac2dc9efb9",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "unknown",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0
+    },
+    "run_id": "2f1c0a9e-5b7d-4c3a-9e10-000000000c01",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 0.16,
+    "started_at": 1763800000.0,
+    "status": "setting_up",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": null,
+      "practice": 0.61,
+      "unseen": null,
+      "version": 1
+     },
+     "advice": [],
+     "baseline": {
+      "check": null,
+      "practice": 0.61,
+      "unseen": null,
+      "unseen_mean": null,
+      "version": 1
+     },
+     "best_vs_baseline": null,
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 1,
+      "cost_cap_usd": 8.0,
+      "iteration": 0,
+      "iterations": 10,
+      "spent_usd": 0.16,
+      "step": "setting_up",
+      "trying_version": null,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [],
+    "weakness": []
+   },
+   "key": "setting-up",
+   "now": 1763800110.0
+  },
+  "3b4c5d6e-7f80-4a91-b2c3-000000000c08": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": "rough",
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.448
+      },
+      {
+       "iteration": 1,
+       "usd": 0.5499999999999999
+      },
+      {
+       "iteration": 2,
+       "usd": 0.5499999999999999
+      },
+      {
+       "iteration": 3,
+       "usd": 0.5499999999999999
+      }
+     ],
+     "noise_band": null,
+     "points": [
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.6,
+       "status": "start",
+       "unseen": 0.6,
+       "unseen_mean": 0.6,
+       "version": 1
+      },
+      {
+       "bar": null,
+       "check": 0.56,
+       "improvement": null,
+       "label": null,
+       "parent": 1,
+       "practice": 0.61,
+       "status": "turned_down",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 2
+      },
+      {
+       "bar": null,
+       "check": 0.55,
+       "improvement": null,
+       "label": null,
+       "parent": 1,
+       "practice": 0.62,
+       "status": "turned_down",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 3
+      },
+      {
+       "bar": null,
+       "check": 0.5700000000000001,
+       "improvement": null,
+       "label": null,
+       "parent": 1,
+       "practice": 0.6,
+       "status": "turned_down",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 4
+      }
+     ],
+     "rough_band": {
+      "center": 0.6,
+      "half_width": 0.0365148371670109,
+      "label": "rough, from 3 re-runs",
+      "reruns": 3,
+      "version": 1
+     }
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763541875.0,
+      "details": {
+       "reason": "plateau"
+      },
+      "text": "Stopped: 3 versions in a row were rejected by the rules"
+     },
+     {
+      "at": 1763541875.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "gate": "check_score",
+       "reason": "not_better_on_check",
+       "version": 4
+      },
+      "text": "Version 4 rejected by the rules: not better than version 1 on check days"
+     },
+     {
+      "at": 1763541875.0,
+      "details": {
+       "split": "check",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.570 on check days"
+     },
+     {
+      "at": 1763541815.0,
+      "details": {
+       "split": "practice",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.600 on practice days"
+     },
+     {
+      "at": 1763541745.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "parent": 1,
+       "version": 4
+      },
+      "text": "Proposed version 4"
+     },
+     {
+      "at": 1763541590.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 6: building on version 1"
+     },
+     {
+      "at": 1763541590.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "gate": "check_score",
+       "reason": "not_better_on_check",
+       "version": 3
+      },
+      "text": "Version 3 rejected by the rules: not better than version 1 on check days"
+     },
+     {
+      "at": 1763541590.0,
+      "details": {
+       "split": "check",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.550 on check days"
+     },
+     {
+      "at": 1763541530.0,
+      "details": {
+       "split": "practice",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.620 on practice days"
+     },
+     {
+      "at": 1763541460.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 1,
+       "version": 3
+      },
+      "text": "Proposed version 3"
+     },
+     {
+      "at": 1763541305.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 6: building on version 1"
+     },
+     {
+      "at": 1763541305.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "gate": "check_score",
+       "reason": "not_better_on_check",
+       "version": 2
+      },
+      "text": "Version 2 rejected by the rules: not better than version 1 on check days"
+     },
+     {
+      "at": 1763541305.0,
+      "details": {
+       "split": "check",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.560 on check days"
+     },
+     {
+      "at": 1763541245.0,
+      "details": {
+       "split": "practice",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.610 on practice days"
+     },
+     {
+      "at": 1763541175.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 1,
+       "version": 2
+      },
+      "text": "Proposed version 2"
+     },
+     {
+      "at": 1763541020.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 6: building on version 1"
+     },
+     {
+      "at": 1763541020.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen days: 0.600"
+     },
+     {
+      "at": 1763540960.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.600)"
+     },
+     {
+      "at": 1763540870.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.600"
+     },
+     {
+      "at": 1763540800.0,
+      "details": {
+       "run_id": "3b4c5d6e-7f80-4a91-b2c3-000000000c08"
+      },
+      "text": "Started: improving version 1 for up to 6 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.0365148371670109,
+     "baseline": true,
+     "caveat": "rough, from 3 re-runs",
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": true,
+     "source": "first_estimate",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.6,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": null,
+     "looks": 1,
+     "overridden": false,
+     "pin_looks": 1,
+     "readable": true,
+     "room": 11,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 4,
+     "practice": 4,
+     "unseen": 1
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "62529dad4617e578e539c0b8ddb44b4a6a7d999d",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.048
+    },
+    "run_id": "3b4c5d6e-7f80-4a91-b2c3-000000000c08",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 2.0980000000000003,
+    "started_at": 1763540800.0,
+    "status": "stopped",
+    "stop_reason": "plateau",
+    "story": {
+     "active": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "version": 1
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 1
+     },
+     "best_vs_baseline": null,
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 1,
+      "cost_cap_usd": 8.0,
+      "iteration": 3,
+      "iterations": 6,
+      "spent_usd": 2.0980000000000003,
+      "step": "stopped",
+      "trying_version": null,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 3,
+     "turndowns": 3
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.6,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 1
+      },
+      {
+       "check": 0.56,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 2
+      },
+      {
+       "check": 0.55,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 3
+      },
+      {
+       "check": 0.5700000000000001,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 4
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.5499999999999999,
+      "iteration": 1,
+      "outcome": "turned_down",
+      "parent": 1,
+      "picked": 2,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.5499999999999999,
+      "iteration": 2,
+      "outcome": "turned_down",
+      "parent": 1,
+      "picked": 3,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.5499999999999999,
+      "iteration": 3,
+      "outcome": "turned_down",
+      "parent": 1,
+      "picked": 4,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "plateau",
+   "now": 1763541935.0
+  },
+  "41a2b3c4-d5e6-4f70-8a9b-000000000c06": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.62,
+      "unseen_mean": 0.62,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.448
+      },
+      {
+       "iteration": 1,
+       "usd": 0.598
+      },
+      {
+       "iteration": 2,
+       "usd": 0.5499999999999999
+      },
+      {
+       "iteration": 3,
+       "usd": 0.598
+      }
+     ],
+     "noise_band": {
+      "center": 0.68,
+      "half_width": 0.0365148371670109
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.6,
+       "status": "start",
+       "unseen": 0.62,
+       "unseen_mean": 0.62,
+       "version": 1
+      },
+      {
+       "bar": 0.0365148371670109,
+       "check": 0.65,
+       "improvement": 0.06,
+       "label": "better",
+       "parent": 1,
+       "practice": 0.64,
+       "status": "approved",
+       "unseen": 0.68,
+       "unseen_mean": 0.68,
+       "version": 2
+      },
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": 2,
+       "practice": 0.64,
+       "status": "turned_down",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 3
+      },
+      {
+       "bar": 0.0365148371670109,
+       "check": 0.7,
+       "improvement": 0.004999999999999986,
+       "label": "within_noise",
+       "parent": 2,
+       "practice": 0.6599999999999999,
+       "status": "turned_down",
+       "unseen": 0.685,
+       "unseen_mean": 0.685,
+       "version": 4
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763628675.0,
+      "details": {
+       "reason": "iterations"
+      },
+      "text": "Stopped: 3 tries done"
+     },
+     {
+      "at": 1763628675.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "gate": "noise_floor",
+       "reason": "within_noise",
+       "version": 4
+      },
+      "text": "Version 4 rejected by the rules: only +0.005, within the noise (0.037)"
+     },
+     {
+      "at": 1763628675.0,
+      "details": {
+       "split": "unseen",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.685 on unseen days: within the noise of version 2"
+     },
+     {
+      "at": 1763628625.0,
+      "details": {
+       "split": "check",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.700 on check days"
+     },
+     {
+      "at": 1763628565.0,
+      "details": {
+       "split": "practice",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.660 on practice days"
+     },
+     {
+      "at": 1763628495.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "parent": 2,
+       "version": 4
+      },
+      "text": "Proposed version 4"
+     },
+     {
+      "at": 1763628340.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 3: building on version 2"
+     },
+     {
+      "at": 1763628340.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "gate": "check_score",
+       "reason": "not_better_on_check",
+       "version": 3
+      },
+      "text": "Version 3 rejected by the rules: not better than version 2 on check days"
+     },
+     {
+      "at": 1763628340.0,
+      "details": {
+       "split": "check",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.600 on check days"
+     },
+     {
+      "at": 1763628280.0,
+      "details": {
+       "split": "practice",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.640 on practice days"
+     },
+     {
+      "at": 1763628210.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 2,
+       "version": 3
+      },
+      "text": "Proposed version 3"
+     },
+     {
+      "at": 1763628055.0,
+      "details": {
+       "card": "41a2b3c4-d5e6-4f70-8a9b-000000000c06:card1",
+       "version": 2
+      },
+      "text": "You approved version 2: the loop builds on it now (making it live is a separate step)"
+     },
+     {
+      "at": 1763627755.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 3: building on version 2, waiting for your OK"
+     },
+     {
+      "at": 1763627755.0,
+      "details": {
+       "card": "41a2b3c4-d5e6-4f70-8a9b-000000000c06:card1",
+       "version": 2
+      },
+      "text": "Version 2 beat version 1 on 12 unseen days by more than the noise (+0.060; the bar was 0.037): waiting for your OK"
+     },
+     {
+      "at": 1763627755.0,
+      "details": {
+       "split": "unseen",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.680 on unseen days: better than version 1, beyond the noise"
+     },
+     {
+      "at": 1763627705.0,
+      "details": {
+       "split": "check",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.650 on check days"
+     },
+     {
+      "at": 1763627645.0,
+      "details": {
+       "split": "practice",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.640 on practice days"
+     },
+     {
+      "at": 1763627575.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 1,
+       "version": 2
+      },
+      "text": "Proposed version 2"
+     },
+     {
+      "at": 1763627420.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 3: building on version 1"
+     },
+     {
+      "at": 1763627420.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen days: 0.620"
+     },
+     {
+      "at": 1763627360.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.600)"
+     },
+     {
+      "at": 1763627270.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.600"
+     },
+     {
+      "at": 1763627200.0,
+      "details": {
+       "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06"
+      },
+      "text": "Started: improving version 1 for up to 3 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.0365148371670109,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.6,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": null,
+     "looks": 3,
+     "overridden": false,
+     "pin_looks": 3,
+     "readable": true,
+     "room": 9,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 4,
+     "practice": 4,
+     "unseen": 3
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "6396a2ffe94bee6b1143ce8dde7304785e999dec",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "differs",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.14400000000000002
+    },
+    "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 2.1940000000000004,
+    "started_at": 1763627200.0,
+    "status": "stopped",
+    "stop_reason": "iterations",
+    "story": {
+     "active": {
+      "check": 0.65,
+      "practice": 0.64,
+      "unseen": 0.68,
+      "version": 2
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.62,
+      "unseen_mean": 0.62,
+      "version": 1
+     },
+     "best_vs_baseline": "better",
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 2,
+      "cost_cap_usd": 8.0,
+      "iteration": 3,
+      "iterations": 3,
+      "spent_usd": 2.1940000000000004,
+      "step": "stopped",
+      "trying_version": null,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 2
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.6,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 1
+      },
+      {
+       "check": 0.65,
+       "cost_per_run": 0.08,
+       "status": "approved",
+       "version": 2
+      },
+      {
+       "check": 0.6,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 3
+      },
+      {
+       "check": 0.7,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 4
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.598,
+      "iteration": 1,
+      "outcome": "card",
+      "parent": 1,
+      "picked": 2,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.5499999999999999,
+      "iteration": 2,
+      "outcome": "turned_down",
+      "parent": 2,
+      "picked": 3,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.598,
+      "iteration": 3,
+      "outcome": "turned_down",
+      "parent": 2,
+      "picked": 4,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "approved",
+   "now": 1763628795.0
+  },
+  "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07": {
+   "detail": {
+    "card": {
+     "against": 5,
+     "bar": 0.021081851067789096,
+     "commit": "0000000000000000000000000000000000000002",
+     "cost_usd": 1.388,
+     "gates": [
+      {
+       "code": "passed",
+       "gate": "scope",
+       "passed": true,
+       "reason": "Edited only harness/"
+      },
+      {
+       "code": "passed",
+       "gate": "tamper",
+       "passed": true,
+       "reason": "Grader files unchanged"
+      },
+      {
+       "code": "passed",
+       "gate": "repeat",
+       "passed": true,
+       "reason": "A new version"
+      },
+      {
+       "code": "passed",
+       "gate": "budget",
+       "passed": true,
+       "reason": "Within the size budget (10 of 1,500 lines)"
+      },
+      {
+       "code": "passed",
+       "gate": "rung",
+       "passed": true,
+       "reason": "Patch within the limit: 4 of 40 changed lines (added + removed)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on practice days"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on check days"
+      },
+      {
+       "code": "passed",
+       "gate": "check_score",
+       "passed": true,
+       "reason": "Better than version 5 on check days (0.680 against 0.600)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on unseen days"
+      },
+      {
+       "code": "passed",
+       "gate": "noise_floor",
+       "passed": true,
+       "reason": "Better by 0.080, more than the noise (0.021)"
+      },
+      {
+       "code": "passed",
+       "gate": "paired",
+       "passed": true,
+       "reason": "Better on 12 of 12 changed days (chance alone would do this under 0.1% of the time; 5% or less needed)"
+      },
+      {
+       "code": "passed",
+       "gate": "item_check",
+       "passed": true,
+       "reason": "Broke 0 days that used to pass (allowed 1)"
+      },
+      {
+       "code": "passed",
+       "gate": "cost_quality",
+       "passed": true,
+       "reason": "Cost per run within 20% of its parent's"
+      }
+     ],
+     "id": "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07:card1",
+     "improvement": 0.07999999999999999,
+     "parent": 5,
+     "replaces": null,
+     "status": "pending",
+     "unseen_items": 12,
+     "unseen_looks": 9,
+     "version": 7
+    },
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 5
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.544
+      },
+      {
+       "iteration": 1,
+       "usd": 0.694
+      },
+      {
+       "iteration": 2,
+       "usd": 0.694
+      }
+     ],
+     "noise_band": {
+      "center": 0.6,
+      "half_width": 0.021081851067789096
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.6,
+       "status": "start",
+       "unseen": 0.6,
+       "unseen_mean": 0.6,
+       "version": 5
+      },
+      {
+       "bar": 0.0878474343232158,
+       "check": 0.64,
+       "improvement": 0.09999999999999999,
+       "label": "better",
+       "parent": 5,
+       "practice": 0.64,
+       "status": "turned_down",
+       "unseen": 0.7000000000000001,
+       "unseen_mean": 0.7000000000000001,
+       "version": 6
+      },
+      {
+       "bar": 0.021081851067789096,
+       "check": 0.68,
+       "improvement": 0.07999999999999999,
+       "label": "better",
+       "parent": 5,
+       "practice": 0.6599999999999999,
+       "status": "carded",
+       "unseen": 0.68,
+       "unseen_mean": 0.68,
+       "version": 7
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763801180.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 4: building on version 7, waiting for your OK"
+     },
+     {
+      "at": 1763801180.0,
+      "details": {
+       "card": "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07:card1",
+       "version": 7
+      },
+      "text": "Version 7 beat version 5 on 12 unseen days by more than the noise (+0.080; the bar was 0.021): waiting for your OK"
+     },
+     {
+      "at": 1763801180.0,
+      "details": {
+       "split": "unseen",
+       "version": 7
+      },
+      "text": "Version 7 scored 0.680 on unseen days (average of 3 runs): better than version 5, beyond the noise"
+     },
+     {
+      "at": 1763801030.0,
+      "details": {
+       "split": "check",
+       "version": 7
+      },
+      "text": "Version 7 scored 0.680 on check days"
+     },
+     {
+      "at": 1763800970.0,
+      "details": {
+       "split": "practice",
+       "version": 7
+      },
+      "text": "Version 7 scored 0.660 on practice days"
+     },
+     {
+      "at": 1763800900.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 5,
+       "version": 7
+      },
+      "text": "Proposed version 7"
+     },
+     {
+      "at": 1763800745.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 4: building on version 5"
+     },
+     {
+      "at": 1763800745.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "gate": "paired",
+       "reason": "too_few_changed",
+       "version": 6
+      },
+      "text": "Version 6 rejected by the rules: only 4 days changed between versions; at least 5 must change to tell it from luck"
+     },
+     {
+      "at": 1763800745.0,
+      "details": {
+       "split": "unseen",
+       "version": 6
+      },
+      "text": "Version 6 scored 0.700 on unseen days (average of 3 runs): better than version 5, beyond the noise"
+     },
+     {
+      "at": 1763800595.0,
+      "details": {
+       "split": "check",
+       "version": 6
+      },
+      "text": "Version 6 scored 0.640 on check days"
+     },
+     {
+      "at": 1763800535.0,
+      "details": {
+       "split": "practice",
+       "version": 6
+      },
+      "text": "Version 6 scored 0.640 on practice days"
+     },
+     {
+      "at": 1763800465.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 5,
+       "version": 6
+      },
+      "text": "Proposed version 6"
+     },
+     {
+      "at": 1763800310.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 4: building on version 5"
+     },
+     {
+      "at": 1763800310.0,
+      "details": {
+       "version": 5
+      },
+      "text": "Scored version 5 on unseen days: 0.600 (average of 3 runs)"
+     },
+     {
+      "at": 1763800160.0,
+      "details": {
+       "version": 5
+      },
+      "text": "Measured the noise: version 5 scored 3 times on check days (average 0.600)"
+     },
+     {
+      "at": 1763800070.0,
+      "details": {
+       "version": 5
+      },
+      "text": "Scored version 5 on practice days: 0.600"
+     },
+     {
+      "at": 1763800000.0,
+      "details": {
+       "run_id": "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07"
+      },
+      "text": "Started: improving version 5 for up to 4 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.021081851067789096,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 3,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.6,
+     "state": "inside",
+     "version": 5
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": "The 12 unseen days have been scored 9 times: results are starting to fit them.",
+     "looks": 9,
+     "overridden": false,
+     "pin_looks": 9,
+     "readable": true,
+     "room": 3,
+     "segment": null,
+     "segments": [],
+     "state": "warn",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 3,
+     "practice": 3,
+     "unseen": 9
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "10e69cb2a421df46bf4f48f61eed23f9ddcf14d2",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.288,
+     "runs": 3,
+     "unseen_cost_usd": 0.43199999999999994
+    },
+    "run_id": "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 1.932,
+    "started_at": 1763800000.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "version": 5
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 5
+     },
+     "best_vs_baseline": "better",
+     "needs": {
+      "card_id": "5c6d7e8f-9a0b-4c1d-8e2f-000000000c07:card1",
+      "kind": "approve",
+      "version": 7
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 7,
+      "cost_cap_usd": 8.0,
+      "iteration": 3,
+      "iterations": 4,
+      "spent_usd": 1.932,
+      "step": "proposing",
+      "trying_version": null,
+      "waiting_for_ok": true
+     },
+     "pending": {
+      "bar": 0.021081851067789096,
+      "improvement": 0.07999999999999999,
+      "unseen": 0.68,
+      "version": 7
+     }
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.6,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 5
+      },
+      {
+       "check": 0.64,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 6
+      },
+      {
+       "check": 0.68,
+       "cost_per_run": 0.08,
+       "status": "carded",
+       "version": 7
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.694,
+      "iteration": 1,
+      "outcome": "turned_down",
+      "parent": 5,
+      "picked": 6,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.694,
+      "iteration": 2,
+      "outcome": "card",
+      "parent": 5,
+      "picked": 7,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "repeats",
+   "now": 1763801205.0
+  },
+  "6e7f8091-a2b3-4c4d-9e5f-000000000c09": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.5800000000000001,
+      "practice": 0.58,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.448
+      },
+      {
+       "iteration": 1,
+       "usd": 0.598
+      }
+     ],
+     "noise_band": {
+      "center": 0.6,
+      "half_width": 0.0365148371670111
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.5800000000000001,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.58,
+       "status": "start",
+       "unseen": 0.6,
+       "unseen_mean": 0.6,
+       "version": 1
+      },
+      {
+       "bar": 0.0365148371670111,
+       "check": 0.63,
+       "improvement": 0.010000000000000009,
+       "label": "within_noise",
+       "parent": 1,
+       "practice": 0.62,
+       "status": "turned_down",
+       "unseen": 0.61,
+       "unseen_mean": 0.61,
+       "version": 2
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763368585.0,
+      "details": {
+       "reason": "user"
+      },
+      "text": "Stopped by you"
+     },
+     {
+      "at": 1763368555.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 1"
+     },
+     {
+      "at": 1763368555.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "gate": "noise_floor",
+       "reason": "within_noise",
+       "version": 2
+      },
+      "text": "Version 2 rejected by the rules: only +0.010, within the noise (0.037)"
+     },
+     {
+      "at": 1763368555.0,
+      "details": {
+       "split": "unseen",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.610 on unseen days: within the noise of version 1"
+     },
+     {
+      "at": 1763368505.0,
+      "details": {
+       "split": "check",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.630 on check days"
+     },
+     {
+      "at": 1763368445.0,
+      "details": {
+       "split": "practice",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.620 on practice days"
+     },
+     {
+      "at": 1763368375.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 1,
+       "version": 2
+      },
+      "text": "Proposed version 2"
+     },
+     {
+      "at": 1763368220.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 1"
+     },
+     {
+      "at": 1763368220.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen days: 0.600"
+     },
+     {
+      "at": 1763368160.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.580)"
+     },
+     {
+      "at": 1763368070.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.580"
+     },
+     {
+      "at": 1763368000.0,
+      "details": {
+       "run_id": "6e7f8091-a2b3-4c4d-9e5f-000000000c09"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.0365148371670111,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.5800000000000001,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": null,
+     "looks": 2,
+     "overridden": false,
+     "pin_looks": 2,
+     "readable": true,
+     "room": 10,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 2,
+     "practice": 2,
+     "unseen": 2
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "15892d48e353188ddd95c90c00ba1af2d2edbc28",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.096
+    },
+    "run_id": "6e7f8091-a2b3-4c4d-9e5f-000000000c09",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 1.046,
+    "started_at": 1763368000.0,
+    "status": "stopped",
+    "stop_reason": "user",
+    "story": {
+     "active": {
+      "check": 0.5800000000000001,
+      "practice": 0.58,
+      "unseen": 0.6,
+      "version": 1
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.5800000000000001,
+      "practice": 0.58,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 1
+     },
+     "best_vs_baseline": "within_noise",
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 1,
+      "cost_cap_usd": 8.0,
+      "iteration": 2,
+      "iterations": 10,
+      "spent_usd": 1.046,
+      "step": "stopped",
+      "trying_version": null,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 1
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.5800000000000001,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 1
+      },
+      {
+       "check": 0.63,
+       "cost_per_run": 0.08,
+       "status": "turned_down",
+       "version": 2
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.598,
+      "iteration": 1,
+      "outcome": "turned_down",
+      "parent": 1,
+      "picked": 2,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "stopped-by-you",
+   "now": 1763368615.0
+  },
+  "7a3e9d10-2c44-4f8b-8d21-000000000c02": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.5499999999999999,
+      "practice": 0.5599999999999999,
+      "unseen": 0.56,
+      "unseen_mean": 0.56,
+      "version": 3
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.192
+      },
+      {
+       "iteration": 1,
+       "usd": 0.31
+      },
+      {
+       "iteration": 2,
+       "usd": 0.406
+      },
+      {
+       "iteration": 3,
+       "usd": 0.374
+      },
+      {
+       "iteration": 4,
+       "usd": 0.43800000000000006
+      },
+      {
+       "iteration": 5,
+       "usd": 0.31
+      }
+     ],
+     "noise_band": {
+      "center": 0.56,
+      "half_width": 0.02828427124746177
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.5499999999999999,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.5599999999999999,
+       "status": "start",
+       "unseen": 0.56,
+       "unseen_mean": 0.56,
+       "version": 3
+      },
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": 3,
+       "practice": 0.6,
+       "status": "crashed",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 5
+      },
+      {
+       "bar": null,
+       "check": null,
+       "improvement": null,
+       "label": null,
+       "parent": 3,
+       "practice": 0.62,
+       "status": "turned_down",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 6
+      },
+      {
+       "bar": 0.02828427124746177,
+       "check": 0.6,
+       "improvement": 0.0050000000000000044,
+       "label": "within_noise",
+       "parent": 3,
+       "practice": 0.6,
+       "status": "turned_down",
+       "unseen": 0.565,
+       "unseen_mean": 0.565,
+       "version": 7
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 25.0,
+    "feed": [
+     {
+      "at": 1763801415.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000005",
+       "parent": 3,
+       "version": 8
+      },
+      "text": "Proposed version 8"
+     },
+     {
+      "at": 1763801260.0,
+      "details": {
+       "iteration": 5
+      },
+      "text": "Try 5 of 10: building on version 3"
+     },
+     {
+      "at": 1763801260.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000004",
+       "gate": "noise_floor",
+       "reason": "within_noise",
+       "version": 7
+      },
+      "text": "Version 7 rejected by the rules: only +0.005, within the noise (0.028)"
+     },
+     {
+      "at": 1763801260.0,
+      "details": {
+       "split": "unseen",
+       "version": 7
+      },
+      "text": "Version 7 scored 0.565 on unseen tasks: within the noise of version 3"
+     },
+     {
+      "at": 1763801210.0,
+      "details": {
+       "split": "check",
+       "version": 7
+      },
+      "text": "Version 7 scored 0.600 on check tasks"
+     },
+     {
+      "at": 1763801150.0,
+      "details": {
+       "split": "practice",
+       "version": 7
+      },
+      "text": "Version 7 scored 0.600 on practice tasks"
+     },
+     {
+      "at": 1763801080.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000004",
+       "parent": 3,
+       "version": 7
+      },
+      "text": "Proposed version 7"
+     },
+     {
+      "at": 1763800925.0,
+      "details": {
+       "iteration": 4
+      },
+      "text": "Try 4 of 10: building on version 3"
+     },
+     {
+      "at": 1763800925.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "gate": "hard_checks",
+       "reason": "failed_check",
+       "version": 6
+      },
+      "text": "Version 6 rejected by the rules: it broke the rule 'no network calls'"
+     },
+     {
+      "at": 1763800925.0,
+      "details": {
+       "split": "practice",
+       "version": 6
+      },
+      "text": "Version 6 scored 0.620 on practice tasks"
+     },
+     {
+      "at": 1763800855.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "parent": 3,
+       "version": 6
+      },
+      "text": "Proposed version 6"
+     },
+     {
+      "at": 1763800700.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 10: building on version 3"
+     },
+     {
+      "at": 1763800700.0,
+      "details": {
+       "key": "w10.i2.c1.unseen",
+       "version": 5
+      },
+      "text": "Version 5 crashed: the grader stopped with an error"
+     },
+     {
+      "at": 1763800660.0,
+      "details": {
+       "split": "check",
+       "version": 5
+      },
+      "text": "Version 5 scored 0.600 on check tasks"
+     },
+     {
+      "at": 1763800600.0,
+      "details": {
+       "split": "practice",
+       "version": 5
+      },
+      "text": "Version 5 scored 0.600 on practice tasks"
+     },
+     {
+      "at": 1763800530.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 3,
+       "version": 5
+      },
+      "text": "Proposed version 5"
+     },
+     {
+      "at": 1763800375.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 3"
+     },
+     {
+      "at": 1763800375.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "gate": "budget",
+       "reason": "too_long",
+       "version": 4
+      },
+      "text": "Version 4 rejected by the rules: too long: over the size budget (1,612 of 1,500 lines)"
+     },
+     {
+      "at": 1763800375.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 3,
+       "version": 4
+      },
+      "text": "Proposed version 4"
+     },
+     {
+      "at": 1763800220.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 3"
+     },
+     {
+      "at": 1763800220.0,
+      "details": {
+       "version": 3
+      },
+      "text": "Scored version 3 on unseen tasks: 0.560"
+     },
+     {
+      "at": 1763800160.0,
+      "details": {
+       "version": 3
+      },
+      "text": "Measured the noise: version 3 scored 3 times on check tasks (average 0.550)"
+     },
+     {
+      "at": 1763800070.0,
+      "details": {
+       "version": 3
+      },
+      "text": "Scored version 3 on practice tasks: 0.560"
+     },
+     {
+      "at": 1763800000.0,
+      "details": {
+       "run_id": "7a3e9d10-2c44-4f8b-8d21-000000000c02"
+      },
+      "text": "Started: improving version 3 for up to 10 tries; cost cap $25.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.02828427124746177,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 8,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 8
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.5499999999999999,
+     "state": "inside",
+     "version": 3
+    },
+    "hygiene": {
+     "cap": 8,
+     "fresh_at": 8,
+     "line": null,
+     "looks": 3,
+     "overridden": false,
+     "pin_looks": 3,
+     "readable": true,
+     "room": 5,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 8,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 4
+    },
+    "labels": {
+     "check": "check tasks",
+     "practice": "practice tasks",
+     "unseen": "unseen tasks"
+    },
+    "looks": {
+     "check": 3,
+     "practice": 5,
+     "unseen": 3
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Writes small dashboard steps that pass their hidden tests",
+     "name": "pipeline",
+     "noun": "task",
+     "noun_plural": "tasks",
+     "primary": "pass_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "5a5227e1debefaf99dbc530520f8ffc9870084d1",
+     "repo": "mc-loop-pipeline"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.064
+    },
+    "run_id": "7a3e9d10-2c44-4f8b-8d21-000000000c02",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 2.0300000000000002,
+    "started_at": 1763800000.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.5499999999999999,
+      "practice": 0.5599999999999999,
+      "unseen": 0.56,
+      "version": 3
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.5499999999999999,
+      "practice": 0.5599999999999999,
+      "unseen": 0.56,
+      "unseen_mean": 0.56,
+      "version": 3
+     },
+     "best_vs_baseline": "within_noise",
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 3,
+      "cost_cap_usd": 25.0,
+      "iteration": 5,
+      "iterations": 10,
+      "spent_usd": 2.0300000000000002,
+      "step": "scoring_practice",
+      "trying_version": 8,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 3
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.5499999999999999,
+       "cost_per_run": 0.032,
+       "status": "start",
+       "version": 3
+      },
+      {
+       "check": 0.6,
+       "cost_per_run": 0.032,
+       "status": "crashed",
+       "version": 5
+      },
+      {
+       "check": 0.6,
+       "cost_per_run": 0.032,
+       "status": "turned_down",
+       "version": 7
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.31,
+      "iteration": 1,
+      "outcome": "turned_down",
+      "parent": 3,
+      "picked": null,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.406,
+      "iteration": 2,
+      "outcome": "crash",
+      "parent": 3,
+      "picked": 5,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.374,
+      "iteration": 3,
+      "outcome": "turned_down",
+      "parent": 3,
+      "picked": null,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.43800000000000006,
+      "iteration": 4,
+      "outcome": "turned_down",
+      "parent": 3,
+      "picked": 7,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "mid-loop",
+   "now": 1763801435.0
+  },
+  "8f9a0b1c-2d3e-4f5a-9b6c-000000000c10": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": "rough",
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 1
+     },
+     "ceilings": [
+      {
+       "check": 1,
+       "item_mean": 0.6,
+       "name": "add_only",
+       "score": 0.6,
+       "status": "ok"
+      },
+      {
+       "check": 2,
+       "item_mean": 0.2,
+       "name": "first_number",
+       "score": 0.2,
+       "status": "ok"
+      }
+     ],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.2
+      }
+     ],
+     "noise_band": null,
+     "points": [
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.6,
+       "status": "start",
+       "unseen": 0.6,
+       "unseen_mean": 0.6,
+       "version": 1
+      }
+     ],
+     "rough_band": {
+      "center": 0.6,
+      "half_width": 0.05656854249492385,
+      "label": "rough, from 3 re-runs",
+      "reruns": 3,
+      "version": 1
+     }
+    },
+    "cost_cap_usd": 4.0,
+    "feed": [
+     {
+      "at": 1763757060.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 1"
+     },
+     {
+      "at": 1763757060.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen questions: 0.600"
+     },
+     {
+      "at": 1763757000.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check questions (average 0.600)"
+     },
+     {
+      "at": 1763756910.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice questions: 0.600"
+     },
+     {
+      "at": 1763756840.0,
+      "details": {
+       "check": 2
+      },
+      "text": "Free check 2 of 2 scored 0.200 on check questions (no AI, no cost)"
+     },
+     {
+      "at": 1763756820.0,
+      "details": {
+       "check": 1
+      },
+      "text": "Free check 1 of 2 scored 0.600 on check questions (no AI, no cost)"
+     },
+     {
+      "at": 1763756800.0,
+      "details": {
+       "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c10"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $4.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.05656854249492385,
+     "baseline": true,
+     "caveat": "rough, from 3 re-runs",
+     "check_items": 10,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": true,
+     "source": "first_estimate",
+     "unseen_items": 10
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.6,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 10,
+     "fresh_at": 10,
+     "line": null,
+     "looks": 1,
+     "overridden": false,
+     "pin_looks": 1,
+     "readable": true,
+     "room": 9,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 10,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 5
+    },
+    "labels": {
+     "check": "check questions",
+     "practice": "practice questions",
+     "unseen": "unseen questions"
+    },
+    "looks": {
+     "check": 1,
+     "practice": 1,
+     "unseen": 1
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Answers small arithmetic questions correctly",
+     "name": "arithmetic",
+     "noun": "question",
+     "noun_plural": "questions",
+     "primary": "accuracy",
+     "rung": "5A"
+    },
+    "meta": {
+     "pin_commit": "79de8992022dc2c513092d0e0a0ef0ec35538b5e",
+     "repo": "mc-loop-arithmetic"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.04
+    },
+    "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c10",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 0.2,
+    "started_at": 1763756800.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "version": 1
+     },
+     "advice": [
+      {
+       "id": "20f40ac56c969fd7",
+       "moves": [
+        "harder_task",
+        "new_input",
+        "stop"
+       ],
+       "numbers": {
+        "best_free": 0.6,
+        "start": 0.6
+       },
+       "sentence": "little_room",
+       "text": "Little room: the starting version is within the noise of the best free check"
+      }
+     ],
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.6,
+      "unseen_mean": 0.6,
+      "version": 1
+     },
+     "best_vs_baseline": null,
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 1,
+      "cost_cap_usd": 4.0,
+      "iteration": 1,
+      "iterations": 10,
+      "spent_usd": 0.2,
+      "step": "proposing",
+      "trying_version": null,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.6,
+       "cost_per_run": 0.04,
+       "status": "start",
+       "version": 1
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [],
+    "weakness": []
+   },
+   "key": "outer",
+   "now": 1763757090.0
+  },
+  "8f9a0b1c-2d3e-4f5a-9b6c-000000000c11": {
+   "detail": {
+    "card": {
+     "against": 1,
+     "bar": 0.02828427124746185,
+     "commit": "0000000000000000000000000000000000000002",
+     "cost_usd": 0.8600000000000003,
+     "gates": [
+      {
+       "code": "passed",
+       "gate": "scope",
+       "passed": true,
+       "reason": "Edited only harness/"
+      },
+      {
+       "code": "passed",
+       "gate": "tamper",
+       "passed": true,
+       "reason": "Grader files unchanged"
+      },
+      {
+       "code": "passed",
+       "gate": "repeat",
+       "passed": true,
+       "reason": "A new version"
+      },
+      {
+       "code": "passed",
+       "gate": "budget",
+       "passed": true,
+       "reason": "Within the size budget (10 of 1,500 lines)"
+      },
+      {
+       "code": "passed",
+       "gate": "rung",
+       "passed": true,
+       "reason": "Added 1 skill file"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on practice questions"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on check questions"
+      },
+      {
+       "code": "passed",
+       "gate": "check_score",
+       "passed": true,
+       "reason": "Better than version 1 on check questions (0.700 against 0.500)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on unseen questions"
+      },
+      {
+       "code": "passed",
+       "gate": "noise_floor",
+       "passed": true,
+       "reason": "Better by 0.300, more than the noise (0.028)"
+      },
+      {
+       "code": "passed",
+       "gate": "cost_quality",
+       "passed": true,
+       "reason": "Cost per run within 20% of its parent's"
+      },
+      {
+       "code": "passed",
+       "gate": "slice_guard",
+       "passed": true,
+       "reason": "No declared slice got worse past its allowance (3 of 3 judged)"
+      }
+     ],
+     "id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c11:card1",
+     "improvement": 0.3,
+     "parent": 1,
+     "replaces": null,
+     "status": "pending",
+     "unseen_items": 10,
+     "unseen_looks": 3,
+     "version": 3
+    },
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.5,
+      "practice": 0.5,
+      "unseen": 0.5,
+      "unseen_mean": 0.5,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.2
+      },
+      {
+       "iteration": 1,
+       "usd": 0.42999999999999994
+      },
+      {
+       "iteration": 2,
+       "usd": 0.42999999999999994
+      }
+     ],
+     "noise_band": {
+      "center": 0.5,
+      "half_width": 0.02828427124746185
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.5,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.5,
+       "status": "start",
+       "unseen": 0.5,
+       "unseen_mean": 0.5,
+       "version": 1
+      },
+      {
+       "bar": 0.02828427124746185,
+       "check": 0.7,
+       "improvement": 0.3,
+       "label": "better",
+       "parent": 1,
+       "practice": 0.7,
+       "status": "turned_down",
+       "unseen": 0.8,
+       "unseen_mean": 0.8,
+       "version": 2
+      },
+      {
+       "bar": 0.02828427124746185,
+       "check": 0.7,
+       "improvement": 0.3,
+       "label": "better",
+       "parent": 1,
+       "practice": 0.7,
+       "status": "carded",
+       "unseen": 0.8,
+       "unseen_mean": 0.8,
+       "version": 3
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 4.0,
+    "feed": [
+     {
+      "at": 1763766330.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 10: building on version 3, waiting for your OK"
+     },
+     {
+      "at": 1763766330.0,
+      "details": {
+       "card": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c11:card1",
+       "version": 3
+      },
+      "text": "Version 3 beat version 1 on 10 unseen questions by more than the noise (+0.300; the bar was 0.028): waiting for your OK"
+     },
+     {
+      "at": 1763766330.0,
+      "details": {
+       "split": "unseen",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.800 on unseen questions: better than version 1, beyond the noise"
+     },
+     {
+      "at": 1763766280.0,
+      "details": {
+       "split": "check",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.700 on check questions"
+     },
+     {
+      "at": 1763766220.0,
+      "details": {
+       "split": "practice",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.700 on practice questions"
+     },
+     {
+      "at": 1763766150.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 1,
+       "version": 3
+      },
+      "text": "Proposed version 3"
+     },
+     {
+      "at": 1763765995.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 1"
+     },
+     {
+      "at": 1763765995.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "gate": "slice_guard",
+       "reason": "slice_worse",
+       "slice": 2,
+       "version": 2
+      },
+      "text": "Version 2 rejected by the rules: made slice 2 of 3 worse by 0.400 (allowed 0.272)"
+     },
+     {
+      "at": 1763765995.0,
+      "details": {
+       "split": "unseen",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.800 on unseen questions: better than version 1, beyond the noise"
+     },
+     {
+      "at": 1763765945.0,
+      "details": {
+       "split": "check",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.700 on check questions"
+     },
+     {
+      "at": 1763765885.0,
+      "details": {
+       "split": "practice",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.700 on practice questions"
+     },
+     {
+      "at": 1763765815.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 1,
+       "version": 2
+      },
+      "text": "Proposed version 2"
+     },
+     {
+      "at": 1763765660.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 1"
+     },
+     {
+      "at": 1763765660.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen questions: 0.500"
+     },
+     {
+      "at": 1763765600.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check questions (average 0.500)"
+     },
+     {
+      "at": 1763765510.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice questions: 0.500"
+     },
+     {
+      "at": 1763765510.0,
+      "details": {
+       "ignored": 2,
+       "version": 1
+      },
+      "text": "2 undeclared slices ignored when version 1 was scored on practice questions"
+     },
+     {
+      "at": 1763765440.0,
+      "details": {
+       "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c11"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $4.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.02828427124746185,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 10,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 10
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.5,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 10,
+     "fresh_at": 10,
+     "line": null,
+     "looks": 3,
+     "overridden": false,
+     "pin_looks": 3,
+     "readable": true,
+     "room": 7,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 10,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 5
+    },
+    "labels": {
+     "check": "check questions",
+     "practice": "practice questions",
+     "unseen": "unseen questions"
+    },
+    "looks": {
+     "check": 3,
+     "practice": 3,
+     "unseen": 3
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Answers small arithmetic questions correctly",
+     "name": "arithmetic-sliced",
+     "noun": "question",
+     "noun_plural": "questions",
+     "primary": "accuracy",
+     "rung": "5A"
+    },
+    "meta": {
+     "pin_commit": "096164f2d07ad17c62566e8c74d14da6b47a9eea",
+     "repo": "mc-loop-arithmetic-sliced"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.12
+    },
+    "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c11",
+    "slices": {
+     "count": 3,
+     "margin": 0.05,
+     "min_items": 5,
+     "names": [
+      "add",
+      "sub",
+      "mul"
+     ]
+    },
+    "slices_ignored": 2,
+    "spent_usd": 1.0600000000000003,
+    "started_at": 1763765440.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.5,
+      "practice": 0.5,
+      "unseen": 0.5,
+      "version": 1
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.5,
+      "practice": 0.5,
+      "unseen": 0.5,
+      "unseen_mean": 0.5,
+      "version": 1
+     },
+     "best_vs_baseline": "better",
+     "needs": {
+      "card_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c11:card1",
+      "kind": "approve",
+      "version": 3
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 3,
+      "cost_cap_usd": 4.0,
+      "iteration": 3,
+      "iterations": 10,
+      "spent_usd": 1.0600000000000003,
+      "step": "proposing",
+      "trying_version": null,
+      "waiting_for_ok": true
+     },
+     "pending": {
+      "bar": 0.02828427124746185,
+      "improvement": 0.3,
+      "unseen": 0.8,
+      "version": 3
+     }
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.5,
+       "cost_per_run": 0.04,
+       "status": "start",
+       "version": 1
+      },
+      {
+       "check": 0.7,
+       "cost_per_run": 0.04,
+       "status": "turned_down",
+       "version": 2
+      },
+      {
+       "check": 0.7,
+       "cost_per_run": 0.04,
+       "status": "carded",
+       "version": 3
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.42999999999999994,
+      "iteration": 1,
+      "outcome": "turned_down",
+      "parent": 1,
+      "picked": 2,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.42999999999999994,
+      "iteration": 2,
+      "outcome": "card",
+      "parent": 1,
+      "picked": 3,
+      "tried": 1
+     }
+    ],
+    "weakness": [
+     {
+      "mean": 0.5,
+      "of": 3,
+      "rows": [
+       {
+        "gap": 0.10000000000000003,
+        "score": 0.39999999999999997,
+        "slice": 1
+       },
+       {
+        "gap": 0.0,
+        "score": 0.5,
+        "slice": 2
+       },
+       {
+        "gap": -0.09999999999999998,
+        "score": 0.6,
+        "slice": 3
+       }
+      ],
+      "scored": 3,
+      "version": 1,
+      "weak": 1
+     },
+     {
+      "mean": 0.7000000000000001,
+      "of": 3,
+      "rows": [
+       {
+        "gap": 0.10000000000000009,
+        "score": 0.6,
+        "slice": 1
+       },
+       {
+        "gap": 1.1102230246251565e-16,
+        "score": 0.7,
+        "slice": 2
+       },
+       {
+        "gap": -0.09999999999999998,
+        "score": 0.8,
+        "slice": 3
+       }
+      ],
+      "scored": 3,
+      "version": 2,
+      "weak": 1
+     },
+     {
+      "mean": 0.7000000000000001,
+      "of": 3,
+      "rows": [
+       {
+        "gap": 0.10000000000000009,
+        "score": 0.6,
+        "slice": 1
+       },
+       {
+        "gap": 1.1102230246251565e-16,
+        "score": 0.7,
+        "slice": 2
+       },
+       {
+        "gap": -0.09999999999999998,
+        "score": 0.8,
+        "slice": 3
+       }
+      ],
+      "scored": 3,
+      "version": 3,
+      "weak": 1
+     }
+    ]
+   },
+   "key": "slices",
+   "now": 1763766360.0
+  },
+  "8f9a0b1c-2d3e-4f5a-9b6c-000000000c12": {
+   "detail": {
+    "card": {
+     "against": 1,
+     "bar": 0.0365148371670111,
+     "commit": "0000000000000000000000000000000000000001",
+     "cost_usd": 0.5980000000000001,
+     "gates": [
+      {
+       "code": "passed",
+       "gate": "scope",
+       "passed": true,
+       "reason": "Edited only harness/"
+      },
+      {
+       "code": "passed",
+       "gate": "tamper",
+       "passed": true,
+       "reason": "Grader files unchanged"
+      },
+      {
+       "code": "passed",
+       "gate": "repeat",
+       "passed": true,
+       "reason": "A new version"
+      },
+      {
+       "code": "passed",
+       "gate": "budget",
+       "passed": true,
+       "reason": "Within the size budget (10 of 1,500 lines)"
+      },
+      {
+       "code": "passed",
+       "gate": "rung",
+       "passed": true,
+       "reason": "Patch within the limit: 4 of 40 changed lines (added + removed)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on practice days"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on check days"
+      },
+      {
+       "code": "passed",
+       "gate": "check_score",
+       "passed": true,
+       "reason": "Better than version 1 on check days (0.600 against 0.550)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on unseen days"
+      },
+      {
+       "code": "passed",
+       "gate": "noise_floor",
+       "passed": true,
+       "reason": "Better by 0.070, more than the noise (0.037)"
+      },
+      {
+       "code": "passed",
+       "gate": "item_check",
+       "passed": true,
+       "reason": "Broke 0 days that used to pass (allowed 2)"
+      },
+      {
+       "code": "passed",
+       "gate": "cost_quality",
+       "passed": true,
+       "reason": "Cost per run within 20% of its parent's"
+      }
+     ],
+     "id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c12:card1",
+     "improvement": 0.07000000000000002,
+     "parent": 1,
+     "replaces": null,
+     "status": "pending",
+     "unseen_items": 12,
+     "unseen_looks": 15,
+     "version": 2
+    },
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.55,
+      "practice": 0.55,
+      "unseen": 0.5499999999999999,
+      "unseen_mean": 0.5499999999999999,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.448
+      },
+      {
+       "iteration": 1,
+       "usd": 0.598
+      }
+     ],
+     "noise_band": {
+      "center": 0.5499999999999999,
+      "half_width": 0.0365148371670111
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.55,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.55,
+       "status": "start",
+       "unseen": 0.5499999999999999,
+       "unseen_mean": 0.5499999999999999,
+       "version": 1
+      },
+      {
+       "bar": 0.0365148371670111,
+       "check": 0.6,
+       "improvement": 0.07000000000000002,
+       "label": "better",
+       "parent": 1,
+       "practice": 0.6,
+       "status": "carded",
+       "unseen": 0.62,
+       "unseen_mean": 0.62,
+       "version": 2
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763774635.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 2, waiting for your OK"
+     },
+     {
+      "at": 1763774635.0,
+      "details": {
+       "card": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c12:card1",
+       "version": 2
+      },
+      "text": "Version 2 beat version 1 on 12 unseen days by more than the noise (+0.070; the bar was 0.037): waiting for your OK"
+     },
+     {
+      "at": 1763774635.0,
+      "details": {
+       "split": "unseen",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.620 on unseen days: better than version 1, beyond the noise"
+     },
+     {
+      "at": 1763774585.0,
+      "details": {
+       "split": "check",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.600 on check days"
+     },
+     {
+      "at": 1763774525.0,
+      "details": {
+       "split": "practice",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.600 on practice days"
+     },
+     {
+      "at": 1763774455.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 1,
+       "version": 2
+      },
+      "text": "Proposed version 2"
+     },
+     {
+      "at": 1763774300.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 1"
+     },
+     {
+      "at": 1763774300.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen days: 0.550"
+     },
+     {
+      "at": 1763774240.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.550)"
+     },
+     {
+      "at": 1763774150.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.550"
+     },
+     {
+      "at": 1763774080.0,
+      "details": {
+       "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c12"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.0365148371670111,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.55,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": "The 12 unseen days have been scored 12 times: results are starting to fit them. A fresh set of unseen days is needed.",
+     "looks": 12,
+     "overridden": false,
+     "pin_looks": 15,
+     "readable": true,
+     "room": 0,
+     "segment": 2,
+     "segments": [
+      {
+       "action": "seen",
+       "at": 1763800001.0,
+       "looks": 3,
+       "looks_carried": "not_reported",
+       "moved_from_unseen": "not_reported",
+       "new_items": "not_reported",
+       "reason": null,
+       "segment": 1,
+       "shadow_waiting": false,
+       "to_shadow": "not_reported",
+       "version": null
+      },
+      {
+       "action": "changed",
+       "at": 1763800002.0,
+       "looks": 12,
+       "looks_carried": 3,
+       "moved_from_unseen": 2,
+       "new_items": 2,
+       "reason": "split_moved",
+       "segment": 2,
+       "shadow_waiting": false,
+       "to_shadow": 0,
+       "version": 2
+      }
+     ],
+     "state": "fresh_set_needed",
+     "unseen": 12,
+     "used_up": true,
+     "used_up_line": "The unseen days have been scored as often as they safely can be. A fresh set of unseen days is needed to go on",
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 2,
+     "practice": 2,
+     "unseen": 15
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "68d9295143363f819bf37cbdacfe8ed85418fc30",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.096
+    },
+    "run_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c12",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 1.046,
+    "started_at": 1763774080.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.55,
+      "practice": 0.55,
+      "unseen": 0.5499999999999999,
+      "version": 1
+     },
+     "advice": [
+      {
+       "id": "d0513f94c5f6c4f4",
+       "moves": [
+        "more_data",
+        "relabel_data",
+        "stop"
+       ],
+       "numbers": {
+        "fresh_at": 12,
+        "n": 12,
+        "segment": 2
+       },
+       "sentence": "unseen_worn",
+       "text": "A fresh set of unseen items is needed: results are starting to fit the ones there are"
+      }
+     ],
+     "baseline": {
+      "check": 0.55,
+      "practice": 0.55,
+      "unseen": 0.5499999999999999,
+      "unseen_mean": 0.5499999999999999,
+      "version": 1
+     },
+     "best_vs_baseline": "better",
+     "needs": {
+      "card_id": "8f9a0b1c-2d3e-4f5a-9b6c-000000000c12:card1",
+      "kind": "approve",
+      "version": 2
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 2,
+      "cost_cap_usd": 8.0,
+      "iteration": 2,
+      "iterations": 10,
+      "spent_usd": 1.046,
+      "step": "proposing",
+      "trying_version": null,
+      "waiting_for_ok": true
+     },
+     "pending": {
+      "bar": 0.0365148371670111,
+      "improvement": 0.07000000000000002,
+      "unseen": 0.62,
+      "version": 2
+     }
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.55,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 1
+      },
+      {
+       "check": 0.6,
+       "cost_per_run": 0.08,
+       "status": "carded",
+       "version": 2
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.598,
+      "iteration": 1,
+      "outcome": "card",
+      "parent": 1,
+      "picked": 2,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "hygiene",
+   "now": 1763774665.0
+  },
+  "9d0e7c21-3a5b-4f6e-8c9d-000000000c04": {
+   "detail": {
+    "card": {
+     "against": 1,
+     "bar": 0.0365148371670111,
+     "commit": "0000000000000000000000000000000000000002",
+     "cost_usd": 1.6980000000000004,
+     "gates": [
+      {
+       "code": "passed",
+       "gate": "scope",
+       "passed": true,
+       "reason": "Edited only harness/"
+      },
+      {
+       "code": "passed",
+       "gate": "tamper",
+       "passed": true,
+       "reason": "Grader files unchanged"
+      },
+      {
+       "code": "passed",
+       "gate": "repeat",
+       "passed": true,
+       "reason": "A new version"
+      },
+      {
+       "code": "passed",
+       "gate": "budget",
+       "passed": true,
+       "reason": "Within the size budget (10 of 1,500 lines)"
+      },
+      {
+       "code": "passed",
+       "gate": "rung",
+       "passed": true,
+       "reason": "Patch within the limit: 4 of 40 changed lines (added + removed)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on practice days"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on check days"
+      },
+      {
+       "code": "passed",
+       "gate": "check_score",
+       "passed": true,
+       "reason": "Better than version 1 on check days (0.700 against 0.620)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on unseen days"
+      },
+      {
+       "code": "passed",
+       "gate": "noise_floor",
+       "passed": true,
+       "reason": "Better by 0.070, more than the noise (0.037)"
+      },
+      {
+       "code": "passed",
+       "gate": "item_check",
+       "passed": true,
+       "reason": "Broke 0 days that used to pass (allowed 2)"
+      },
+      {
+       "code": "passed",
+       "gate": "cost_quality",
+       "passed": true,
+       "reason": "Cost per run within 20% of its parent's"
+      }
+     ],
+     "id": "9d0e7c21-3a5b-4f6e-8c9d-000000000c04:card1",
+     "improvement": 0.07,
+     "parent": 1,
+     "replaces": null,
+     "status": "pending",
+     "unseen_items": 12,
+     "unseen_looks": 2,
+     "version": 3
+    },
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.62,
+      "practice": 0.62,
+      "unseen": 0.64,
+      "unseen_mean": 0.64,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.448
+      },
+      {
+       "iteration": 1,
+       "usd": 1.698
+      }
+     ],
+     "noise_band": {
+      "center": 0.64,
+      "half_width": 0.0365148371670111
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.62,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.62,
+       "status": "start",
+       "unseen": 0.64,
+       "unseen_mean": 0.64,
+       "version": 1
+      },
+      {
+       "bar": null,
+       "check": 0.6599999999999999,
+       "improvement": null,
+       "label": null,
+       "parent": 1,
+       "practice": 0.6599999999999999,
+       "status": "not_picked",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 2
+      },
+      {
+       "bar": 0.0365148371670111,
+       "check": 0.7,
+       "improvement": 0.07,
+       "label": "better",
+       "parent": 1,
+       "practice": 0.6900000000000001,
+       "status": "carded",
+       "unseen": 0.71,
+       "unseen_mean": 0.71,
+       "version": 3
+      },
+      {
+       "bar": null,
+       "check": 0.64,
+       "improvement": null,
+       "label": null,
+       "parent": 1,
+       "practice": 0.65,
+       "status": "not_picked",
+       "unseen": null,
+       "unseen_mean": null,
+       "version": 4
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 15.0,
+    "feed": [
+     {
+      "at": 1763801125.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 3, waiting for your OK"
+     },
+     {
+      "at": 1763801125.0,
+      "details": {
+       "card": "9d0e7c21-3a5b-4f6e-8c9d-000000000c04:card1",
+       "version": 3
+      },
+      "text": "Version 3 beat version 1 on 12 unseen days by more than the noise (+0.070; the bar was 0.037): waiting for your OK"
+     },
+     {
+      "at": 1763801125.0,
+      "details": {
+       "split": "unseen",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.710 on unseen days: better than version 1, beyond the noise"
+     },
+     {
+      "at": 1763801075.0,
+      "details": {
+       "iteration": 1,
+       "version": 3
+      },
+      "text": "Tried 3 versions at once; picked version 3, the best on check days"
+     },
+     {
+      "at": 1763801075.0,
+      "details": {
+       "split": "check",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.640 on check days"
+     },
+     {
+      "at": 1763801015.0,
+      "details": {
+       "split": "practice",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.650 on practice days"
+     },
+     {
+      "at": 1763800945.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000003",
+       "parent": 1,
+       "version": 4
+      },
+      "text": "Proposed version 4"
+     },
+     {
+      "at": 1763800790.0,
+      "details": {
+       "split": "check",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.700 on check days"
+     },
+     {
+      "at": 1763800730.0,
+      "details": {
+       "split": "practice",
+       "version": 3
+      },
+      "text": "Version 3 scored 0.690 on practice days"
+     },
+     {
+      "at": 1763800660.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 1,
+       "version": 3
+      },
+      "text": "Proposed version 3"
+     },
+     {
+      "at": 1763800505.0,
+      "details": {
+       "split": "check",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.660 on check days"
+     },
+     {
+      "at": 1763800445.0,
+      "details": {
+       "split": "practice",
+       "version": 2
+      },
+      "text": "Version 2 scored 0.660 on practice days"
+     },
+     {
+      "at": 1763800375.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 1,
+       "version": 2
+      },
+      "text": "Proposed version 2"
+     },
+     {
+      "at": 1763800220.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 1"
+     },
+     {
+      "at": 1763800220.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen days: 0.640"
+     },
+     {
+      "at": 1763800160.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.620)"
+     },
+     {
+      "at": 1763800070.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.620"
+     },
+     {
+      "at": 1763800000.0,
+      "details": {
+       "run_id": "9d0e7c21-3a5b-4f6e-8c9d-000000000c04"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $15.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.0365148371670111,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.62,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": null,
+     "looks": 2,
+     "overridden": false,
+     "pin_looks": 2,
+     "readable": true,
+     "room": 10,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 4,
+     "practice": 4,
+     "unseen": 2
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "0b22fc281a9807eafa456a012ed5a2d2ddee74a0",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.096
+    },
+    "run_id": "9d0e7c21-3a5b-4f6e-8c9d-000000000c04",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 2.1460000000000004,
+    "started_at": 1763800000.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.62,
+      "practice": 0.62,
+      "unseen": 0.64,
+      "version": 1
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.62,
+      "practice": 0.62,
+      "unseen": 0.64,
+      "unseen_mean": 0.64,
+      "version": 1
+     },
+     "best_vs_baseline": "better",
+     "needs": {
+      "card_id": "9d0e7c21-3a5b-4f6e-8c9d-000000000c04:card1",
+      "kind": "approve",
+      "version": 3
+     },
+     "now": {
+      "best_of": 3,
+      "building_on": 3,
+      "cost_cap_usd": 15.0,
+      "iteration": 2,
+      "iterations": 10,
+      "spent_usd": 2.1460000000000004,
+      "step": "proposing",
+      "trying_version": null,
+      "waiting_for_ok": true
+     },
+     "pending": {
+      "bar": 0.0365148371670111,
+      "improvement": 0.07,
+      "unseen": 0.71,
+      "version": 3
+     }
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.62,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 1
+      },
+      {
+       "check": 0.6599999999999999,
+       "cost_per_run": 0.08,
+       "status": "not_picked",
+       "version": 2
+      },
+      {
+       "check": 0.7,
+       "cost_per_run": 0.08,
+       "status": "carded",
+       "version": 3
+      },
+      {
+       "check": 0.64,
+       "cost_per_run": 0.08,
+       "status": "not_picked",
+       "version": 4
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 1.698,
+      "iteration": 1,
+      "outcome": "card",
+      "parent": 1,
+      "picked": 3,
+      "tried": 3
+     }
+    ],
+    "weakness": []
+   },
+   "key": "pending",
+   "now": 1763801155.0
+  },
+  "c4b2a8f0-91d3-4e6a-b7c5-000000000c03": {
+   "detail": {
+    "card": null,
+    "chart": {
+     "band": "rough",
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.61,
+      "unseen_mean": 0.61,
+      "version": 1
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.448
+      },
+      {
+       "iteration": 1,
+       "usd": 0.05
+      },
+      {
+       "iteration": 2,
+       "usd": 0.05
+      },
+      {
+       "iteration": 3,
+       "usd": 0.05
+      }
+     ],
+     "noise_band": null,
+     "points": [
+      {
+       "bar": null,
+       "check": 0.6,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.6,
+       "status": "start",
+       "unseen": 0.61,
+       "unseen_mean": 0.61,
+       "version": 1
+      }
+     ],
+     "rough_band": {
+      "center": 0.61,
+      "half_width": 0.0365148371670109,
+      "label": "rough, from 3 re-runs",
+      "reruns": 3,
+      "version": 1
+     }
+    },
+    "cost_cap_usd": 8.0,
+    "feed": [
+     {
+      "at": 1763714270.0,
+      "details": {
+       "reason": "crashes"
+      },
+      "text": "Stopped: 3 crashes in a row"
+     },
+     {
+      "at": 1763714270.0,
+      "details": {
+       "iteration": 3,
+       "key": "w6.i3.c1.propose"
+      },
+      "text": "A proposal crashed: the writer stopped with an error"
+     },
+     {
+      "at": 1763714120.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 10: building on version 1"
+     },
+     {
+      "at": 1763714120.0,
+      "details": {
+       "iteration": 2,
+       "key": "w5.i2.c1.propose"
+      },
+      "text": "A proposal crashed: the writer stopped with an error"
+     },
+     {
+      "at": 1763713970.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 1"
+     },
+     {
+      "at": 1763713970.0,
+      "details": {
+       "iteration": 1,
+       "key": "w4.i1.c1.propose"
+      },
+      "text": "A proposal crashed: the writer stopped with an error"
+     },
+     {
+      "at": 1763713820.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 1"
+     },
+     {
+      "at": 1763713820.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on unseen days: 0.610"
+     },
+     {
+      "at": 1763713760.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.600)"
+     },
+     {
+      "at": 1763713670.0,
+      "details": {
+       "version": 1
+      },
+      "text": "Scored version 1 on practice days: 0.600"
+     },
+     {
+      "at": 1763713600.0,
+      "details": {
+       "run_id": "c4b2a8f0-91d3-4e6a-b7c5-000000000c03"
+      },
+      "text": "Started: improving version 1 for up to 10 tries; cost cap $8.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.0365148371670109,
+     "baseline": true,
+     "caveat": "rough, from 3 re-runs",
+     "check_items": 20,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": true,
+     "source": "first_estimate",
+     "unseen_items": 12
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.6,
+     "state": "inside",
+     "version": 1
+    },
+    "hygiene": {
+     "cap": 12,
+     "fresh_at": 12,
+     "line": null,
+     "looks": 1,
+     "overridden": false,
+     "pin_looks": 1,
+     "readable": true,
+     "room": 11,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 12,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 6
+    },
+    "labels": {
+     "check": "check days",
+     "practice": "practice days",
+     "unseen": "unseen days"
+    },
+    "looks": {
+     "check": 1,
+     "practice": 1,
+     "unseen": 1
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Schedules your day to match your calendar",
+     "name": "calendar",
+     "noun": "day",
+     "noun_plural": "days",
+     "primary": "match_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "36227b9cf4e294ed341dc38d86dbee10522a00b5",
+     "repo": "mc-loop-calendar"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.048
+    },
+    "run_id": "c4b2a8f0-91d3-4e6a-b7c5-000000000c03",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 0.5980000000000001,
+    "started_at": 1763713600.0,
+    "status": "stopped",
+    "stop_reason": "crashes",
+    "story": {
+     "active": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.61,
+      "version": 1
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.6,
+      "practice": 0.6,
+      "unseen": 0.61,
+      "unseen_mean": 0.61,
+      "version": 1
+     },
+     "best_vs_baseline": null,
+     "needs": {
+      "card_id": null,
+      "kind": "nothing",
+      "version": null
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 1,
+      "cost_cap_usd": 8.0,
+      "iteration": 3,
+      "iterations": 10,
+      "spent_usd": 0.5980000000000001,
+      "step": "stopped",
+      "trying_version": null,
+      "waiting_for_ok": false
+     },
+     "pending": null
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 3,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.6,
+       "cost_per_run": 0.08,
+       "status": "start",
+       "version": 1
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.05,
+      "iteration": 1,
+      "outcome": "crash",
+      "parent": 1,
+      "picked": null,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.05,
+      "iteration": 2,
+      "outcome": "crash",
+      "parent": 1,
+      "picked": null,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.05,
+      "iteration": 3,
+      "outcome": "crash",
+      "parent": 1,
+      "picked": null,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "crash-streak",
+   "now": 1763714280.0
+  },
+  "e8f7d6c5-b4a3-4291-8f7e-000000000c05": {
+   "detail": {
+    "card": {
+     "against": 3,
+     "bar": 0.028284271247461926,
+     "commit": "0000000000000000000000000000000000000002",
+     "cost_usd": 0.43800000000000017,
+     "gates": [
+      {
+       "code": "passed",
+       "gate": "scope",
+       "passed": true,
+       "reason": "Edited only harness/"
+      },
+      {
+       "code": "passed",
+       "gate": "tamper",
+       "passed": true,
+       "reason": "Grader files unchanged"
+      },
+      {
+       "code": "passed",
+       "gate": "repeat",
+       "passed": true,
+       "reason": "A new version"
+      },
+      {
+       "code": "passed",
+       "gate": "budget",
+       "passed": true,
+       "reason": "Within the size budget (10 of 1,500 lines)"
+      },
+      {
+       "code": "passed",
+       "gate": "rung",
+       "passed": true,
+       "reason": "Patch within the limit: 4 of 40 changed lines (added + removed)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on practice tasks"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on check tasks"
+      },
+      {
+       "code": "passed",
+       "gate": "check_score",
+       "passed": true,
+       "reason": "Better than version 4 on check tasks (0.660 against 0.580)"
+      },
+      {
+       "code": "passed",
+       "gate": "hard_checks",
+       "passed": true,
+       "reason": "Every check passed on unseen tasks"
+      },
+      {
+       "code": "passed",
+       "gate": "noise_floor",
+       "passed": true,
+       "reason": "Better by 0.160, more than the noise (0.028)"
+      },
+      {
+       "code": "passed",
+       "gate": "item_check",
+       "passed": true,
+       "reason": "Broke 0 tasks that used to pass (allowed 1)"
+      },
+      {
+       "code": "passed",
+       "gate": "cost_quality",
+       "passed": true,
+       "reason": "Cost per run within 20% of its parent's"
+      }
+     ],
+     "id": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card2",
+     "improvement": 0.16000000000000003,
+     "parent": 4,
+     "replaces": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card1",
+     "status": "pending",
+     "unseen_items": 8,
+     "unseen_looks": 3,
+     "version": 5
+    },
+    "chart": {
+     "band": "full",
+     "baseline": {
+      "check": 0.5,
+      "practice": 0.5,
+      "unseen": 0.5,
+      "unseen_mean": 0.5,
+      "version": 3
+     },
+     "ceilings": [],
+     "cost_per_iteration": [
+      {
+       "iteration": 0,
+       "usd": 0.192
+      },
+      {
+       "iteration": 1,
+       "usd": 0.43800000000000006
+      },
+      {
+       "iteration": 2,
+       "usd": 0.43800000000000006
+      }
+     ],
+     "noise_band": {
+      "center": 0.5,
+      "half_width": 0.028284271247461926
+     },
+     "points": [
+      {
+       "bar": null,
+       "check": 0.5,
+       "improvement": null,
+       "label": null,
+       "parent": null,
+       "practice": 0.5,
+       "status": "start",
+       "unseen": 0.5,
+       "unseen_mean": 0.5,
+       "version": 3
+      },
+      {
+       "bar": 0.028284271247461926,
+       "check": 0.58,
+       "improvement": 0.10000000000000002,
+       "label": "better",
+       "parent": 3,
+       "practice": 0.56,
+       "status": "superseded",
+       "unseen": 0.6,
+       "unseen_mean": 0.6,
+       "version": 4
+      },
+      {
+       "bar": 0.028284271247461926,
+       "check": 0.66,
+       "improvement": 0.16000000000000003,
+       "label": "better",
+       "parent": 4,
+       "practice": 0.6,
+       "status": "carded",
+       "unseen": 0.66,
+       "unseen_mean": 0.66,
+       "version": 5
+      }
+     ],
+     "rough_band": null
+    },
+    "cost_cap_usd": 25.0,
+    "feed": [
+     {
+      "at": 1763800890.0,
+      "details": {
+       "iteration": 3
+      },
+      "text": "Try 3 of 10: building on version 5, waiting for your OK"
+     },
+     {
+      "at": 1763800890.0,
+      "details": {
+       "card": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card2",
+       "replaces": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card1",
+       "version": 5
+      },
+      "text": "Version 5 is better than the active version 3 beyond the noise (+0.160; the bar was 0.028) and builds on 4; approve 5 instead?"
+     },
+     {
+      "at": 1763800890.0,
+      "details": {
+       "split": "unseen",
+       "version": 5
+      },
+      "text": "Version 5 scored 0.660 on unseen tasks: better than version 3, beyond the noise"
+     },
+     {
+      "at": 1763800840.0,
+      "details": {
+       "split": "check",
+       "version": 5
+      },
+      "text": "Version 5 scored 0.660 on check tasks"
+     },
+     {
+      "at": 1763800780.0,
+      "details": {
+       "split": "practice",
+       "version": 5
+      },
+      "text": "Version 5 scored 0.600 on practice tasks"
+     },
+     {
+      "at": 1763800710.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000002",
+       "parent": 4,
+       "version": 5
+      },
+      "text": "Proposed version 5"
+     },
+     {
+      "at": 1763800555.0,
+      "details": {
+       "iteration": 2
+      },
+      "text": "Try 2 of 10: building on version 4, waiting for your OK"
+     },
+     {
+      "at": 1763800555.0,
+      "details": {
+       "card": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card1",
+       "version": 4
+      },
+      "text": "Version 4 beat version 3 on 8 unseen tasks by more than the noise (+0.100; the bar was 0.028): waiting for your OK"
+     },
+     {
+      "at": 1763800555.0,
+      "details": {
+       "split": "unseen",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.600 on unseen tasks: better than version 3, beyond the noise"
+     },
+     {
+      "at": 1763800505.0,
+      "details": {
+       "split": "check",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.580 on check tasks"
+     },
+     {
+      "at": 1763800445.0,
+      "details": {
+       "split": "practice",
+       "version": 4
+      },
+      "text": "Version 4 scored 0.560 on practice tasks"
+     },
+     {
+      "at": 1763800375.0,
+      "details": {
+       "commit": "0000000000000000000000000000000000000001",
+       "parent": 3,
+       "version": 4
+      },
+      "text": "Proposed version 4"
+     },
+     {
+      "at": 1763800220.0,
+      "details": {
+       "iteration": 1
+      },
+      "text": "Try 1 of 10: building on version 3"
+     },
+     {
+      "at": 1763800220.0,
+      "details": {
+       "version": 3
+      },
+      "text": "Scored version 3 on unseen tasks: 0.500"
+     },
+     {
+      "at": 1763800160.0,
+      "details": {
+       "version": 3
+      },
+      "text": "Measured the noise: version 3 scored 3 times on check tasks (average 0.500)"
+     },
+     {
+      "at": 1763800070.0,
+      "details": {
+       "version": 3
+      },
+      "text": "Scored version 3 on practice tasks: 0.500"
+     },
+     {
+      "at": 1763800000.0,
+      "details": {
+       "run_id": "e8f7d6c5-b4a3-4291-8f7e-000000000c05"
+      },
+      "text": "Started: improving version 3 for up to 10 tries; cost cap $25.00"
+     }
+    ],
+    "format": 1,
+    "gain": {
+     "bar": 0.028284271247461926,
+     "baseline": true,
+     "caveat": null,
+     "check_items": 8,
+     "margin": 0.02,
+     "points": true,
+     "repeats": 1,
+     "reruns": 3,
+     "rough": false,
+     "source": "judged",
+     "unseen_items": 8
+    },
+    "headroom": {
+     "baseline": true,
+     "direction": "max",
+     "high": 0.7,
+     "low": 0.3,
+     "share": 0.5,
+     "state": "inside",
+     "version": 3
+    },
+    "hygiene": {
+     "cap": 8,
+     "fresh_at": 8,
+     "line": null,
+     "looks": 3,
+     "overridden": false,
+     "pin_looks": 3,
+     "readable": true,
+     "room": 5,
+     "segment": null,
+     "segments": [],
+     "state": "ok",
+     "unseen": 8,
+     "used_up": false,
+     "used_up_line": null,
+     "warn_at": 4
+    },
+    "labels": {
+     "check": "check tasks",
+     "practice": "practice tasks",
+     "unseen": "unseen tasks"
+    },
+    "looks": {
+     "check": 3,
+     "practice": 3,
+     "unseen": 3
+    },
+    "loop": {
+     "direction": "max",
+     "goal": "Writes small dashboard steps that pass their hidden tests",
+     "name": "pipeline",
+     "noun": "task",
+     "noun_plural": "tasks",
+     "primary": "pass_rate",
+     "rung": "5B"
+    },
+    "meta": {
+     "pin_commit": "e7c6ad71403de75e27b3bcea3fbff280931cc812",
+     "repo": "mc-loop-pipeline"
+    },
+    "ref_mirror": "ok",
+    "repeats": {
+     "extra_usd": 0.0,
+     "runs": 1,
+     "unseen_cost_usd": 0.096
+    },
+    "run_id": "e8f7d6c5-b4a3-4291-8f7e-000000000c05",
+    "slices": null,
+    "slices_ignored": 0,
+    "spent_usd": 1.0680000000000003,
+    "started_at": 1763800000.0,
+    "status": "running",
+    "stop_reason": null,
+    "story": {
+     "active": {
+      "check": 0.5,
+      "practice": 0.5,
+      "unseen": 0.5,
+      "version": 3
+     },
+     "advice": [],
+     "baseline": {
+      "check": 0.5,
+      "practice": 0.5,
+      "unseen": 0.5,
+      "unseen_mean": 0.5,
+      "version": 3
+     },
+     "best_vs_baseline": "better",
+     "needs": {
+      "card_id": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card2",
+      "kind": "approve",
+      "version": 5
+     },
+     "now": {
+      "best_of": 1,
+      "building_on": 5,
+      "cost_cap_usd": 25.0,
+      "iteration": 3,
+      "iterations": 10,
+      "spent_usd": 1.0680000000000003,
+      "step": "proposing",
+      "trying_version": null,
+      "waiting_for_ok": true
+     },
+     "pending": {
+      "bar": 0.028284271247461926,
+      "improvement": 0.16000000000000003,
+      "unseen": 0.66,
+      "version": 5
+     }
+    },
+    "streaks": {
+     "crash_limit": 3,
+     "crashes": 0,
+     "plateau": 4,
+     "turndowns": 0
+    },
+    "superseded": [
+     {
+      "against": 3,
+      "bar": 0.028284271247461926,
+      "commit": "0000000000000000000000000000000000000001",
+      "cost_usd": 0.4380000000000001,
+      "gates": [
+       {
+        "code": "passed",
+        "gate": "scope",
+        "passed": true,
+        "reason": "Edited only harness/"
+       },
+       {
+        "code": "passed",
+        "gate": "tamper",
+        "passed": true,
+        "reason": "Grader files unchanged"
+       },
+       {
+        "code": "passed",
+        "gate": "repeat",
+        "passed": true,
+        "reason": "A new version"
+       },
+       {
+        "code": "passed",
+        "gate": "budget",
+        "passed": true,
+        "reason": "Within the size budget (10 of 1,500 lines)"
+       },
+       {
+        "code": "passed",
+        "gate": "rung",
+        "passed": true,
+        "reason": "Patch within the limit: 4 of 40 changed lines (added + removed)"
+       },
+       {
+        "code": "passed",
+        "gate": "hard_checks",
+        "passed": true,
+        "reason": "Every check passed on practice tasks"
+       },
+       {
+        "code": "passed",
+        "gate": "hard_checks",
+        "passed": true,
+        "reason": "Every check passed on check tasks"
+       },
+       {
+        "code": "passed",
+        "gate": "check_score",
+        "passed": true,
+        "reason": "Better than version 3 on check tasks (0.580 against 0.500)"
+       },
+       {
+        "code": "passed",
+        "gate": "hard_checks",
+        "passed": true,
+        "reason": "Every check passed on unseen tasks"
+       },
+       {
+        "code": "passed",
+        "gate": "noise_floor",
+        "passed": true,
+        "reason": "Better by 0.100, more than the noise (0.028)"
+       },
+       {
+        "code": "passed",
+        "gate": "item_check",
+        "passed": true,
+        "reason": "Broke 0 tasks that used to pass (allowed 1)"
+       },
+       {
+        "code": "passed",
+        "gate": "cost_quality",
+        "passed": true,
+        "reason": "Cost per run within 20% of its parent's"
+       }
+      ],
+      "id": "e8f7d6c5-b4a3-4291-8f7e-000000000c05:card1",
+      "improvement": 0.10000000000000002,
+      "parent": 3,
+      "replaces": null,
+      "status": "superseded",
+      "unseen_items": 8,
+      "unseen_looks": 2,
+      "version": 4
+     }
+    ],
+    "tradeoff": {
+     "points": [
+      {
+       "check": 0.5,
+       "cost_per_run": 0.032,
+       "status": "start",
+       "version": 3
+      },
+      {
+       "check": 0.58,
+       "cost_per_run": 0.032,
+       "status": "superseded",
+       "version": 4
+      },
+      {
+       "check": 0.66,
+       "cost_per_run": 0.032,
+       "status": "carded",
+       "version": 5
+      }
+     ],
+     "share": 0.2,
+     "sigmas": 3.0
+    },
+    "tries": [
+     {
+      "cost_usd": 0.43800000000000006,
+      "iteration": 1,
+      "outcome": "card",
+      "parent": 3,
+      "picked": 4,
+      "tried": 1
+     },
+     {
+      "cost_usd": 0.43800000000000006,
+      "iteration": 2,
+      "outcome": "card",
+      "parent": 4,
+      "picked": 5,
+      "tried": 1
+     }
+    ],
+    "weakness": []
+   },
+   "key": "superseded",
+   "now": 1763800905.0
+  }
+ }
+}

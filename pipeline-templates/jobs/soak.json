@@ -1,0 +1,19 @@
+{
+  "id": "soak",
+  "kind": "job",
+  "title": "Real-agent soak",
+  "about": "Watches the running dashboard and collector for the minutes you pick while you use agents, and records only counts, timings, CPU and RAM; starts no agent.",
+  "env": "real",
+  "params": {
+    "minutes": {"type": "int", "min": 1, "max": 110, "default": 60},
+    "api": {"type": "app_port"}
+  },
+  "commands": [
+    {"name": "soak",
+     "argv": ["python", "-I", "-S", "tools/agents_soak.py", "--minutes", "{minutes}", "--api", "http://127.0.0.1:{api}",
+              "--out", "{out_file}"],
+     "cwd": ".",
+     "timeout": {"per": "minutes", "factor_s": 60, "plus_s": 300},
+     "check": "json_summary"}
+  ]
+}

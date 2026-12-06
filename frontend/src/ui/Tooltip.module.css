@@ -1,0 +1,11 @@
+.content {
+  max-width: 280px;
+  font-size: var(--fs-meta);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+  box-shadow: var(--shadow);
+  padding: 6px 10px;
+  z-index: 50;
+}

@@ -1,0 +1,8 @@
+Practice items (train/) and check items (dev/), one JSON file each.
+
+The proposer may read these and the failure details of practice items. It never sees per-item results of the unseen
+items (immutable/holdout/).
+
+data/private/ holds raw inputs (for example a calendar export). It is git-ignored, never committed and never read by
+the dashboard. A split script that turns raw inputs into items belongs here too (data/split.py), and writes only the
+fields the task needs.

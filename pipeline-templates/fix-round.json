@@ -1,0 +1,48 @@
+{
+  "id": "fix-round",
+  "title": "Fix round",
+  "prompt": "This is fix round {fix_round} of the step whose brief is {brief_path}. You continue your earlier session. The second reviewer's launch {reviewer_launch} wrote its findings, and the launcher copied them to {review_report} at the top of this worktree. Read it, and fix each finding you accept; for one you reject, say why in your report.\nDo not commit: the launcher takes a snapshot when you stop.\nAdd a section 'Fix round {fix_round}' to the implementer's report, {implementer_report}, listing each finding id and what you did. Then write fix-result-{launch}.json: a JSON object with exactly two keys, \"fixed\" and \"skipped\", each a whole number from 0 to 999, and nothing else. Then stop.",
+  "permission_mode": "acceptEdits",
+  "models": [
+    "opus",
+    "sonnet"
+  ],
+  "allowed_tools": [
+    "Read",
+    "Glob",
+    "Grep",
+    "Edit(**/*.py)",
+    "Edit(**/*.ts)",
+    "Edit(**/*.tsx)",
+    "Edit(**/*.css)",
+    "Edit(**/*.md)",
+    "Edit(**/*.json)",
+    "Edit(**/*.rs)",
+    "Edit(**/*.toml)",
+    "Edit(**/*.html)",
+    "Write(**/*.py)",
+    "Write(**/*.ts)",
+    "Write(**/*.tsx)",
+    "Write(**/*.css)",
+    "Write(**/*.md)",
+    "Write(**/*.json)",
+    "Write(**/*.rs)",
+    "Write(**/*.toml)",
+    "Write(**/*.html)",
+    "Write(fix-result-*.json)"
+  ],
+  "disallowed_tools": [
+    "Bash",
+    "PowerShell",
+    "WebFetch",
+    "WebSearch",
+    "Task",
+    "Agent",
+    "Read(~/.claude/**)",
+    "Read(//**/MissionControl/app-secret)",
+    "Read(//**/MissionControl/ingest-token)",
+    "Read(//**/MissionControl/**/*.key)"
+  ],
+  "max_turns": 120,
+  "report_path": "{implementer_report}"
+}

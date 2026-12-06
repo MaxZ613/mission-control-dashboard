@@ -1,0 +1,167 @@
+/*
+ * Design tokens (plan §4). Dark is the default on :root; light, accent and density override it through attributes on
+ * <html>. tokens.ts holds the same values for SVG code, and a test checks the two copies match: change both.
+ *
+ * Breakpoints (media queries cannot use variables): 1100px (spans 3, 4, 5, 7 become 6; sidebar collapses to icons)
+ * and 720px (every span becomes 12; sidebar becomes a top bar). Page padding is 32px, 24px at <= 1100, 16px at <= 720.
+ */
+
+:root {
+  /* colour: dark */
+  --bg: #07090d;
+  --glow:
+    radial-gradient(1200px 600px at 10% -10%, rgba(34, 211, 238, 0.1), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(129, 140, 248, 0.1), transparent 60%);
+  --side: rgba(255, 255, 255, 0.025);
+  --card: rgba(255, 255, 255, 0.035);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  --text: #e8edf2;
+  --muted: #8d99a6;
+  --track: rgba(255, 255, 255, 0.08);
+  --hover: rgba(255, 255, 255, 0.05);
+  --accent2: #818cf8;
+  --amber: #fbbf24;
+  --red: #fb7185;
+  --green: #34d399;
+  --bg-tests: #60a5fa; /* 5.2 BG: the (dashed) ring of an idle run whose background test run is still going; blue,
+                          not teal, so it never reads as green (the user, 2026-11-27) */
+  --ring-neutral: #b8c2cd; /* 5.2 BG: the ring of an idle run with other background work (stronger than muted) */
+  --knob: #ffffff;
+  --close-hover: #c42b1c; /* the window Close button on hover, as the system draws it, in both themes */
+  --close-hover-text: #ffffff;
+  --chip-alpha: 12%;
+
+  /* accent: cyan (default), dark values */
+  --accent: #22d3ee;
+  --chip-text: #67e8f9;
+  --on-accent: #04121a;
+  --chip: color-mix(in srgb, var(--accent) var(--chip-alpha), transparent);
+  --focus-ring: 2px solid var(--accent);
+  --focus-offset: 2px;
+
+  /* type scale */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --fs-title: 20px;
+  --fs-clock: 34px;
+  --fs-panel: 14px;
+  --fs-meta: 12px;
+  --fs-body: 14px;
+  --fs-secondary: 12px;
+  --fs-big: 44px;
+  --fs-price: 18px;
+  --fs-gauge: 28px;
+  --fs-ring: 19px;
+  --fs-log: 13px;
+  --fs-button: 13px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* shape and space (comfortable) */
+  --radius-card: 20px;
+  --pad-card: 20px 22px;
+  --pad-card-x: 22px;
+  --gap: 20px;
+  --fs-base: 15px;
+  --radius-nav: 12px;
+  --radius-seg: 10px;
+  --radius-chip: 8px;
+  --radius-toggle: 8px; /* switches, buttons and status pills are rounded rectangles (user, 2026-11-14); dots keep --radius-pill */
+  --radius-pill: 999px;
+  --target: 44px;
+  --seg-height: 40px;
+  --swatch: 36px;
+  --toggle-w: 48px;
+  --toggle-h: 28px;
+  --sidebar-w: 248px;
+  --page-max: 2400px;
+  --page-pad: 32px;
+}
+
+:root[data-theme="light"] {
+  --bg: #eef2f6;
+  --glow:
+    radial-gradient(1200px 600px at 10% -10%, rgba(8, 145, 178, 0.1), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(99, 102, 241, 0.1), transparent 60%);
+  --side: rgba(255, 255, 255, 0.6);
+  --card: #ffffff;
+  --card-border: rgba(15, 23, 42, 0.07);
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.06);
+  --text: #0f172a;
+  --muted: #5b6675;
+  --track: rgba(15, 23, 42, 0.08);
+  --hover: rgba(15, 23, 42, 0.04);
+  --accent2: #6366f1;
+  --amber: #b45309;
+  --red: #e11d48;
+  --green: #047857;
+  --bg-tests: #1d4ed8;
+  --ring-neutral: #475569;
+  --chip-alpha: 10%;
+
+  --accent: #0891b2;
+  --chip-text: #0e7490;
+  --on-accent: #04121a;
+}
+
+/* accents: dark values (the attribute may sit on :root next to data-theme="dark") */
+:root[data-accent="cyan"] {
+  --accent: #22d3ee;
+  --chip-text: #67e8f9;
+  --on-accent: #04121a;
+}
+:root[data-accent="violet"] {
+  --accent: #a78bfa;
+  --chip-text: #c4b5fd;
+  --on-accent: #04121a;
+}
+:root[data-accent="emerald"] {
+  --accent: #34d399;
+  --chip-text: #6ee7b7;
+  --on-accent: #04121a;
+}
+:root[data-accent="amber"] {
+  --accent: #f59e0b;
+  --chip-text: #fcd34d;
+  --on-accent: #04121a;
+}
+
+/* accents: light values */
+:root[data-theme="light"][data-accent="cyan"] {
+  --accent: #0891b2;
+  --chip-text: #0e7490;
+  --on-accent: #04121a;
+}
+:root[data-theme="light"][data-accent="violet"] {
+  --accent: #7c3aed;
+  --chip-text: #6d28d9;
+  --on-accent: #ffffff;
+}
+:root[data-theme="light"][data-accent="emerald"] {
+  --accent: #047857;
+  --chip-text: #047857;
+  --on-accent: #ffffff;
+}
+:root[data-theme="light"][data-accent="amber"] {
+  --accent: #b45309;
+  --chip-text: #92400e;
+  --on-accent: #ffffff;
+}
+
+/* density */
+:root[data-density="comfortable"] {
+  --radius-card: 20px;
+  --pad-card: 20px 22px;
+  --pad-card-x: 22px; /* the two halves of --pad-card: a scrolling card body reaches out to the card's edge by this much */
+  --gap: 20px;
+  --fs-base: 15px;
+}
+:root[data-density="compact"] {
+  --radius-card: 16px;
+  --pad-card: 14px 16px;
+  --pad-card-x: 16px;
+  --gap: 14px;
+  --fs-base: 14px;
+}

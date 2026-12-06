@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "generated_by": "tools/demo_loops.py --write-realistic",
+  "key": "approved",
+  "earlier_feed": [
+    {
+      "at": 1763282730.0,
+      "text": "Stopped: the next step would pass the cost cap ($2.70 spent of $3.00)",
+      "details": {
+        "reason": "cost_cap",
+        "estimate": 0.6
+      }
+    },
+    {
+      "at": 1763282730.0,
+      "text": "Version 4 rejected by the rules: only +0.030, within the noise (0.037)",
+      "details": {
+        "version": 4,
+        "gate": "noise_floor",
+        "reason": "within_noise",
+        "commit": "f2906abbb003674456e7bd24d3bd892252f4c928"
+      }
+    },
+    {
+      "at": 1763282730.0,
+      "text": "Version 4 scored 0.640 on unseen days: within the noise of version 1",
+      "details": {
+        "version": 4,
+        "split": "unseen"
+      }
+    },
+    {
+      "at": 1763282680.0,
+      "text": "Version 4 scored 0.660 on check days",
+      "details": {
+        "version": 4,
+        "split": "check"
+      }
+    },
+    {
+      "at": 1763282620.0,
+      "text": "Version 4 scored 0.640 on practice days",
+      "details": {
+        "version": 4,
+        "split": "practice"
+      }
+    },
+    {
+      "at": 1763282550.0,
+      "text": "Proposed version 4",
+      "details": {
+        "version": 4,
+        "commit": "f2906abbb003674456e7bd24d3bd892252f4c928",
+        "parent": 2
+      }
+    },
+    {
+      "at": 1763282400.0,
+      "text": "Try 3 of 5: building on version 2, waiting for your OK",
+      "details": {
+        "iteration": 3
+      }
+    },
+    {
+      "at": 1763282400.0,
+      "text": "Version 3 crashed: the grader stopped with an error",
+      "details": {
+        "version": 3,
+        "key": "w9.i2.c1.dev"
+      }
+    },
+    {
+      "at": 1763282330.0,
+      "text": "Proposed version 3",
+      "details": {
+        "version": 3,
+        "commit": "3975dfd2035d557f709b8e81599894e3246537d5",
+        "parent": 2
+      }
+    },
+    {
+      "at": 1763282180.0,
+      "text": "Try 2 of 5: building on version 2, waiting for your OK",
+      "details": {
+        "iteration": 2
+      }
+    },
+    {
+      "at": 1763282180.0,
+      "text": "Version 2 beat version 1 on 12 unseen days by more than the noise (+0.050; the bar was 0.037): waiting for your OK",
+      "details": {
+        "version": 2,
+        "card": "0d1e2f30-4a5b-4c6d-8e7f-000000000c0e:card1"
+      }
+    },
+    {
+      "at": 1763282180.0,
+      "text": "Version 2 scored 0.660 on unseen days: better than version 1, beyond the noise",
+      "details": {
+        "version": 2,
+        "split": "unseen"
+      }
+    },
+    {
+      "at": 1763282130.0,
+      "text": "Version 2 scored 0.630 on check days",
+      "details": {
+        "version": 2,
+        "split": "check"
+      }
+    },
+    {
+      "at": 1763282070.0,
+      "text": "Version 2 scored 0.650 on practice days",
+      "details": {
+        "version": 2,
+        "split": "practice"
+      }
+    },
+    {
+      "at": 1763282000.0,
+      "text": "Proposed version 2",
+      "details": {
+        "version": 2,
+        "commit": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5",
+        "parent": 1
+      }
+    },
+    {
+      "at": 1763281850.0,
+      "text": "Try 1 of 5: building on version 1",
+      "details": {
+        "iteration": 1
+      }
+    },
+    {
+      "at": 1763281850.0,
+      "text": "Scored version 1 on unseen days: 0.610",
+      "details": {
+        "version": 1
+      }
+    },
+    {
+      "at": 1763281800.0,
+      "text": "Measured the noise: version 1 scored 3 times on check days (average 0.600)",
+      "details": {
+        "version": 1
+      }
+    },
+    {
+      "at": 1763281740.0,
+      "text": "Running a check again: it was lost in a restart",
+      "details": {
+        "key": "w4.setup.dev"
+      }
+    },
+    {
+      "at": 1763281730.0,
+      "text": "Setting up crashed: the grader stopped with an error",
+      "details": {
+        "key": "w3.setup.dev",
+        "split": "check"
+      }
+    },
+    {
+      "at": 1763281670.0,
+      "text": "Scored version 1 on practice days: 0.600",
+      "details": {
+        "version": 1
+      }
+    },
+    {
+      "at": 1763281640.0,
+      "text": "Free check 1 of 1 scored 0.550 on check days (no AI, no cost)",
+      "details": {
+        "check": 1
+      }
+    },
+    {
+      "at": 1763281600.0,
+      "text": "Started: improving version 1 for up to 5 tries; cost cap $3.00",
+      "details": {
+        "run_id": "0d1e2f30-4a5b-4c6d-8e7f-000000000c0e"
+      }
+    }
+  ]
+}

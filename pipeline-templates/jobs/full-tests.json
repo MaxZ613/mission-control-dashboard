@@ -1,0 +1,18 @@
+{
+  "id": "full-tests",
+  "kind": "job",
+  "title": "Full test run",
+  "about": "Runs every test on a fresh copy of the code at the commit you pick; the copy and its branch stay after the run.",
+  "env": "sandbox",
+  "params": {
+    "commit": {"type": "commit"}
+  },
+  "where": {"worktree": "commit"},
+  "commands": [
+    {"name": "pytest",
+     "argv": ["python", "-m", "pytest", "-q"],
+     "cwd": ".",
+     "timeout_s": 5400,
+     "check": "pytest"}
+  ]
+}

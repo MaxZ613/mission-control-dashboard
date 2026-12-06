@@ -1,0 +1,63 @@
+"""Planted bugs of 5.2 SX (the early stop and the progress file of tools/mutation_check.py). Prefix "smx:" ("sx:" is an
+older step's). Run only against tests/test_mutation_early_stop_sx.py and tests/test_mutation_steps_mp.py."""
+
+T = "tools/mutation_check.py"
+
+MUTANTS = [
+    (T, "BASELINE_SHARE = 0.6", "BASELINE_SHARE = 0.9", "smx: the slow-baseline line is 90% of the timeout, not 60%"),
+    (T, "    return seconds > BASELINE_SHARE * timeout", "    return seconds >= BASELINE_SHARE * timeout",
+     "smx: a baseline exactly at the line already stops"),
+    (T, "    return seconds > BASELINE_SHARE * timeout", "    return seconds > BASELINE_SHARE * timeout * 2",
+     "smx: the slow-baseline line is doubled"),
+    (T, "EARLY_STOP_COUNT = 3\n", "EARLY_STOP_COUNT = 2\n", "smx: two early timeouts are enough to stop"),
+    (T, "EARLY_STOP_COUNT = 3\n", "EARLY_STOP_COUNT = 4\n", "smx: four early timeouts are needed to stop"),
+    (T, 'all(o == "hung" for o in outcomes[:EARLY_STOP_COUNT])', 'any(o == "hung" for o in outcomes[:EARLY_STOP_COUNT])',
+     "smx: any early timeout stops, not all of the first three"),
+    (T, 'all(o == "hung" for o in outcomes[:EARLY_STOP_COUNT])', 'all(o == "hung" for o in outcomes)',
+     "smx: every finished one must be a timeout, not the first three"),
+    (T, 'all(o == "hung" for o in outcomes[:EARLY_STOP_COUNT])', 'all(o != "caught" for o in outcomes[:EARLY_STOP_COUNT])',
+     "smx: a survivor counts like a timeout for the early stop"),
+    (T, "    if not targeted and not args.keep_going and baseline_too_slow(first_pass_s, args.timeout):",
+     "    if not targeted and baseline_too_slow(first_pass_s, args.timeout):",
+     "smx: --keep-going does not skip the slow-baseline check"),
+    (T, "    if not targeted and not args.keep_going and baseline_too_slow(first_pass_s, args.timeout):",
+     "    if not args.keep_going and baseline_too_slow(first_pass_s, args.timeout):",
+     "smx: the targeted coverage pass is held to the slow-baseline line"),
+    (T, "            if not args.keep_going and early_stop_due(progress.outcomes()):",
+     "            if early_stop_due(progress.outcomes()):", "smx: --keep-going does not turn the early stop off"),
+    (T, "            if STOP.is_set():\n                return\n            r = run_mutant(",
+     "            r = run_mutant(", "smx: workers take planted bugs after the stop"),
+    (T, "            if STOP.is_set():  # 5.2 SX: a run cut short by the early stop is not a result\n                return\n",
+     "", "smx: a run cut short by the stop is kept as a result"),
+    (T, "                stop_children(workdirs)\n", "", "smx: the early stop leaves the pytest children running"),
+    (T, "            if any(cwd == r or cwd.startswith(r + os.sep) for r in roots):",
+     "            if True:", "smx: stop_children ends every child of the tool, not only the workers'"),
+    # (re-anchored by 5.2 RW; its three "final progress state" planted bugs were retired with that state: the live
+    #  file now follows tools/run_progress.py's contract and is removed at the end, pinned by tools/mutants/s5_2_rw.py)
+    (T, "        if args.save:\n            write_json_atomic(Path(args.save), results)  # 5.2 DF: a stop (or a crash) never leaves half a file\n        clean_scratch(scratch)\n        return 2",
+     "        clean_scratch(scratch)\n        return 2", "smx: an early stop does not save what finished"),
+    (T, "    STOP.clear()\n", "", "smx: a stop from an earlier run in the same process stays set"),
+    (T, '        return "stopped", "the run was stopped early", None\n', "        pass\n",
+     "smx: pytest still starts after the stop"),
+    (T, "            minutes_left = round((self.total - done) * mean / self.jobs / 60, 1)",
+     "            minutes_left = round(self.total * mean / self.jobs / 60, 1)", "smx: the estimate counts the finished ones as left"),
+    (T, "            minutes_left = round((self.total - done) * mean / self.jobs / 60, 1)",
+     "            minutes_left = round((self.total - done) * mean / 60, 1)", "smx: the estimate ignores the jobs"),
+    (T, "            minutes_left = round((self.total - done) * mean / self.jobs / 60, 1)",
+     "            minutes_left = round((self.total - done) * self.results[-1].get('seconds', 0) / self.jobs / 60, 1)",
+     "smx: the estimate uses the last time, not the mean"),
+    (T, "        if done >= EARLY_STOP_COUNT:\n            mean", "        if done >= 1:\n            mean",
+     "smx: the estimate is given after the first one"),
+    (T, "        if done >= EARLY_STOP_COUNT:\n            mean", "        if done > EARLY_STOP_COUNT:\n            mean",
+     "smx: the estimate waits for a fourth one"),
+    (T, '"survived-flaky": "survived", "hung": "timed_out"}', '"hung": "timed_out"}',
+     "smx: a flaky catch is not counted as survived"),
+    (T, '"survived-flaky": "survived", "hung": "timed_out"}', '"survived-flaky": "survived", "hung": "caught"}',
+     "smx: a timeout is counted as caught"),
+    (T, '        return {"done": done, "total": self.total, **counts,', '        return {"done": done, "total": self.total + 1, **counts,',
+     "smx: the total is wrong in the progress file"),
+    # (5.2 RW retired "rewritten in place" (the atomic write is tools/run_progress.py's, pinned by tp:), "removed with
+    #  the scratch copy" and "--progress is ignored" (the file left the scratch folder; --progress-root: rw:))
+    (T, "        with self.lock:\n            self.results.append(result)\n            self.write()\n",
+     "        with self.lock:\n            self.results.append(result)\n", "smx: the progress file is not written after each planted bug"),
+]

@@ -1,0 +1,212 @@
+/* C8: the overnight report; wi-h2: a headline, folded groups of rows, then the sentences. Tokens only. */
+
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+.since {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.headline {
+  margin: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.group {
+  min-width: 0;
+}
+
+.fold {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  width: calc(100% + 12px);
+  min-height: 32px;
+  padding: 4px 6px;
+  margin: 0 -6px;
+  border: 0;
+  border-radius: var(--radius-chip);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  text-align: left;
+  cursor: pointer;
+}
+
+.fold:hover {
+  background: var(--hover);
+}
+
+.fold:focus-visible,
+.link:focus-visible,
+.rowLink:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 1px;
+}
+
+.chevron {
+  flex: none;
+  color: var(--muted);
+  transition: transform 120ms ease;
+}
+
+.fold[aria-expanded="true"] .chevron {
+  transform: rotate(90deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
+}
+
+.dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--muted);
+}
+
+.dot[data-tone="bad"] {
+  background: var(--red);
+}
+
+.dot[data-tone="warn"] {
+  background: var(--amber);
+}
+
+.dot[data-tone="ok"] {
+  background: var(--green);
+}
+
+.groupTitle {
+  flex: 1;
+  min-width: 0;
+}
+
+.count {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.rows {
+  list-style: none;
+  margin: 0 0 4px;
+  padding: 0 0 0 20px;
+  display: grid;
+  gap: 2px;
+}
+
+.rows[hidden] {
+  display: none;
+}
+
+/* time, name, pill: the name takes what is left and ellipsizes (names are short fixed labels) */
+.row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 28px;
+  font-size: var(--fs-secondary);
+}
+
+.time {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.name,
+.rowLink {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text);
+  font-size: var(--fs-secondary);
+}
+
+.rowLink {
+  padding: 2px 4px;
+  margin: 0 -4px;
+  border: 0;
+  border-radius: var(--radius-chip);
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.rowLink:hover {
+  background: var(--track);
+}
+
+.pill {
+  padding: 2px 8px;
+  gap: 6px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.item {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.text {
+  display: block;
+  padding: 3px 0;
+}
+
+.link {
+  display: block;
+  box-sizing: border-box;
+  width: calc(100% + 12px);
+  padding: 3px 6px;
+  margin: 0 -6px;
+  border: 0;
+  border-radius: var(--radius-chip);
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.link:hover {
+  background: var(--track);
+  color: var(--text);
+}
+
+/* what waits on you is not a run: set apart from the run counts */
+.waiting {
+  color: var(--amber);
+}

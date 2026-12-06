@@ -1,0 +1,2134 @@
+{
+  "format": 1,
+  "generated_by": "tools/demo_loops.py --write-lineage",
+  "key": "approved",
+  "lineage": {
+    "ok": true,
+    "format": 1,
+    "repo": "h:c0ffee00c0ffee01",
+    "readable": true,
+    "history_incomplete": false,
+    "entries": [
+      {
+        "id": "f06bc683dd16c7a9cf3873f0dd101119700ec597:12a1660deee6e7587a03062db52ee3804ada4160f7985aad6826353faa7e5531",
+        "number": 4,
+        "numbers": [4],
+        "commit": "f06bc683dd16c7a9cf3873f0dd101119700ec597",
+        "tree_hash": "12a1660deee6e7587a03062db52ee3804ada4160f7985aad6826353faa7e5531",
+        "rules_id": null,
+        "made_from": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+        "parent_id": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": false,
+        "edit": {
+          "files": 1,
+          "added": 10,
+          "removed": 2
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06",
+            "number": 4,
+            "iteration": 3,
+            "status": "turned_down",
+            "parent_id": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+            "scores": {
+              "train": 0.6599999999999999,
+              "dev": 0.7,
+              "holdout": 0.685
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763629000.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "9328dcb3934625e6f92aa33076a10944514a91ad:36355cd2bead39d0286986605f0f7908f7759f555d602a0e143d9d62dbb17da3",
+        "number": 3,
+        "numbers": [3],
+        "commit": "9328dcb3934625e6f92aa33076a10944514a91ad",
+        "tree_hash": "36355cd2bead39d0286986605f0f7908f7759f555d602a0e143d9d62dbb17da3",
+        "rules_id": null,
+        "made_from": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+        "parent_id": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": false,
+        "edit": {
+          "files": 1,
+          "added": 9,
+          "removed": 2
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06",
+            "number": 3,
+            "iteration": 2,
+            "status": "turned_down",
+            "parent_id": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+            "scores": {
+              "train": 0.64,
+              "dev": 0.6,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763628400.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+        "number": 2,
+        "numbers": [2],
+        "commit": "dd3c0464748307d269f59375a1e601ea2da8aca6",
+        "tree_hash": "1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+        "rules_id": null,
+        "made_from": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+        "parent_id": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+        "state": "active",
+        "decision": "user",
+        "was_active": true,
+        "edit": {
+          "files": 1,
+          "added": 8,
+          "removed": 2
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06",
+            "number": 2,
+            "iteration": 1,
+            "status": "approved",
+            "parent_id": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+            "scores": {
+              "train": 0.64,
+              "dev": 0.65,
+              "holdout": 0.68
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763627800.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "f2906abbb003674456e7bd24d3bd892252f4c928:a0e8ed0f6de8d789aa7eae3dfb6dd9a2431bf00e8be24937f0aae97e82a3a5be",
+        "number": 4,
+        "numbers": [4],
+        "commit": "f2906abbb003674456e7bd24d3bd892252f4c928",
+        "tree_hash": "a0e8ed0f6de8d789aa7eae3dfb6dd9a2431bf00e8be24937f0aae97e82a3a5be",
+        "rules_id": null,
+        "made_from": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+        "parent_id": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": false,
+        "edit": {
+          "files": 1,
+          "added": 8,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-000000000c0e",
+            "number": 4,
+            "iteration": 3,
+            "status": "turned_down",
+            "parent_id": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+            "scores": {
+              "train": 0.64,
+              "dev": 0.66,
+              "holdout": 0.64
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763282550.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "3975dfd2035d557f709b8e81599894e3246537d5:403a7f93079370fd96dee5135eb7b908c7e78b90a04ad387cee77e1088ac7f9d",
+        "number": 3,
+        "numbers": [3],
+        "commit": "3975dfd2035d557f709b8e81599894e3246537d5",
+        "tree_hash": "403a7f93079370fd96dee5135eb7b908c7e78b90a04ad387cee77e1088ac7f9d",
+        "rules_id": null,
+        "made_from": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+        "parent_id": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": false,
+        "edit": {
+          "files": 1,
+          "added": 7,
+          "removed": 2
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-000000000c0e",
+            "number": 3,
+            "iteration": 2,
+            "status": "crashed",
+            "parent_id": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+            "scores": {
+              "train": null,
+              "dev": null,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763282330.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5:294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+        "number": 2,
+        "numbers": [2],
+        "commit": "ab28fd9cfbf7edf9fedf14dff98effbc755d71f5",
+        "tree_hash": "294c7b132d493d0ea6df288a1a0dbf7fc83968bfd2e107abd409946f12cb4f7c",
+        "rules_id": null,
+        "made_from": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+        "parent_id": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+        "state": "candidate",
+        "decision": "stopped",
+        "was_active": false,
+        "edit": {
+          "files": 1,
+          "added": 6,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-000000000c0e",
+            "number": 2,
+            "iteration": 1,
+            "status": "candidate",
+            "parent_id": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+            "scores": {
+              "train": 0.65,
+              "dev": 0.63,
+              "holdout": 0.66
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763282000.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "0fb567c704409810872ecd83f2f727f1fdbb4027:a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+        "number": 1,
+        "numbers": [1],
+        "commit": "0fb567c704409810872ecd83f2f727f1fdbb4027",
+        "tree_hash": "a8db209dbc135d0cb180079ebd8597548a3966af03838399347808de1d167bc4",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "retired",
+        "decision": "user",
+        "was_active": true,
+        "edit": {
+          "files": 2,
+          "added": 14,
+          "removed": 5
+        },
+        "first_seen": null,
+        "source": "run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-000000000c0e",
+            "number": 1,
+            "iteration": 0,
+            "status": "start",
+            "parent_id": null,
+            "scores": {
+              "train": 0.6,
+              "dev": 0.6,
+              "holdout": 0.61
+            },
+            "judgement": null,
+            "gates": "not_recorded",
+            "cost_usd": 0.0,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763281600.0,
+            "decided_at": null,
+            "run_ordinal": null
+          },
+          {
+            "sim": null,
+            "run_id": "41a2b3c4-d5e6-4f70-8a9b-000000000c06",
+            "number": 1,
+            "iteration": 0,
+            "status": "start",
+            "parent_id": null,
+            "scores": {
+              "train": 0.6,
+              "dev": 0.6,
+              "holdout": 0.62
+            },
+            "judgement": null,
+            "gates": "not_recorded",
+            "cost_usd": 0.0,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": 1763627200.0,
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 2
+      },
+      {
+        "id": "1dfec02e982644d2cf47422a75ffe05fe3cf3122:31be32dee84329c6a3ac7bd2a187f846732379823f68a62d8770c20b1aa674e3",
+        "number": 34,
+        "numbers": [34],
+        "commit": "1dfec02e982644d2cf47422a75ffe05fe3cf3122",
+        "tree_hash": "31be32dee84329c6a3ac7bd2a187f846732379823f68a62d8770c20b1aa674e3",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "candidate",
+        "decision": "stopped",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 34,
+            "iteration": "not_recorded",
+            "status": "candidate",
+            "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+            "scores": {
+              "train": 0.624,
+              "dev": 0.604,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "eab9e4610a919eb35c4325f077cf37e30f9c68b0:b64ae89b6c5283992effa9d87fa61b0099beb1eb67cf9bd9f5b050937e2dbc26",
+        "number": 33,
+        "numbers": [33],
+        "commit": "eab9e4610a919eb35c4325f077cf37e30f9c68b0",
+        "tree_hash": "b64ae89b6c5283992effa9d87fa61b0099beb1eb67cf9bd9f5b050937e2dbc26",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "candidate",
+        "decision": "stopped",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 8,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 33,
+            "iteration": "not_recorded",
+            "status": "candidate",
+            "parent_id": "not_recorded",
+            "scores": {
+              "train": 0.618,
+              "dev": 0.598,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "b3bb33edfdc84a926d6e7780f29edeaec2c4004d:78a3ee5a0ef09c57cf3888cd89112553099049c5fe3129dfa4d1ba07698ce9b7",
+        "number": 32,
+        "numbers": [32],
+        "commit": "b3bb33edfdc84a926d6e7780f29edeaec2c4004d",
+        "tree_hash": "78a3ee5a0ef09c57cf3888cd89112553099049c5fe3129dfa4d1ba07698ce9b7",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 7,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 32,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+            "scores": {
+              "train": 0.612,
+              "dev": 0.592,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "07f7276526ae56c4c04c7b72a9c10b49867348df:2142b4d863e3220ce196603210bc22d5a5a96412938997915724b5501dd22b5a",
+        "number": 31,
+        "numbers": [31],
+        "commit": "07f7276526ae56c4c04c7b72a9c10b49867348df",
+        "tree_hash": "2142b4d863e3220ce196603210bc22d5a5a96412938997915724b5501dd22b5a",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 6,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 31,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+            "scores": {
+              "train": 0.606,
+              "dev": 0.586,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "ac64527d9c7a6abbd7538f16d48dd87d6c2d7783:1546d479644deb2b591902cebba998da84b1160063e657b199a60d9d3172fdd5",
+        "number": 30,
+        "numbers": [30],
+        "commit": "ac64527d9c7a6abbd7538f16d48dd87d6c2d7783",
+        "tree_hash": "1546d479644deb2b591902cebba998da84b1160063e657b199a60d9d3172fdd5",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "rejected",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 30,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+            "scores": {
+              "train": 0.6,
+              "dev": 0.58,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "61279fa5ad38b4917ac678bd57f8c92420fe02c8:6fdca2912777f963a78b98bcfb6f6ffbf3cc13064c8ae664726a13f9d7b4ee4b",
+        "number": 29,
+        "numbers": [29],
+        "commit": "61279fa5ad38b4917ac678bd57f8c92420fe02c8",
+        "tree_hash": "6fdca2912777f963a78b98bcfb6f6ffbf3cc13064c8ae664726a13f9d7b4ee4b",
+        "rules_id": null,
+        "made_from": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 4,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 29,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+            "scores": {
+              "train": 0.594,
+              "dev": 0.574,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "84da03c0ac347a3bbd974d08acd904b41466f1ff:de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "number": 28,
+        "numbers": [28],
+        "commit": "84da03c0ac347a3bbd974d08acd904b41466f1ff",
+        "tree_hash": "de25348608c3bdad549437cc57edfb17d9a921b1480995144679b6924087b8e2",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "retired",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 3,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 28,
+            "iteration": "not_recorded",
+            "status": "approved",
+            "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+            "scores": {
+              "train": 0.598,
+              "dev": 0.578,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "412a982394a010062e2773eb3046b75f7c0bd9d4:bbf4628664691c707edc81ba931ac3fd0c17c715f251b0700247cf3721c16cb9",
+        "number": 27,
+        "numbers": [27],
+        "commit": "412a982394a010062e2773eb3046b75f7c0bd9d4",
+        "tree_hash": "bbf4628664691c707edc81ba931ac3fd0c17c715f251b0700247cf3721c16cb9",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 2,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 27,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "not_recorded",
+            "scores": {
+              "train": 0.582,
+              "dev": 0.562,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "0067e19e708772213028f8c5a82c0d857fd11a77:aa1eed945745bdff37ef465a0c12c6e147bd0c29d04b22f4f6b43d8b896398f4",
+        "number": 26,
+        "numbers": [26],
+        "commit": "0067e19e708772213028f8c5a82c0d857fd11a77",
+        "tree_hash": "aa1eed945745bdff37ef465a0c12c6e147bd0c29d04b22f4f6b43d8b896398f4",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 26,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+            "scores": "not_recorded",
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "3629c52483a3d1ff73b7f0727ee6b30fb5290447:8e7c9da143e6c9b1b4a22f9c5be06b2d7cca55bd353abf25905cf06a77dfa500",
+        "number": 25,
+        "numbers": [25],
+        "commit": "3629c52483a3d1ff73b7f0727ee6b30fb5290447",
+        "tree_hash": "8e7c9da143e6c9b1b4a22f9c5be06b2d7cca55bd353abf25905cf06a77dfa500",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "rejected",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 9,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 25,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+            "scores": {
+              "train": 0.57,
+              "dev": 0.55,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "0ebe64b34251e89d2a70660970c4934b2d9cccea:36b2879b6aaa03af119890be378d8062903d0b84f207a3f8af791dd674c265cd",
+        "number": 24,
+        "numbers": [24],
+        "commit": "0ebe64b34251e89d2a70660970c4934b2d9cccea",
+        "tree_hash": "36b2879b6aaa03af119890be378d8062903d0b84f207a3f8af791dd674c265cd",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 8,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 24,
+            "iteration": "not_recorded",
+            "status": "crashed",
+            "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+            "scores": {
+              "train": null,
+              "dev": null,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "57e80775e2859c216e55605571c9167df8f8a213:20e021aaf3e5a655acb7ce872effff19f0eb01e9687beca6cae09de58e89a2d8",
+        "number": 23,
+        "numbers": [23],
+        "commit": "57e80775e2859c216e55605571c9167df8f8a213",
+        "tree_hash": "20e021aaf3e5a655acb7ce872effff19f0eb01e9687beca6cae09de58e89a2d8",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 7,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 23,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+            "scores": {
+              "train": 0.558,
+              "dev": 0.538,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "be93e324e93937c77f611dad9de4002ea08ee02d:bcdd5c6fc3efdb33b8a748d51de33b01366a99225140d6386a109342b4f595c2",
+        "number": 22,
+        "numbers": [22],
+        "commit": "be93e324e93937c77f611dad9de4002ea08ee02d",
+        "tree_hash": "bcdd5c6fc3efdb33b8a748d51de33b01366a99225140d6386a109342b4f595c2",
+        "rules_id": null,
+        "made_from": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 22,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+            "scores": {
+              "train": 0.552,
+              "dev": 0.532,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "94277c48ba09c89b09b8c936e2f962d2b9d3af08:965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "number": 21,
+        "numbers": [21],
+        "commit": "94277c48ba09c89b09b8c936e2f962d2b9d3af08",
+        "tree_hash": "965e769cfb1bac4cbabfeed9956df3ffb036713575764bd8747597a860f25d8b",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "retired",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 5,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 21,
+            "iteration": "not_recorded",
+            "status": "approved",
+            "parent_id": "not_recorded",
+            "scores": {
+              "train": 0.556,
+              "dev": 0.536,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "29e252562045a1364920c29a2708045dc52ac196:de173735afc35c0721bb71e847451fe9f9c63a5eb2df45f93f9b78673d3169b4",
+        "number": 20,
+        "numbers": [20],
+        "commit": "29e252562045a1364920c29a2708045dc52ac196",
+        "tree_hash": "de173735afc35c0721bb71e847451fe9f9c63a5eb2df45f93f9b78673d3169b4",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 4,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 20,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+            "scores": {
+              "train": 0.54,
+              "dev": 0.52,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "09ee4ccf8f2ace2300f9ba746d8a3370cb0883cb:f20180b3d5dce1d4e993b1b68153a9a0676ddceef1e43a19f053119c179a729a",
+        "number": 19,
+        "numbers": [19],
+        "commit": "09ee4ccf8f2ace2300f9ba746d8a3370cb0883cb",
+        "tree_hash": "f20180b3d5dce1d4e993b1b68153a9a0676ddceef1e43a19f053119c179a729a",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 3,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 19,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+            "scores": {
+              "train": 0.534,
+              "dev": 0.514,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "4e90e3fc11866299f22d48c4125a840f923999f5:d319d5862c15450dfecad61a56d3e744171fadb35d7c073ba59c1e2bea91b60d",
+        "number": 18,
+        "numbers": [18],
+        "commit": "4e90e3fc11866299f22d48c4125a840f923999f5",
+        "tree_hash": "d319d5862c15450dfecad61a56d3e744171fadb35d7c073ba59c1e2bea91b60d",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 18,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+            "scores": {
+              "train": 0.528,
+              "dev": 0.508,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "7998c91d9218d610d0355b7aa63b214697ce6804:9c9e02831b5f835592c173fdfa88e059fdcdd9300777d3aa1fa2455add42e65c",
+        "number": 17,
+        "numbers": [17],
+        "commit": "7998c91d9218d610d0355b7aa63b214697ce6804",
+        "tree_hash": "9c9e02831b5f835592c173fdfa88e059fdcdd9300777d3aa1fa2455add42e65c",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 10,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 17,
+            "iteration": "not_recorded",
+            "status": "crashed",
+            "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+            "scores": {
+              "train": null,
+              "dev": null,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "3c4b43b22d200f58ebe1422c10d3cbc1d9768886:f8d958d2f92dce78df2249af6273bafd1533c19a911ab3cca795cdb8dfaf9c43",
+        "number": 16,
+        "numbers": [16],
+        "commit": "3c4b43b22d200f58ebe1422c10d3cbc1d9768886",
+        "tree_hash": "f8d958d2f92dce78df2249af6273bafd1533c19a911ab3cca795cdb8dfaf9c43",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 9,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 16,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+            "scores": {
+              "train": 0.516,
+              "dev": 0.496,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "ec72c7cadd7e10db0fc1f799460d8f649b933e29:db47f812e6e6dc07bdba1d9a4374a666721294cb2c4c92a9d991387c4adb69a9",
+        "number": 15,
+        "numbers": [15],
+        "commit": "ec72c7cadd7e10db0fc1f799460d8f649b933e29",
+        "tree_hash": "db47f812e6e6dc07bdba1d9a4374a666721294cb2c4c92a9d991387c4adb69a9",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 8,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 15,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "not_recorded",
+            "scores": "not_recorded",
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "c37fbd4df4483022885fe29cde47e7e104221fac:111031a1508ee5898e02d0b8e21501baa1065fcf50c5223a6e0c765666aedc79",
+        "number": 14,
+        "numbers": [14],
+        "commit": "c37fbd4df4483022885fe29cde47e7e104221fac",
+        "tree_hash": "111031a1508ee5898e02d0b8e21501baa1065fcf50c5223a6e0c765666aedc79",
+        "rules_id": null,
+        "made_from": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "state": "rejected",
+        "decision": "superseded",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 14,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+            "scores": {
+              "train": 0.504,
+              "dev": 0.484,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "58d85830e74bb72428a26cdd32f872a6c9df3ffa:7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "number": 13,
+        "numbers": [13],
+        "commit": "58d85830e74bb72428a26cdd32f872a6c9df3ffa",
+        "tree_hash": "7ea93b35f14483d0de21747a4db0073afc359b8dd67584c79b91292630ec1d54",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "retired",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 6,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 13,
+            "iteration": "not_recorded",
+            "status": "approved",
+            "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+            "scores": {
+              "train": 0.508,
+              "dev": 0.488,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "0347f50ec3bc93b88ef6038d85e606342a0daa10:40624f53cf43c9fe3dac5cfcf473bbd97938f0afac8e0d5168a29013ab2acac7",
+        "number": 12,
+        "numbers": [12],
+        "commit": "0347f50ec3bc93b88ef6038d85e606342a0daa10",
+        "tree_hash": "40624f53cf43c9fe3dac5cfcf473bbd97938f0afac8e0d5168a29013ab2acac7",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 5,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 12,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+            "scores": {
+              "train": 0.492,
+              "dev": 0.472,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "f4de6e05c9135d499bc89e28708f3181d9097648:e7a9beab5563a632955de1dd99fadd483420023327660e85b1b7ea73165b6f74",
+        "number": 11,
+        "numbers": [11],
+        "commit": "f4de6e05c9135d499bc89e28708f3181d9097648",
+        "tree_hash": "e7a9beab5563a632955de1dd99fadd483420023327660e85b1b7ea73165b6f74",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 4,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 11,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+            "scores": {
+              "train": 0.486,
+              "dev": 0.466,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "a6e2e0b8ef0b0c6520c22c9b7b14800e106033cd:51739d27cf1b5e1db655cb2d7e0016476ea37a42dafd2da3b71ffbc0ec3e8362",
+        "number": 10,
+        "numbers": [10],
+        "commit": "a6e2e0b8ef0b0c6520c22c9b7b14800e106033cd",
+        "tree_hash": "51739d27cf1b5e1db655cb2d7e0016476ea37a42dafd2da3b71ffbc0ec3e8362",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "rejected",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 10,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+            "scores": {
+              "train": 0.48,
+              "dev": 0.46,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "cd00857486a7a4bbe99675dd7c4e5b365779c31d:9442b5bc711111c1743d5708fa973fe93df9f76bad29b2e9ae059d760e05b86f",
+        "number": 9,
+        "numbers": [9],
+        "commit": "cd00857486a7a4bbe99675dd7c4e5b365779c31d",
+        "tree_hash": "9442b5bc711111c1743d5708fa973fe93df9f76bad29b2e9ae059d760e05b86f",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 2,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 9,
+            "iteration": "not_recorded",
+            "status": "crashed",
+            "parent_id": "not_recorded",
+            "scores": {
+              "train": null,
+              "dev": null,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "16cfc88c262eb79406e3077d00e9e59bc355dfd9:3eac03b38d416d5722ccd1aab64425375164eeab3604cb40e0815461e603a45b",
+        "number": 8,
+        "numbers": [8],
+        "commit": "16cfc88c262eb79406e3077d00e9e59bc355dfd9",
+        "tree_hash": "3eac03b38d416d5722ccd1aab64425375164eeab3604cb40e0815461e603a45b",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 10,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 8,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+            "scores": {
+              "train": 0.468,
+              "dev": 0.448,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "10b091a17762ed442d891989644cc3109f458ed3:5634e929e85e4e00fff6f812fa4fb3fc1d07bdda7ad971bf6fb9311905ade8fc",
+        "number": 7,
+        "numbers": [7],
+        "commit": "10b091a17762ed442d891989644cc3109f458ed3",
+        "tree_hash": "5634e929e85e4e00fff6f812fa4fb3fc1d07bdda7ad971bf6fb9311905ade8fc",
+        "rules_id": null,
+        "made_from": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "state": "rejected",
+        "decision": "superseded",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 9,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 7,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+            "scores": {
+              "train": 0.462,
+              "dev": 0.442,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "bea70599312f4523b6b03ac9e0eff1435778ad52:3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "number": 6,
+        "numbers": [6],
+        "commit": "bea70599312f4523b6b03ac9e0eff1435778ad52",
+        "tree_hash": "3f92bb58d49708b48c2beb3abe811c77a5b7fabe45eee587a12133b1c83f3c93",
+        "rules_id": null,
+        "made_from": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "state": "retired",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 6,
+            "iteration": "not_recorded",
+            "status": "approved",
+            "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+            "scores": {
+              "train": 0.466,
+              "dev": 0.446,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "51bf7ce9276db49ceaf2d336047fef758e59ee4f:a01c40185c26d5c2ae5dd391f374cb24706d867514a58ad0c3aab1a23b3b355f",
+        "number": 5,
+        "numbers": [5],
+        "commit": "51bf7ce9276db49ceaf2d336047fef758e59ee4f",
+        "tree_hash": "a01c40185c26d5c2ae5dd391f374cb24706d867514a58ad0c3aab1a23b3b355f",
+        "rules_id": null,
+        "made_from": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "state": "rejected",
+        "decision": "user",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 3,
+          "added": 7,
+          "removed": 1
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 5,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+            "scores": {
+              "train": 0.45,
+              "dev": 0.43,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "b479063c8a3498527b98eb200db1cc0d2093c635:60bb1057a55c93d9f2993d6fa8ca5b87b198c313a2d8180b8ed2d9bc26d4d388",
+        "number": 4,
+        "numbers": [4],
+        "commit": "b479063c8a3498527b98eb200db1cc0d2093c635",
+        "tree_hash": "60bb1057a55c93d9f2993d6fa8ca5b87b198c313a2d8180b8ed2d9bc26d4d388",
+        "rules_id": null,
+        "made_from": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 2,
+          "added": 6,
+          "removed": 0
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 4,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+            "scores": "not_recorded",
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "d3809fd9dabf5864e39a03bfc65fda93016edd9e:bc9a8e29be2ae441dc9df0fc8b874b8c35c59be3edf4512d2757a55efde701a7",
+        "number": 3,
+        "numbers": [3],
+        "commit": "d3809fd9dabf5864e39a03bfc65fda93016edd9e",
+        "tree_hash": "bc9a8e29be2ae441dc9df0fc8b874b8c35c59be3edf4512d2757a55efde701a7",
+        "rules_id": null,
+        "made_from": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": {
+          "files": 1,
+          "added": 5,
+          "removed": 3
+        },
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 3,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "not_recorded",
+            "scores": {
+              "train": 0.438,
+              "dev": 0.418,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "f7115be52ed9bad9c5b7cf6235dd9c7b0487b80e:ebaa919c55e64fe4cd47cb94c00639981b5fa73da4b4da9d70ecf2af50c3ecbb",
+        "number": 2,
+        "numbers": [2],
+        "commit": "f7115be52ed9bad9c5b7cf6235dd9c7b0487b80e",
+        "tree_hash": "ebaa919c55e64fe4cd47cb94c00639981b5fa73da4b4da9d70ecf2af50c3ecbb",
+        "rules_id": null,
+        "made_from": "not_recorded",
+        "parent_id": "not_recorded",
+        "state": "rejected",
+        "decision": "gate",
+        "was_active": "not_recorded",
+        "edit": "not_recorded",
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 2,
+            "iteration": "not_recorded",
+            "status": "turned_down",
+            "parent_id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+            "scores": {
+              "train": 0.432,
+              "dev": 0.412,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": [],
+            "cost_usd": 0.12,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      },
+      {
+        "id": "3abe8b977825b76eb26f2f818ff330d216e6c599:9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "number": 1,
+        "numbers": [1],
+        "commit": "3abe8b977825b76eb26f2f818ff330d216e6c599",
+        "tree_hash": "9a76520a3a5f99373bbfd0597235ed2ae1d6979999d01273328e4891e4139989",
+        "rules_id": null,
+        "made_from": null,
+        "parent_id": null,
+        "state": "retired",
+        "decision": null,
+        "was_active": "not_recorded",
+        "edit": null,
+        "first_seen": null,
+        "source": "migrated_run",
+        "kind": null,
+        "appearances": [
+          {
+            "sim": null,
+            "run_id": "0d1e2f30-4a5b-4c6d-8e7f-0000000000a1",
+            "number": 1,
+            "iteration": "not_recorded",
+            "status": "start",
+            "parent_id": null,
+            "scores": {
+              "train": 0.436,
+              "dev": 0.416,
+              "holdout": null
+            },
+            "judgement": null,
+            "gates": "not_recorded",
+            "cost_usd": 0.0,
+            "unseen_looks": null,
+            "seeds": {
+              "eval": "not_recorded",
+              "start_id": "not_recorded",
+              "writer": "no_seed"
+            },
+            "loop_version_id": null,
+            "pin_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+            "loop_sha": null,
+            "proposed_at": "not_recorded",
+            "decided_at": null,
+            "run_ordinal": null
+          }
+        ],
+        "appearances_total": 1
+      }
+    ],
+    "same_rules": [],
+    "active": "dd3c0464748307d269f59375a1e601ea2da8aca6:1bdda7f17024124857cee7a6bef42a55ddad45b1799170eee110e56032aa57f3",
+    "next_number": 35,
+    "archives": [
+      {
+        "archive": 1,
+        "count": 6
+      }
+    ],
+    "archived_count": 6,
+    "total_entries": 41,
+    "truncated": 0
+  }
+}

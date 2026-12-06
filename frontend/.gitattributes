@@ -1,0 +1,5 @@
+# Frontend files stay LF in every checkout (core.autocrlf=true here would make them CRLF, and Prettier checks for LF).
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.icns binary

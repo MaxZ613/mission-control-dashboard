@@ -1,0 +1,691 @@
+{
+  "scenario": "unavailable",
+  "routes": {
+    "/api/health": {
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "uptime_s": 1.655174799991073,
+        "caches": {
+          "weather": {
+            "has_data": false,
+            "fetched_at": null,
+            "stale": true,
+            "error": "demo: source unavailable"
+          },
+          "finance": {
+            "has_data": false,
+            "fetched_at": null,
+            "stale": true,
+            "error": "demo: source unavailable"
+          },
+          "hn": {
+            "has_data": false,
+            "fetched_at": null,
+            "stale": true,
+            "error": "demo: source unavailable"
+          },
+          "news": {
+            "has_data": false,
+            "fetched_at": null,
+            "stale": true,
+            "error": "demo: source unavailable"
+          },
+          "system": {
+            "has_data": false,
+            "fetched_at": null,
+            "stale": true,
+            "error": "demo: source unavailable"
+          }
+        },
+        "deadlines": {
+          "file_found": true,
+          "prune_enabled": false,
+          "error": null
+        },
+        "stream": {
+          "subscribers": 0
+        }
+      }
+    },
+    "/api/weather": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "weather not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/finance": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "finance not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/finance/VOO": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "finance not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/finance/SCHD": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "finance not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/hn": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "hacker news not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/news": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "news not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/system": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "system stats not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/pipeline-log?limit=100": {
+      "status": 200,
+      "body": {
+        "entries": [
+          {
+            "raw": "stray line without a timestamp",
+            "time": null,
+            "tags": [],
+            "message": "stray line without a timestamp"
+          },
+          {
+            "raw": "[23:34:07] [DASHBOARD] [CLAUDE] Step 0 finished: Confidential-Merger-Memo processed",
+            "time": "23:34:07",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 0 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:34:44] [PIPELINE] [GEMINI] Step 1 finished: Private-Salary-Review processed",
+            "time": "23:34:44",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 1 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:35:21] [DASHBOARD] [CLAUDE] Step 2 finished: Secret-Launch-Codename processed",
+            "time": "23:35:21",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 2 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:35:58] [V2] [BACKEND] Step 3 finished: Confidential-Merger-Memo processed",
+            "time": "23:35:58",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 3 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:36:35] [PIPELINE] Step 4 finished: Private-Salary-Review processed",
+            "time": "23:36:35",
+            "tags": ["PIPELINE"],
+            "message": "Step 4 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:37:12] [DASHBOARD] [CLAUDE] Step 5 finished: Secret-Launch-Codename processed",
+            "time": "23:37:12",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 5 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:37:49] [PIPELINE] [GEMINI] Step 6 finished: Confidential-Merger-Memo processed",
+            "time": "23:37:49",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 6 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:38:26] [DASHBOARD] [CLAUDE] Step 7 raised a warning about Confidential-Merger-Memo",
+            "time": "23:38:26",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 7 raised a warning about Confidential-Merger-Memo"
+          },
+          {
+            "raw": "[23:39:03] [V2] [BACKEND] Step 8 finished: Secret-Launch-Codename processed",
+            "time": "23:39:03",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 8 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:39:40] [PIPELINE] Step 9 finished: Confidential-Merger-Memo processed",
+            "time": "23:39:40",
+            "tags": ["PIPELINE"],
+            "message": "Step 9 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:40:17] [DASHBOARD] [CLAUDE] Step 10 finished: Private-Salary-Review processed",
+            "time": "23:40:17",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 10 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:40:54] [PIPELINE] [GEMINI] Step 11 finished: Secret-Launch-Codename processed continued on a second line: this fragment re-joins the entry above",
+            "time": "23:40:54",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 11 finished: Secret-Launch-Codename processed continued on a second line: this fragment re-joins the entry above"
+          },
+          {
+            "raw": "[23:41:31] [DASHBOARD] [CLAUDE] Step 12 finished: Confidential-Merger-Memo processed",
+            "time": "23:41:31",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 12 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:42:08] [V2] [BACKEND] Step 13 finished: Private-Salary-Review processed",
+            "time": "23:42:08",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 13 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:42:45] [PIPELINE] Step 14 finished: Secret-Launch-Codename processed",
+            "time": "23:42:45",
+            "tags": ["PIPELINE"],
+            "message": "Step 14 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:43:22] [DASHBOARD] [CLAUDE] Step 15 finished: Confidential-Merger-Memo processed",
+            "time": "23:43:22",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 15 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:43:59] [PIPELINE] [GEMINI] Step 16 finished: Private-Salary-Review processed",
+            "time": "23:43:59",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 16 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:44:36] [DASHBOARD] [CLAUDE] Step 17 finished: Secret-Launch-Codename processed",
+            "time": "23:44:36",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 17 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:45:13] [V2] [BACKEND] Step 18 finished: Confidential-Merger-Memo processed",
+            "time": "23:45:13",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 18 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:45:50] [PIPELINE] Step 19 finished: Private-Salary-Review processed",
+            "time": "23:45:50",
+            "tags": ["PIPELINE"],
+            "message": "Step 19 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:46:27] [DASHBOARD] [CLAUDE] Step 20 finished: Secret-Launch-Codename processed",
+            "time": "23:46:27",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 20 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:47:04] [PIPELINE] [GEMINI] Step 21 finished: Confidential-Merger-Memo processed",
+            "time": "23:47:04",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 21 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:47:41] [DASHBOARD] [CLAUDE] Step 22 finished: Private-Salary-Review processed",
+            "time": "23:47:41",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 22 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:48:18] [V2] [BACKEND] Step 23 finished: Secret-Launch-Codename processed",
+            "time": "23:48:18",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 23 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:48:55] [PIPELINE] Step 24 finished: Confidential-Merger-Memo processed",
+            "time": "23:48:55",
+            "tags": ["PIPELINE"],
+            "message": "Step 24 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:49:32] [DASHBOARD] [CLAUDE] Step 25 finished: Private-Salary-Review processed",
+            "time": "23:49:32",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 25 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:50:09] [PIPELINE] [GEMINI] Step 26 finished: Secret-Launch-Codename processed",
+            "time": "23:50:09",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 26 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:50:46] [DASHBOARD] [CLAUDE] Step 27 finished: Confidential-Merger-Memo processed",
+            "time": "23:50:46",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 27 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:51:23] [V2] [BACKEND] Step 28 finished: Private-Salary-Review processed",
+            "time": "23:51:23",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 28 finished: Private-Salary-Review processed"
+          }
+        ],
+        "total": 30,
+        "max_buffer": 100,
+        "file_found": true,
+        "truncated": false,
+        "read_at": "2026-11-14T04:52:35.471087Z",
+        "error": null
+      }
+    },
+    "/api/deadlines": {
+      "status": 200,
+      "body": {
+        "tasks": [
+          {
+            "id": "da1f90a1430d",
+            "name": "Demo Secret Task Echo",
+            "alias": "DemoAlias-E",
+            "start": "2026-11-13T18:52:00-05:00",
+            "deadline": "2026-11-13T23:42:00-05:00",
+            "completed": false,
+            "state": "grace",
+            "progress": 0,
+            "status": "red",
+            "remaining_seconds": -635.5,
+            "grace_remaining_seconds": 2964.5
+          },
+          {
+            "id": "3d2176541a3e",
+            "name": "Demo Secret Task Delta",
+            "alias": "DemoAlias-D",
+            "start": "2026-11-12T23:52:00-05:00",
+            "deadline": "2026-11-14T01:22:00-05:00",
+            "completed": false,
+            "state": "active",
+            "progress": 0.0584,
+            "status": "red",
+            "remaining_seconds": 5364.5,
+            "grace_remaining_seconds": 8964.5
+          },
+          {
+            "id": "f6d99443474f",
+            "name": "Demo Secret Task Golf",
+            "alias": "DemoAlias-G",
+            "start": "2026-11-14T02:52:00-05:00",
+            "deadline": "2026-11-14T02:52:00-05:00",
+            "completed": false,
+            "state": "invalid_range",
+            "progress": 0,
+            "status": "red",
+            "remaining_seconds": 10764.5,
+            "grace_remaining_seconds": 14364.5
+          },
+          {
+            "id": "c763c57334a6",
+            "name": "Demo Secret Task Foxtrot",
+            "alias": "DemoAlias-F",
+            "start": "2026-11-13T20:52:00-05:00",
+            "deadline": "2026-11-14T05:52:00-05:00",
+            "completed": true,
+            "state": "completed",
+            "progress": 0,
+            "status": "completed",
+            "remaining_seconds": 21564.5,
+            "grace_remaining_seconds": 25164.5
+          },
+          {
+            "id": "6926bcac7485",
+            "name": "Demo Secret Task Charlie",
+            "alias": "DemoAlias-C",
+            "start": "2026-11-12T17:52:00-05:00",
+            "deadline": "2026-11-14T19:52:00-05:00",
+            "completed": false,
+            "state": "active",
+            "progress": 0.3998,
+            "status": "yellow",
+            "remaining_seconds": 71964.5,
+            "grace_remaining_seconds": 75564.5
+          },
+          {
+            "id": "a2ac12fb957b",
+            "name": "Demo Secret Task Bravo",
+            "alias": "DemoAlias-B",
+            "start": "2026-11-13T22:52:00-05:00",
+            "deadline": "2026-11-14T22:52:00-05:00",
+            "completed": false,
+            "state": "active",
+            "progress": 0.9579,
+            "status": "green",
+            "remaining_seconds": 82764.5,
+            "grace_remaining_seconds": 86364.5
+          },
+          {
+            "id": "0d29399558da",
+            "name": "Demo Secret Task Alpha",
+            "alias": "DemoAlias-A",
+            "start": "2026-11-14T01:52:00-05:00",
+            "deadline": "2026-11-15T01:52:00-05:00",
+            "completed": false,
+            "state": "pending",
+            "progress": 1,
+            "status": "green",
+            "remaining_seconds": 93564.5,
+            "grace_remaining_seconds": 97164.5
+          }
+        ],
+        "skipped_lines": 0,
+        "file_found": true,
+        "generated_at": "2026-11-13T23:52:35.473918-05:00"
+      }
+    },
+    "/api/deadlines/archive": {
+      "status": 200,
+      "body": {
+        "entries": [
+          {
+            "archived_at": "2026-11-13T21:52:00-05:00",
+            "label": "COMPLETED / PRUNED (>1H POST-DEADLINE)",
+            "name": "Demo Secret Archived Hotel",
+            "alias": "DemoAlias-H",
+            "start": "2026-11-12T17:52:00-05:00",
+            "deadline": "2026-11-13T20:52:00-05:00",
+            "raw": "[2026-11-13 21:52:00] COMPLETED / PRUNED (>1H POST-DEADLINE): Demo Secret Archived Hotel | DemoAlias-H | 2026-11-12 17:52 | 2026-11-13 20:52"
+          },
+          {
+            "archived_at": "2026-11-13T20:52:00-05:00",
+            "label": "COMPLETED (100% Score)",
+            "name": "Demo Secret Archived India",
+            "alias": "DemoAlias-I",
+            "start": "2026-11-12T07:52:00-05:00",
+            "deadline": "2026-11-13T18:52:00-05:00",
+            "raw": "[2026-11-13 20:52:00] COMPLETED (100% Score): Demo Secret Archived India | DemoAlias-I | 2026-11-12 07:52 | 2026-11-13 18:52"
+          }
+        ],
+        "file_found": true
+      }
+    },
+    "/api/finance/NOPE": {
+      "status": 404,
+      "body": {
+        "detail": {
+          "message": "untracked symbol: NOPE",
+          "error": null
+        }
+      }
+    },
+    "/api/pipeline-log?limit=x": {
+      "status": 422,
+      "body": {
+        "detail": {
+          "message": "invalid request",
+          "error": "invalid query.limit"
+        }
+      }
+    },
+    "/api/git": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "git not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    }
+  },
+  "refresh": {
+    "/api/weather/refresh": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "weather not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/finance/refresh": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "finance not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/hn/refresh": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "hacker news not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/news/refresh": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "news not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    },
+    "/api/git/refresh": {
+      "status": 503,
+      "body": {
+        "detail": {
+          "message": "git not available yet",
+          "error": "demo: source unavailable"
+        }
+      }
+    }
+  },
+  "streamEvents": [
+    {
+      "event": "finance",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "hn",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "news",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "system",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "weather",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "finance",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "hn",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "news",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "system",
+      "id": "8",
+      "data": {
+        "version": 8,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "weather",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "finance",
+      "id": "4",
+      "data": {
+        "version": 4,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "hn",
+      "id": "4",
+      "data": {
+        "version": 4,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "news",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "system",
+      "id": "13",
+      "data": {
+        "version": 13,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "weather",
+      "id": "4",
+      "data": {
+        "version": 4,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "git",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "git",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    },
+    {
+      "event": "git",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": false,
+        "body": null,
+        "error": "demo: source unavailable"
+      }
+    }
+  ]
+}

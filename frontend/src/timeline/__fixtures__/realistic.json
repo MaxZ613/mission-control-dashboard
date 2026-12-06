@@ -1,0 +1,1288 @@
+{
+  "now": 1797595200.0,
+  "answer": {
+    "ok": true,
+    "format": 1,
+    "loops": [
+      {
+        "repo": "h:0a1b2c3d4e5f6071",
+        "name": null,
+        "goal": null,
+        "repo_name": null,
+        "readable": true,
+        "history_incomplete": true,
+        "active": null,
+        "versions": [
+          {
+            "id": "30adc17766b5bf8dc30778170082700f17823307:6acd85597d59dc92e68ddafbf5eed88a26edba2fd1846f2d35c4d25766e80fba",
+            "number": 1,
+            "at": 1794614400.0,
+            "state": "rejected",
+            "run_id": "516a7613-28ac-5fa2-875f-1ef7666b7531",
+            "cost_usd": 0.2
+          },
+          {
+            "id": "135ccf703182fb3625c5161007d4d120d4feb44b:2b1175fb85508b25be00e7aa0c84c0a4fb51a7df5cbb3ef57f108afb364629b9",
+            "number": 2,
+            "at": null,
+            "state": "rejected",
+            "run_id": null,
+            "cost_usd": null
+          }
+        ],
+        "versions_total": 5,
+        "versions_truncated": 3,
+        "approvals": [],
+        "stops": [],
+        "active_line": []
+      },
+      {
+        "repo": "h:c0ffee00c0ffee01",
+        "name": "calendar",
+        "goal": "Schedules your day to match your calendar",
+        "repo_name": "mc-loop-calendar",
+        "readable": true,
+        "history_incomplete": false,
+        "active": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+        "versions": [
+          {
+            "id": "115e9d1b1b6783826ee761e41fd665532c6f4151:a9ca320b7eaa7d24c0bdab8cfc7d6f0ac7637c49382b2dbeba0b632c3a177afb",
+            "number": 1,
+            "at": 1794666240.0,
+            "state": "retired",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.31
+          },
+          {
+            "id": "ef3ad85246db535a0b8ae525bbf8ecb76d12a9e8:ce9cd14e794a9d4c37c4586bf700f29cd9c518accfa5ad153fc2e41f0d7a2814",
+            "number": 2,
+            "at": 1794744000.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.42
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1794839040.0,
+            "state": "retired",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.38
+          },
+          {
+            "id": "67c317e5daf8654551a065d486fdb0b76cf70de2:d7e3ab18a86f8400c9855b2a2ad7c93c6b36531f1f95e931d57e38e0e3d8d1b5",
+            "number": 4,
+            "at": 1794916800.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.55
+          },
+          {
+            "id": "d2cf0c0c48980b2c43924fa1da0d5cf92edb8162:5ee54fd222657e4a4703b37cad7c398256f3614a85321925cf2c676f27d3c2a3",
+            "number": 5,
+            "at": 1795011840.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.47
+          },
+          {
+            "id": "1120efb1bdba5f1dfef497daa65d512d7e382b78:db919068f9bf97784799447279ff8771184a1afb1559142933d40e0c63e30d9d",
+            "number": 6,
+            "at": 1795176000.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": null
+          },
+          {
+            "id": "0d4706be6ad8c8889c0bed5b5ff78c9a709144c9:e3b8eeda0b12017026474c8b5d85bba417c07964073d190fced80f0273bdffe0",
+            "number": 7,
+            "at": 1796567040.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.36
+          },
+          {
+            "id": "b8020db466f9a48cfc223f6561a9064e1f73942f:2b882807d9a11547c849b78b76f931871845f948c211fc4abfecd01c9689685c",
+            "number": 8,
+            "at": 1796644800.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.41
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796688000.0,
+            "state": "active",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.52
+          },
+          {
+            "id": "4ea7d16ea6875feed9a7f610b5c33d03f82e46e8:b8368d901d96f808bfb9b7e15831fc28acf4d820d7c02db07991cbcda8ec17ce",
+            "number": 10,
+            "at": 1796817600.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.44
+          },
+          {
+            "id": "6f604b4cea157888dc72617957661565944a2f6a:62cd78e87bdda591031d32f47a5832c9bdadf8eb4df2faec2c870269771505b6",
+            "number": 11,
+            "at": 1796990400.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.39
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "at": 1797120000.0,
+            "state": "retired",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.61
+          },
+          {
+            "id": "e56117ee24e274fdd82e4f4d019f08c1a7dec4dd:c221a8313a0aff579c7260c6f8e3fc09c38c17887331cba176c0646ac4f0bd2d",
+            "number": 13,
+            "at": 1797336000.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.33
+          },
+          {
+            "id": "33b4ed3c847a0d27e0c9c1d186b145065f24f63c:6eaa7d1fbc57fc190da577db6bff294ba11b16bb2a946c78005dae6c1ed06564",
+            "number": 14,
+            "at": 1797508800.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.48
+          }
+        ],
+        "versions_total": 14,
+        "versions_truncated": 0,
+        "approvals": [
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "at": 1795003200.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "at": 1796731200.0
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "at": 1797163200.0
+          }
+        ],
+        "stops": [
+          {
+            "at": 1795262400.0,
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "reason": "plateau"
+          }
+        ],
+        "active_line": [
+          {
+            "id": "115e9d1b1b6783826ee761e41fd665532c6f4151:a9ca320b7eaa7d24c0bdab8cfc7d6f0ac7637c49382b2dbeba0b632c3a177afb",
+            "number": 1,
+            "at": 1794661920.0
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1795089600.0
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1795132800.0
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1796562720.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796817600.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796860800.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796947200.0
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "at": 1797249600.0
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "at": 1797292800.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1797422400.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1797465600.0
+          }
+        ]
+      },
+      {
+        "repo": "h:c0ffee00c0ffee02",
+        "name": "pipeline",
+        "goal": "Keeps the test pipeline fast",
+        "repo_name": "mc-loop-pipeline",
+        "readable": true,
+        "history_incomplete": false,
+        "active": null,
+        "versions": [
+          {
+            "id": "5d9a01e1f41fedf9f7073f635689270d0069e34b:8f304101540122547208fbd75a3c9fdd3176149fbf47cb4d6c9a1af0e0010253",
+            "number": 1,
+            "at": 1795875840.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.92
+          },
+          {
+            "id": "676cb8ba674c22e56465a1f3d439dad728f81212:ad7e63a7243ea68953b8ee15a0f8d3dbb1062211abcf7617979f4ecfbd5ec680",
+            "number": 2,
+            "at": 1795936320.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 1.05
+          },
+          {
+            "id": "8967d2c6a36d31d7dada7eb93e4b366ae7e8ab5f:ba7f47f5adef5d80d0f5195b6be5a1578c1b5f96fb257a67e37ec1f44a710874",
+            "number": 3,
+            "at": 1795988160.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.97
+          },
+          {
+            "id": "c2f0423ed5deef76cc6045c8d056b998b81429e0:851241da4537c8767a1c6821c779bd98777c1b13410ba569def43fe056607e2a",
+            "number": 4,
+            "at": 1796040000.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 1.1
+          },
+          {
+            "id": "c926e6b705138d2a8f51cbfa1a111ef0e77b6adf:347289796b809687d1b14a10eabc6fb36541d0fe54aa45a1802a2d66e2acc65a",
+            "number": 5,
+            "at": 1796126400.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.88
+          },
+          {
+            "id": "abf2da4a42f386f2733597f44f2cf7489838ecdd:5b663112394ae66be126a99eb91dd96aa84cd3bf5d01a5d63407abdbc67de069",
+            "number": 6,
+            "at": 1796143680.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 1.01
+          },
+          {
+            "id": "ce1fb924a2f5865a7ee19ee4b0e81541b2038439:569f828bd17f4cb0369798c9a1c71d7ba97f20f9d5d9067df312d7a10af6aac0",
+            "number": 7,
+            "at": 1796204160.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.95
+          },
+          {
+            "id": "1cebc3094f00429ace90d16a68f7ad8aa7ee0372:c43fd266a7043197a036d2aa0011124ee215b50f309e8db6065be125129f387c",
+            "number": 8,
+            "at": 1796264640.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.72
+          }
+        ],
+        "versions_total": 8,
+        "versions_truncated": 0,
+        "approvals": [],
+        "stops": [
+          {
+            "at": 1796299200.0,
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "reason": "cost_cap"
+          }
+        ],
+        "active_line": []
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "name": "tests",
+        "goal": "Writes tests that catch planted bugs",
+        "repo_name": "mc-loop-tests",
+        "readable": true,
+        "history_incomplete": false,
+        "active": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+        "versions": [
+          {
+            "id": "4bf3fc24174b99753b19c23d656b2870783e1f83:f40b62633466080dbdb11849d61a9deecec982b0edc1cf471a2a0b3816eda283",
+            "number": 1,
+            "at": 1794752640.0,
+            "state": "retired",
+            "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+            "cost_usd": 0.22
+          },
+          {
+            "id": "847d161d397e09bf9517eef4df738c0728d11417:35cb01930ba855f4ef2861d724008df31728809bdb7513d87a91d9185a6720cd",
+            "number": 2,
+            "at": 1794830400.0,
+            "state": "rejected",
+            "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+            "cost_usd": 0.25
+          },
+          {
+            "id": "77fb2be65ea2dbb474a4d1d50b8f79904db6e3dd:ddb07c20f1c53dd8fbc0e4448665e1494b85d929d9e81d6bac404bf56dc1cf52",
+            "number": 3,
+            "at": 1795357440.0,
+            "state": "rejected",
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "cost_usd": 0.3
+          },
+          {
+            "id": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+            "number": 4,
+            "at": 1795392000.0,
+            "state": "active",
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "cost_usd": 0.28
+          },
+          {
+            "id": "4e797c4531d07f91731557920a6331ab9f7f4475:1228d387caa870c884c54acf93353f953c942e42ccfded34cd9a05a76147c150",
+            "number": 5,
+            "at": 1795452480.0,
+            "state": "rejected",
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "cost_usd": 0.31
+          }
+        ],
+        "versions_total": 5,
+        "versions_truncated": 0,
+        "approvals": [
+          {
+            "id": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+            "number": 4,
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "at": 1795435200.0
+          }
+        ],
+        "stops": [
+          {
+            "at": 1794916800.0,
+            "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+            "reason": "user"
+          },
+          {
+            "at": 1795521600.0,
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "reason": "iterations"
+          }
+        ],
+        "active_line": [
+          {
+            "id": "4bf3fc24174b99753b19c23d656b2870783e1f83:f40b62633466080dbdb11849d61a9deecec982b0edc1cf471a2a0b3816eda283",
+            "number": 1,
+            "at": 1794748320.0
+          },
+          {
+            "id": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+            "number": 4,
+            "at": 1795694400.0
+          }
+        ]
+      }
+    ],
+    "version_spend_by_day": [
+      {
+        "day": "2026-11-14",
+        "usd": 0.51
+      },
+      {
+        "day": "2026-11-15",
+        "usd": 0.64
+      },
+      {
+        "day": "2026-11-16",
+        "usd": 0.63
+      },
+      {
+        "day": "2026-11-17",
+        "usd": 0.55
+      },
+      {
+        "day": "2026-11-18",
+        "usd": 0.47
+      },
+      {
+        "day": "2026-11-22",
+        "usd": 0.3
+      },
+      {
+        "day": "2026-11-23",
+        "usd": 0.59
+      },
+      {
+        "day": "2026-11-28",
+        "usd": 0.92
+      },
+      {
+        "day": "2026-11-29",
+        "usd": 2.02
+      },
+      {
+        "day": "2026-11-30",
+        "usd": 1.1
+      },
+      {
+        "day": "2026-12-01",
+        "usd": 1.89
+      },
+      {
+        "day": "2026-12-02",
+        "usd": 0.95
+      },
+      {
+        "day": "2026-12-03",
+        "usd": 0.72
+      },
+      {
+        "day": "2026-12-06",
+        "usd": 0.36
+      },
+      {
+        "day": "2026-12-07",
+        "usd": 0.41
+      },
+      {
+        "day": "2026-12-08",
+        "usd": 0.52
+      },
+      {
+        "day": "2026-12-09",
+        "usd": 0.44
+      },
+      {
+        "day": "2026-12-11",
+        "usd": 0.39
+      },
+      {
+        "day": "2026-12-13",
+        "usd": 0.61
+      },
+      {
+        "day": "2026-12-15",
+        "usd": 0.33
+      },
+      {
+        "day": "2026-12-17",
+        "usd": 0.48
+      }
+    ],
+    "run_spend": [
+      {
+        "repo": "h:c0ffee00c0ffee01",
+        "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+        "usd": 3.1,
+        "at": 1794657600.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+        "usd": 0.6,
+        "at": 1794744000.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+        "usd": 1.2,
+        "at": 1795348800.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee02",
+        "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+        "usd": 8.0,
+        "at": 1795867200.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee01",
+        "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+        "usd": 3.99,
+        "at": 1796558400.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "run_id": "4a94c02e-34ee-55c1-9aee-7193679acb32",
+        "usd": 0.45,
+        "at": 1797552000.0
+      }
+    ],
+    "transfer": []
+  },
+  "heavy": {
+    "ok": true,
+    "format": 1,
+    "loops": [
+      {
+        "repo": "h:0a1b2c3d4e5f6071",
+        "name": null,
+        "goal": null,
+        "repo_name": null,
+        "readable": true,
+        "history_incomplete": true,
+        "active": null,
+        "versions": [
+          {
+            "id": "30adc17766b5bf8dc30778170082700f17823307:6acd85597d59dc92e68ddafbf5eed88a26edba2fd1846f2d35c4d25766e80fba",
+            "number": 1,
+            "at": 1794614400.0,
+            "state": "rejected",
+            "run_id": "516a7613-28ac-5fa2-875f-1ef7666b7531",
+            "cost_usd": 0.2
+          },
+          {
+            "id": "135ccf703182fb3625c5161007d4d120d4feb44b:2b1175fb85508b25be00e7aa0c84c0a4fb51a7df5cbb3ef57f108afb364629b9",
+            "number": 2,
+            "at": null,
+            "state": "rejected",
+            "run_id": null,
+            "cost_usd": null
+          }
+        ],
+        "versions_total": 5,
+        "versions_truncated": 3,
+        "approvals": [],
+        "stops": [],
+        "active_line": []
+      },
+      {
+        "repo": "h:c0ffee00c0ffee01",
+        "name": "calendar",
+        "goal": "Schedules your day to match your calendar",
+        "repo_name": "mc-loop-calendar",
+        "readable": true,
+        "history_incomplete": false,
+        "active": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+        "versions": [
+          {
+            "id": "115e9d1b1b6783826ee761e41fd665532c6f4151:a9ca320b7eaa7d24c0bdab8cfc7d6f0ac7637c49382b2dbeba0b632c3a177afb",
+            "number": 1,
+            "at": 1794666240.0,
+            "state": "retired",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.31
+          },
+          {
+            "id": "ef3ad85246db535a0b8ae525bbf8ecb76d12a9e8:ce9cd14e794a9d4c37c4586bf700f29cd9c518accfa5ad153fc2e41f0d7a2814",
+            "number": 2,
+            "at": 1794744000.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.42
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1794839040.0,
+            "state": "retired",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.38
+          },
+          {
+            "id": "67c317e5daf8654551a065d486fdb0b76cf70de2:d7e3ab18a86f8400c9855b2a2ad7c93c6b36531f1f95e931d57e38e0e3d8d1b5",
+            "number": 4,
+            "at": 1794916800.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.55
+          },
+          {
+            "id": "d2cf0c0c48980b2c43924fa1da0d5cf92edb8162:5ee54fd222657e4a4703b37cad7c398256f3614a85321925cf2c676f27d3c2a3",
+            "number": 5,
+            "at": 1795011840.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": 0.47
+          },
+          {
+            "id": "1120efb1bdba5f1dfef497daa65d512d7e382b78:db919068f9bf97784799447279ff8771184a1afb1559142933d40e0c63e30d9d",
+            "number": 6,
+            "at": 1795176000.0,
+            "state": "rejected",
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "cost_usd": null
+          },
+          {
+            "id": "0d4706be6ad8c8889c0bed5b5ff78c9a709144c9:e3b8eeda0b12017026474c8b5d85bba417c07964073d190fced80f0273bdffe0",
+            "number": 7,
+            "at": 1796567040.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.36
+          },
+          {
+            "id": "b8020db466f9a48cfc223f6561a9064e1f73942f:2b882807d9a11547c849b78b76f931871845f948c211fc4abfecd01c9689685c",
+            "number": 8,
+            "at": 1796644800.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.41
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796688000.0,
+            "state": "active",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.52
+          },
+          {
+            "id": "4ea7d16ea6875feed9a7f610b5c33d03f82e46e8:b8368d901d96f808bfb9b7e15831fc28acf4d820d7c02db07991cbcda8ec17ce",
+            "number": 10,
+            "at": 1796817600.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.44
+          },
+          {
+            "id": "6f604b4cea157888dc72617957661565944a2f6a:62cd78e87bdda591031d32f47a5832c9bdadf8eb4df2faec2c870269771505b6",
+            "number": 11,
+            "at": 1796990400.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.39
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "at": 1797120000.0,
+            "state": "retired",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.61
+          },
+          {
+            "id": "e56117ee24e274fdd82e4f4d019f08c1a7dec4dd:c221a8313a0aff579c7260c6f8e3fc09c38c17887331cba176c0646ac4f0bd2d",
+            "number": 13,
+            "at": 1797336000.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.33
+          },
+          {
+            "id": "33b4ed3c847a0d27e0c9c1d186b145065f24f63c:6eaa7d1fbc57fc190da577db6bff294ba11b16bb2a946c78005dae6c1ed06564",
+            "number": 14,
+            "at": 1797508800.0,
+            "state": "rejected",
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "cost_usd": 0.48
+          }
+        ],
+        "versions_total": 14,
+        "versions_truncated": 0,
+        "approvals": [
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "at": 1795003200.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "at": 1796731200.0
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+            "at": 1797163200.0
+          }
+        ],
+        "stops": [
+          {
+            "at": 1795262400.0,
+            "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+            "reason": "plateau"
+          }
+        ],
+        "active_line": [
+          {
+            "id": "115e9d1b1b6783826ee761e41fd665532c6f4151:a9ca320b7eaa7d24c0bdab8cfc7d6f0ac7637c49382b2dbeba0b632c3a177afb",
+            "number": 1,
+            "at": 1794661920.0
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1795089600.0
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1795132800.0
+          },
+          {
+            "id": "7697f212494ccbf6756d2797dd9975e6350470a3:f6c8dc30ed4e08da288982fee4ae0f18173a95e0ca3cf741372e0ee0aa061651",
+            "number": 3,
+            "at": 1796562720.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796817600.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796860800.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1796947200.0
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "at": 1797249600.0
+          },
+          {
+            "id": "a1f83a139a9b726720af9c24c4e1dbf826d2b08a:bac017dc4deb95594dcb7d092c3690c27d056fb67e79b8a849e46a0f57efc84c",
+            "number": 12,
+            "at": 1797292800.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1797422400.0
+          },
+          {
+            "id": "1e3ff559bc4584646377fad986432c92228602de:32b9dc2427fcc0da8ea836dfd706b596564aa22dd83c2b4cf9c90006cb407195",
+            "number": 9,
+            "at": 1797465600.0
+          }
+        ]
+      },
+      {
+        "repo": "h:c0ffee00c0ffee02",
+        "name": "pipeline",
+        "goal": "Keeps the test pipeline fast",
+        "repo_name": "mc-loop-pipeline",
+        "readable": true,
+        "history_incomplete": false,
+        "active": null,
+        "versions": [
+          {
+            "id": "5d9a01e1f41fedf9f7073f635689270d0069e34b:8f304101540122547208fbd75a3c9fdd3176149fbf47cb4d6c9a1af0e0010253",
+            "number": 1,
+            "at": 1795875840.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.92
+          },
+          {
+            "id": "676cb8ba674c22e56465a1f3d439dad728f81212:ad7e63a7243ea68953b8ee15a0f8d3dbb1062211abcf7617979f4ecfbd5ec680",
+            "number": 2,
+            "at": 1795936320.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 1.05
+          },
+          {
+            "id": "8967d2c6a36d31d7dada7eb93e4b366ae7e8ab5f:ba7f47f5adef5d80d0f5195b6be5a1578c1b5f96fb257a67e37ec1f44a710874",
+            "number": 3,
+            "at": 1795988160.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.97
+          },
+          {
+            "id": "c2f0423ed5deef76cc6045c8d056b998b81429e0:851241da4537c8767a1c6821c779bd98777c1b13410ba569def43fe056607e2a",
+            "number": 4,
+            "at": 1796040000.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 1.1
+          },
+          {
+            "id": "c926e6b705138d2a8f51cbfa1a111ef0e77b6adf:347289796b809687d1b14a10eabc6fb36541d0fe54aa45a1802a2d66e2acc65a",
+            "number": 5,
+            "at": 1796126400.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.88
+          },
+          {
+            "id": "abf2da4a42f386f2733597f44f2cf7489838ecdd:5b663112394ae66be126a99eb91dd96aa84cd3bf5d01a5d63407abdbc67de069",
+            "number": 6,
+            "at": 1796143680.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 1.01
+          },
+          {
+            "id": "ce1fb924a2f5865a7ee19ee4b0e81541b2038439:569f828bd17f4cb0369798c9a1c71d7ba97f20f9d5d9067df312d7a10af6aac0",
+            "number": 7,
+            "at": 1796204160.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.95
+          },
+          {
+            "id": "1cebc3094f00429ace90d16a68f7ad8aa7ee0372:c43fd266a7043197a036d2aa0011124ee215b50f309e8db6065be125129f387c",
+            "number": 8,
+            "at": 1796264640.0,
+            "state": "rejected",
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "cost_usd": 0.72
+          }
+        ],
+        "versions_total": 8,
+        "versions_truncated": 0,
+        "approvals": [],
+        "stops": [
+          {
+            "at": 1796299200.0,
+            "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+            "reason": "cost_cap"
+          }
+        ],
+        "active_line": []
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "name": "tests",
+        "goal": "Writes tests that catch planted bugs",
+        "repo_name": "mc-loop-tests",
+        "readable": true,
+        "history_incomplete": false,
+        "active": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+        "versions": [
+          {
+            "id": "4bf3fc24174b99753b19c23d656b2870783e1f83:f40b62633466080dbdb11849d61a9deecec982b0edc1cf471a2a0b3816eda283",
+            "number": 1,
+            "at": 1794752640.0,
+            "state": "retired",
+            "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+            "cost_usd": 0.22
+          },
+          {
+            "id": "847d161d397e09bf9517eef4df738c0728d11417:35cb01930ba855f4ef2861d724008df31728809bdb7513d87a91d9185a6720cd",
+            "number": 2,
+            "at": 1794830400.0,
+            "state": "rejected",
+            "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+            "cost_usd": 0.25
+          },
+          {
+            "id": "77fb2be65ea2dbb474a4d1d50b8f79904db6e3dd:ddb07c20f1c53dd8fbc0e4448665e1494b85d929d9e81d6bac404bf56dc1cf52",
+            "number": 3,
+            "at": 1795357440.0,
+            "state": "rejected",
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "cost_usd": 0.3
+          },
+          {
+            "id": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+            "number": 4,
+            "at": 1795392000.0,
+            "state": "active",
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "cost_usd": 0.28
+          },
+          {
+            "id": "4e797c4531d07f91731557920a6331ab9f7f4475:1228d387caa870c884c54acf93353f953c942e42ccfded34cd9a05a76147c150",
+            "number": 5,
+            "at": 1795452480.0,
+            "state": "rejected",
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "cost_usd": 0.31
+          }
+        ],
+        "versions_total": 5,
+        "versions_truncated": 0,
+        "approvals": [
+          {
+            "id": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+            "number": 4,
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "at": 1795435200.0
+          }
+        ],
+        "stops": [
+          {
+            "at": 1794916800.0,
+            "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+            "reason": "user"
+          },
+          {
+            "at": 1795521600.0,
+            "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+            "reason": "iterations"
+          }
+        ],
+        "active_line": [
+          {
+            "id": "4bf3fc24174b99753b19c23d656b2870783e1f83:f40b62633466080dbdb11849d61a9deecec982b0edc1cf471a2a0b3816eda283",
+            "number": 1,
+            "at": 1794748320.0
+          },
+          {
+            "id": "3896718ceefd3e05bac740f4462e603a1264044c:1688310ad18d169094ed8c1778d61e22a6258d67c9afde09103abbdf2da12b9f",
+            "number": 4,
+            "at": 1795694400.0
+          }
+        ]
+      },
+      {
+        "repo": "h:c0ffee00c0ffee05",
+        "name": "bulk",
+        "goal": "A demo loop that spent a lot today",
+        "repo_name": "mc-loop-bulk",
+        "readable": true,
+        "history_incomplete": false,
+        "active": null,
+        "versions": [
+          {
+            "id": "4548c5d88c479019a0ecd3d72a5cca2b8ff51b87:dffc85ab3363972ae1cadeeabd2fad678436d69b5c530283f0e0f0eb8e4e1c7d",
+            "number": 1,
+            "at": 1797594984.0,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "8c486b9b5233092a51d10baae851933c989fa921:b13ba1690f2b9d946e37df153f50c3132eb384090f60306b75771efad1f519f6",
+            "number": 2,
+            "at": 1797594992.64,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "03b575bc3cc2a9f5c0f2f443b23daf8b85406337:ff84075aea3d0f624573d97e00c976ca1381501b94c346944e3aa7288d63e7a9",
+            "number": 3,
+            "at": 1797595001.28,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "8eb216d7156ab452fd4b36b4e9b28fb82fcf4826:82467703dc60d2cc30f910af2d2bc0e3789487ca920d996a7434a62ac44bec7c",
+            "number": 4,
+            "at": 1797595009.92,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "189b652882a41c3cb795932cadd480a6ba24519f:2c498853f82ed350aafad84fb07ce86474834cd9d2800fa0654dc609a34b3335",
+            "number": 5,
+            "at": 1797595018.56,
+            "state": "approved",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "68cef38e18e9f12fe40e5892d989e2b9ef9b213d:29d2dd7fde5c00c9bce35d7ed8386599de48d8a3ec6dd377dd043003fde637cf",
+            "number": 6,
+            "at": 1797595027.2,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "323af17d21497a259f1c7d88833d6af577b061a0:20bd7bcdc44d88313886309146d25e2cc62e59dc9839c0e233aac612ed922ce6",
+            "number": 7,
+            "at": 1797595035.84,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "11f14c5763b7f22b853a5838111065c5408ea4cd:b84b395df31ee57349b0634c041c3b3aab3d631e442c7490e3d330f688e74db1",
+            "number": 8,
+            "at": 1797595044.48,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "7ce676ad3f3744f2b8b35e02a8eb65110ec8451d:559be5620dc0c4affbc04f335383774c61ca0947736aeb6910b4487164a5f3f1",
+            "number": 9,
+            "at": 1797595053.12,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "fe091db418eee15188bb1652601ac769cacc5926:64049af166214fb918b73d583dc162391912bbec9c764fe4e1c1aa73b64b2714",
+            "number": 10,
+            "at": 1797595061.76,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "16452715b88508efa5c9fa2dac8b9baaade52577:fd4d19ae272ad2cb6921175e80c8326b15ce70c23d1a7d794b51b94e9e571c3b",
+            "number": 11,
+            "at": 1797595070.4,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "d7e704e60bfcbd6564d3e633b5850b5a98e9e84b:785353ca078c67133724004a0639e08ff4d52d99152aa8a1e4a0db1dbe08ff58",
+            "number": 12,
+            "at": 1797595079.04,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "5b248692e31dd4e678cd604f00aaf87f05efd747:d018ed092707abc087b444475c6d04f5f11000c87968d27d2384e66d41486028",
+            "number": 13,
+            "at": 1797595087.68,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "fee02808c960620025a8b883ae81ae926ebba7f2:2611e5c7627486360c5f3e12799c86e429def61d35edad1fa78b7d71a2f0df6a",
+            "number": 14,
+            "at": 1797595096.32,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "94492196f81b0bf77ef771268cdb87f67bb360f5:5fc355493161a344a5812ddf71ac001a32f6dd97ee8f115320a2c1f0d47387ca",
+            "number": 15,
+            "at": 1797595104.96,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "981053ff063cac09068f5c3de0cf5b0948199442:82b399b765976c9503764135b14a50980e36c9b89888aa5989e7a9a884338774",
+            "number": 16,
+            "at": 1797595113.6,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "7669621522780d11413c8e5c0294cd8fb7b10ca2:26ad41493675b92d86a33fa0134ef0debe72a00364091a89bba88d88c1f05e35",
+            "number": 17,
+            "at": 1797595122.24,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "bf65b076c4c29aa6297589cfdb09fa361ed1e5b5:523d15208f3791b9b4a57756e8e35035aee55cdf5f1e7fac7539dd920346ef8e",
+            "number": 18,
+            "at": 1797595130.88,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "d0c773d22504f8a569389b34d99b23a465b7992a:6effe705db3b8464fd2945cf006589a564ae933a7dc06cb2301e7e22f09f99c2",
+            "number": 19,
+            "at": 1797595139.52,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          },
+          {
+            "id": "ea3cec22075e138fb0288463b3c3f98671797d28:cd46b6c84f54f08fa8fd78b34b0d2a7f7fde0517742da34dfa480f9ebea492bf",
+            "number": 20,
+            "at": 1797595148.16,
+            "state": "rejected",
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "cost_usd": 21.5
+          }
+        ],
+        "versions_total": 20,
+        "versions_truncated": 0,
+        "approvals": [
+          {
+            "id": "189b652882a41c3cb795932cadd480a6ba24519f:2c498853f82ed350aafad84fb07ce86474834cd9d2800fa0654dc609a34b3335",
+            "number": 5,
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "at": 1797595070.4
+          }
+        ],
+        "stops": [
+          {
+            "at": 1797595191.36,
+            "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+            "reason": "cost_cap"
+          }
+        ],
+        "active_line": []
+      }
+    ],
+    "version_spend_by_day": [
+      {
+        "day": "2026-11-14",
+        "usd": 0.51
+      },
+      {
+        "day": "2026-11-15",
+        "usd": 0.64
+      },
+      {
+        "day": "2026-11-16",
+        "usd": 0.63
+      },
+      {
+        "day": "2026-11-17",
+        "usd": 0.55
+      },
+      {
+        "day": "2026-11-18",
+        "usd": 0.47
+      },
+      {
+        "day": "2026-11-22",
+        "usd": 0.3
+      },
+      {
+        "day": "2026-11-23",
+        "usd": 0.59
+      },
+      {
+        "day": "2026-11-28",
+        "usd": 0.92
+      },
+      {
+        "day": "2026-11-29",
+        "usd": 2.02
+      },
+      {
+        "day": "2026-11-30",
+        "usd": 1.1
+      },
+      {
+        "day": "2026-12-01",
+        "usd": 1.89
+      },
+      {
+        "day": "2026-12-02",
+        "usd": 0.95
+      },
+      {
+        "day": "2026-12-03",
+        "usd": 0.72
+      },
+      {
+        "day": "2026-12-06",
+        "usd": 0.36
+      },
+      {
+        "day": "2026-12-07",
+        "usd": 0.41
+      },
+      {
+        "day": "2026-12-08",
+        "usd": 0.52
+      },
+      {
+        "day": "2026-12-09",
+        "usd": 0.44
+      },
+      {
+        "day": "2026-12-11",
+        "usd": 0.39
+      },
+      {
+        "day": "2026-12-13",
+        "usd": 0.61
+      },
+      {
+        "day": "2026-12-15",
+        "usd": 0.33
+      },
+      {
+        "day": "2026-12-17",
+        "usd": 0.48
+      },
+      {
+        "day": "2026-12-18",
+        "usd": 430.0
+      }
+    ],
+    "run_spend": [
+      {
+        "repo": "h:c0ffee00c0ffee01",
+        "run_id": "29b284c1-a0c9-56e9-9709-d544c0875ccc",
+        "usd": 3.1,
+        "at": 1794657600.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "run_id": "bd522f5f-1eec-53e6-94f9-751bf5326ef5",
+        "usd": 0.6,
+        "at": 1794744000.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "run_id": "7ee2e874-8b63-5f05-8f83-f755011ab90e",
+        "usd": 1.2,
+        "at": 1795348800.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee02",
+        "run_id": "a6e1064c-62cb-5486-baa8-6ad7a179af1c",
+        "usd": 8.0,
+        "at": 1795867200.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee01",
+        "run_id": "0bc4e6a5-d7d1-56c9-bd93-81e9343d5525",
+        "usd": 3.99,
+        "at": 1796558400.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee04",
+        "run_id": "4a94c02e-34ee-55c1-9aee-7193679acb32",
+        "usd": 0.45,
+        "at": 1797552000.0
+      },
+      {
+        "repo": "h:c0ffee00c0ffee05",
+        "run_id": "11c755c4-0165-50a8-953d-3d133dbbd7e7",
+        "usd": 430.0,
+        "at": 1797594958.08
+      }
+    ],
+    "transfer": []
+  }
+}

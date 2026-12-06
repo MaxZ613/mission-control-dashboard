@@ -1,0 +1,364 @@
+/* ---------- the layouts list in the sidebar (and in the manage dialog) ---------- */
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.group {
+  margin: 0 0 6px;
+  padding: 0 12px;
+  font-size: var(--fs-meta);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.group[data-spaced] {
+  margin-top: 14px;
+}
+
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-radius: var(--radius-nav);
+}
+
+.row[data-dragging="true"] {
+  opacity: 0.45;
+}
+
+.row[data-drop="true"]:hover {
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.rowLabel {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The ⋯ button sits over the row's right edge; it shows on hover, on focus and while its menu is open. */
+.more {
+  position: absolute;
+  right: 6px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: transparent;
+  opacity: 0;
+}
+
+.row:hover .more,
+.row:focus-within .more,
+.more[data-state="open"] {
+  opacity: 1;
+}
+
+.more:hover:not(:disabled),
+.more[data-state="open"] {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.more:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.row:has(.more) :global(button:first-child) {
+  padding-right: 40px;
+}
+
+/* A modified preset: a small accent dot after its name. */
+.dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* SS: the manager's "the default has changed" line under a preset's saved copy. */
+.changes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 0 0 6px;
+  padding: 8px 12px;
+  border-radius: var(--radius-nav);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+}
+
+.changesText {
+  flex: 1 1 220px;
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+}
+
+.changesButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.renameForm {
+  width: 100%;
+  display: grid;
+  gap: 4px;
+}
+
+.renameInput,
+.input {
+  font: inherit;
+  font-size: var(--fs-body);
+  color: var(--text);
+  background: var(--hover);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  padding: 8px 12px;
+  min-height: var(--target);
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+.renameInput:focus-visible,
+.input:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.renameInput[aria-invalid="true"],
+.input[aria-invalid="true"] {
+  border-color: var(--red);
+}
+
+.inlineError {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}
+
+/* ---------- the ⋯ menu ---------- */
+
+.menu {
+  min-width: 190px;
+  padding: 6px;
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-nav);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  color: var(--text);
+  z-index: 60;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-seg);
+  font-size: var(--fs-body);
+  cursor: pointer;
+  outline: none;
+}
+
+.menuItem[data-highlighted] {
+  background: var(--hover);
+}
+
+.menuItem[data-disabled] {
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.danger {
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}
+
+.menuSep {
+  height: 1px;
+  margin: 6px 4px;
+  background: var(--card-border);
+}
+
+/* ---------- dialogs ---------- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 40;
+}
+
+.content {
+  position: fixed;
+  z-index: 41;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(440px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+  box-sizing: border-box;
+  display: grid;
+  gap: 14px;
+  padding: 22px 24px;
+  color: var(--text);
+  background: linear-gradient(var(--card), var(--card)), var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+}
+
+.description {
+  margin: -6px 0 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.legend {
+  padding: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  font-size: var(--fs-body);
+}
+
+.choice input {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ---------- Undo bar and errors ---------- */
+
+.notices {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 30;
+  display: grid;
+  gap: 8px;
+  max-width: min(420px, calc(100vw - 32px));
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 12px 10px 16px;
+  font-size: var(--fs-body);
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-nav);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.noticeError {
+  border-color: var(--red);
+}
+
+.noticeRegion:empty {
+  display: none;
+}
+
+.notices[data-inline] {
+  position: static;
+  max-width: none;
+}
+
+/* ---------- collapsed (icons only) ---------- */
+
+.collapsed .group {
+  display: none;
+}
+
+.collapsed .rowLabel {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.collapsed .more {
+  display: none;
+}
+
+.newIcon {
+  align-self: center;
+  border: 0;
+  background: transparent;
+}
+
+.collapsed .dot {
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  margin: 0;
+}
+
+.collapsed button:not(.newIcon) {
+  justify-content: center;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+@media (max-width: 720px) {
+  .notices {
+    left: 16px;
+    right: 16px;
+    max-width: none;
+  }
+}

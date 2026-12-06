@@ -1,0 +1,202 @@
+/* The Add widget dialog (stage 2, G3): tokens only. */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 40;
+}
+
+.dialog {
+  position: fixed;
+  z-index: 41;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(560px, calc(100vw - 32px));
+  /* wi-j4 (second review): a fixed height, not a max-height, so a short tab or search does not shrink and re-centre the
+     dialog and move the tab row under the pointer; the list takes the spare height */
+  height: min(680px, calc(100vh - 48px));
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px;
+  color: var(--text);
+  background: linear-gradient(var(--card), var(--card)), var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+}
+
+.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-body);
+}
+
+.search {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 12px;
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+}
+
+.search:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* wi-j4: the category tabs, the horizontal twin of Settings' tabs (shell.module.css .settings-tab). They wrap onto a
+   second line in a narrow dialog, so nothing scrolls sideways and every tab stays in view. */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tab {
+  font: inherit;
+  font-size: var(--fs-body);
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-chip);
+  padding: 6px 10px;
+  min-height: var(--target);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.tab:hover,
+.tab[aria-selected="true"] {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.tab[aria-selected="true"] {
+  box-shadow: inset 0 -3px 0 var(--accent);
+}
+
+.tab:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.count {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.panel:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* the tab panel passes the dialog's spare height to the list, which scrolls inside it */
+.panel {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 2px;
+  display: grid;
+  gap: 8px;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.card {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 14px;
+  cursor: pointer;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+}
+
+.card:hover {
+  border-color: var(--accent);
+}
+
+.card:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.card[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.preview {
+  flex: none;
+  width: 84px;
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+}
+
+.text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.name {
+  font-weight: var(--fw-semibold);
+}
+
+.desc {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.here {
+  color: var(--accent);
+}
+
+.empty {
+  margin: 0;
+  color: var(--muted);
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+}

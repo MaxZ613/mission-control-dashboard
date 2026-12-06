@@ -1,0 +1,2234 @@
+{
+  "scenario": "ok",
+  "routes": {
+    "/api/health": {
+      "status": 200,
+      "body": {
+        "status": "ok",
+        "uptime_s": 2.5883157000062056,
+        "caches": {
+          "weather": {
+            "has_data": true,
+            "fetched_at": "2026-11-14T04:52:33.734157Z",
+            "stale": false,
+            "error": null
+          },
+          "finance": {
+            "has_data": true,
+            "fetched_at": "2026-11-14T04:52:33.734296Z",
+            "stale": false,
+            "error": null
+          },
+          "hn": {
+            "has_data": true,
+            "fetched_at": "2026-11-14T04:52:33.734376Z",
+            "stale": false,
+            "error": null
+          },
+          "news": {
+            "has_data": true,
+            "fetched_at": "2026-11-14T04:52:33.734438Z",
+            "stale": false,
+            "error": null
+          },
+          "system": {
+            "has_data": true,
+            "fetched_at": "2026-11-14T04:52:35.756883Z",
+            "stale": false,
+            "error": null
+          }
+        },
+        "deadlines": {
+          "file_found": true,
+          "prune_enabled": false,
+          "error": null
+        },
+        "stream": {
+          "subscribers": 0
+        }
+      }
+    },
+    "/api/weather": {
+      "status": 200,
+      "body": {
+        "temperature": 49,
+        "windspeed": 10,
+        "condition_text": "PARTLY CLOUDY",
+        "weathercode": null,
+        "source": "KBOS_METAR",
+        "fetched_at": "2026-11-14T04:52:33.734157Z",
+        "stale": false,
+        "error": null,
+        "locations": {
+          "4237_-7111": {
+            "temperature": 49,
+            "windspeed": 10,
+            "condition_text": "PARTLY CLOUDY",
+            "weathercode": null,
+            "source": "KBOS_METAR",
+            "fetched_at": "2026-11-14T04:52:33.734157Z",
+            "stale": false,
+            "error": null
+          }
+        },
+        "default": "4237_-7111",
+        "errors": {},
+        "capped": []
+      }
+    },
+    "/api/finance": {
+      "status": 200,
+      "body": {
+        "tickers": {
+          "VOO": {
+            "symbol": "VOO",
+            "name": "VANGUARD S&P 500 ETF",
+            "price": 612.35,
+            "prev_close": 611.12,
+            "change": 1.23,
+            "change_pct": 0.2,
+            "history": [
+              607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33,
+              607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33,
+              607.44, 612.35, 617.24, 612.33, 607.44, 612.35
+            ],
+            "history_times": [
+              1794623253, 1794623553, 1794623853, 1794624153, 1794624453, 1794624753, 1794625053, 1794625353,
+              1794625653, 1794625953, 1794626253, 1794626553, 1794626853, 1794627153, 1794627453, 1794627753,
+              1794628053, 1794628353, 1794628653, 1794628953, 1794629253, 1794629553, 1794629853, 1794630153,
+              1794630453, 1794630753, 1794631053, 1794631353, 1794631653, 1794631953
+            ],
+            "history_period": "1d",
+            "session_high": 617.24,
+            "session_low": 607.44,
+            "stale": false,
+            "fetched_at": "2026-11-14T04:52:33.734255Z",
+            "error": null
+          },
+          "SCHD": {
+            "symbol": "SCHD",
+            "name": "SCHWAB US DIVIDEND ETF",
+            "price": 28.95,
+            "prev_close": 28.7,
+            "change": 0.25,
+            "change_pct": 0.87,
+            "history": [
+              28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64,
+              28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95,
+              28.88, 28.57, 28.64, 28.95
+            ],
+            "history_times": [
+              1794623253, 1794623553, 1794623853, 1794624153, 1794624453, 1794624753, 1794625053, 1794625353,
+              1794625653, 1794625953, 1794626253, 1794626553, 1794626853, 1794627153, 1794627453, 1794627753,
+              1794628053, 1794628353, 1794628653, 1794628953, 1794629253, 1794629553, 1794629853, 1794630153,
+              1794630453, 1794630753, 1794631053, 1794631353, 1794631653, 1794631953
+            ],
+            "history_period": "1d",
+            "session_high": 28.95,
+            "session_low": 28.57,
+            "stale": false,
+            "fetched_at": "2026-11-14T04:52:33.734255Z",
+            "error": null
+          }
+        },
+        "unavailable": {},
+        "capped": [],
+        "fetched_at": "2026-11-14T04:52:33.734296Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/finance/VOO": {
+      "status": 200,
+      "body": {
+        "symbol": "VOO",
+        "name": "VANGUARD S&P 500 ETF",
+        "price": 612.35,
+        "prev_close": 611.12,
+        "change": 1.23,
+        "change_pct": 0.2,
+        "history": [
+          607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33,
+          607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33, 607.44, 612.35, 617.24, 612.33,
+          607.44, 612.35, 617.24, 612.33, 607.44, 612.35
+        ],
+        "history_times": [
+          1794623253, 1794623553, 1794623853, 1794624153, 1794624453, 1794624753, 1794625053, 1794625353,
+          1794625653, 1794625953, 1794626253, 1794626553, 1794626853, 1794627153, 1794627453, 1794627753,
+          1794628053, 1794628353, 1794628653, 1794628953, 1794629253, 1794629553, 1794629853, 1794630153,
+          1794630453, 1794630753, 1794631053, 1794631353, 1794631653, 1794631953
+        ],
+        "history_period": "1d",
+        "session_high": 617.24,
+        "session_low": 607.44,
+        "stale": false,
+        "fetched_at": "2026-11-14T04:52:33.734255Z",
+        "error": null
+      }
+    },
+    "/api/finance/SCHD": {
+      "status": 200,
+      "body": {
+        "symbol": "SCHD",
+        "name": "SCHWAB US DIVIDEND ETF",
+        "price": 28.95,
+        "prev_close": 28.7,
+        "change": 0.25,
+        "change_pct": 0.87,
+        "history": [
+          28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95,
+          28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57, 28.64, 28.95, 28.88, 28.57,
+          28.64, 28.95
+        ],
+        "history_times": [
+          1794623253, 1794623553, 1794623853, 1794624153, 1794624453, 1794624753, 1794625053, 1794625353,
+          1794625653, 1794625953, 1794626253, 1794626553, 1794626853, 1794627153, 1794627453, 1794627753,
+          1794628053, 1794628353, 1794628653, 1794628953, 1794629253, 1794629553, 1794629853, 1794630153,
+          1794630453, 1794630753, 1794631053, 1794631353, 1794631653, 1794631953
+        ],
+        "history_period": "1d",
+        "session_high": 28.95,
+        "session_low": 28.57,
+        "stale": false,
+        "fetched_at": "2026-11-14T04:52:33.734255Z",
+        "error": null
+      }
+    },
+    "/api/hn": {
+      "status": 200,
+      "body": {
+        "stories": [
+          {
+            "id": 40000001,
+            "rank": 1,
+            "title": "Demo story 1: a deterministic headline",
+            "score": 109,
+            "domain": "example.com",
+            "comments": 35,
+            "posted_at": "2026-11-14T04:05:33Z",
+            "by": "demo_user_1",
+            "description": "A short deterministic description of demo story 1.",
+            "url": "https://example.com/story/1",
+            "hn_url": "https://news.ycombinator.com/item?id=40000001"
+          },
+          {
+            "id": 40000002,
+            "rank": 2,
+            "title": "Demo story 2: a deterministic headline",
+            "score": 98,
+            "domain": "example.com",
+            "comments": 30,
+            "posted_at": "2026-11-14T03:18:33Z",
+            "by": "demo_user_2",
+            "description": "A short deterministic description of demo story 2.",
+            "url": "https://example.com/story/2",
+            "hn_url": "https://news.ycombinator.com/item?id=40000002"
+          },
+          {
+            "id": 40000003,
+            "rank": 3,
+            "title": "Demo story 3: a deterministic headline",
+            "score": 87,
+            "domain": "example.com",
+            "comments": 25,
+            "posted_at": "2026-11-14T02:31:33Z",
+            "by": "demo_user_3",
+            "description": "A short deterministic description of demo story 3.",
+            "url": "https://example.com/story/3",
+            "hn_url": "https://news.ycombinator.com/item?id=40000003"
+          },
+          {
+            "id": 40000004,
+            "rank": 4,
+            "title": "Demo story 4: a deterministic headline",
+            "score": 76,
+            "domain": "example.com",
+            "comments": 20,
+            "posted_at": "2026-11-14T01:44:33Z",
+            "by": "demo_user_4",
+            "description": "A short deterministic description of demo story 4.",
+            "url": "https://example.com/story/4",
+            "hn_url": "https://news.ycombinator.com/item?id=40000004"
+          },
+          {
+            "id": 40000005,
+            "rank": 5,
+            "title": "Demo story 5: a deterministic headline",
+            "score": 65,
+            "domain": "example.com",
+            "comments": 15,
+            "posted_at": "2026-11-14T00:57:33Z",
+            "by": "demo_user_5",
+            "description": "A short deterministic description of demo story 5.",
+            "url": "https://example.com/story/5",
+            "hn_url": "https://news.ycombinator.com/item?id=40000005"
+          }
+        ],
+        "fetched_at": "2026-11-14T04:52:33.734376Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/news": {
+      "status": 200,
+      "body": {
+        "headlines": [
+          {
+            "title": "Demo headline 1: something deterministic happened in the world",
+            "link": "https://example.com/news/1",
+            "published_at": "2026-11-14T04:29:33Z"
+          },
+          {
+            "title": "Demo headline 2: something deterministic happened in the world",
+            "link": "https://example.com/news/2",
+            "published_at": "2026-11-14T04:06:33Z"
+          },
+          {
+            "title": "Demo headline 3: something deterministic happened in the world",
+            "link": "https://example.com/news/3",
+            "published_at": "2026-11-14T03:43:33Z"
+          },
+          {
+            "title": "Demo headline 4: something deterministic happened in the world",
+            "link": "https://example.com/news/4",
+            "published_at": "2026-11-14T03:20:33Z"
+          },
+          {
+            "title": "Demo headline 5: something deterministic happened in the world",
+            "link": "https://example.com/news/5",
+            "published_at": "2026-11-14T02:57:33Z"
+          },
+          {
+            "title": "Demo headline 6: something deterministic happened in the world",
+            "link": "https://example.com/news/6",
+            "published_at": "2026-11-14T02:34:33Z"
+          },
+          {
+            "title": "Demo headline 7: something deterministic happened in the world",
+            "link": "https://example.com/news/7",
+            "published_at": "2026-11-14T02:11:33Z"
+          },
+          {
+            "title": "Demo headline 8: something deterministic happened in the world",
+            "link": "https://example.com/news/8",
+            "published_at": "2026-11-14T01:48:33Z"
+          },
+          {
+            "title": "Demo headline 9: something deterministic happened in the world",
+            "link": "https://example.com/news/9",
+            "published_at": "2026-11-14T01:25:33Z"
+          },
+          {
+            "title": "Demo headline 10: something deterministic happened in the world",
+            "link": "https://example.com/news/10",
+            "published_at": "2026-11-14T01:02:33Z"
+          },
+          {
+            "title": "Demo headline 11: something deterministic happened in the world",
+            "link": "https://example.com/news/11",
+            "published_at": "2026-11-14T00:39:33Z"
+          },
+          {
+            "title": "Demo headline 12: something deterministic happened in the world",
+            "link": "https://example.com/news/12",
+            "published_at": "2026-11-14T00:16:33Z"
+          },
+          {
+            "title": "Demo headline 13: something deterministic happened in the world",
+            "link": "https://example.com/news/13",
+            "published_at": "2026-11-13T23:53:33Z"
+          },
+          {
+            "title": "Demo headline 14: something deterministic happened in the world",
+            "link": "https://example.com/news/14",
+            "published_at": "2026-11-13T23:30:33Z"
+          },
+          {
+            "title": "Demo headline 15: something deterministic happened in the world",
+            "link": "https://example.com/news/15",
+            "published_at": "2026-11-13T23:07:33Z"
+          }
+        ],
+        "source": "BBC_WORLD",
+        "fetched_at": "2026-11-14T04:52:33.734438Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/system": {
+      "status": 200,
+      "body": {
+        "cpu_pct": 34.8,
+        "ram_pct": 71.4,
+        "disk_pct": 88,
+        "disk_path": "C:\\",
+        "net": {
+          "recv_bps": 1807876,
+          "sent_bps": 163597
+        },
+        "disk_io": {
+          "read_bps": 743169,
+          "write_bps": 1642090
+        },
+        "fetched_at": "2026-11-14T04:52:35.756883Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/pipeline-log?limit=100": {
+      "status": 200,
+      "body": {
+        "entries": [
+          {
+            "raw": "stray line without a timestamp",
+            "time": null,
+            "tags": [],
+            "message": "stray line without a timestamp"
+          },
+          {
+            "raw": "[23:34:07] [DASHBOARD] [CLAUDE] Step 0 finished: Confidential-Merger-Memo processed",
+            "time": "23:34:07",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 0 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:34:44] [PIPELINE] [GEMINI] Step 1 finished: Private-Salary-Review processed",
+            "time": "23:34:44",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 1 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:35:21] [DASHBOARD] [CLAUDE] Step 2 finished: Secret-Launch-Codename processed",
+            "time": "23:35:21",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 2 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:35:58] [V2] [BACKEND] Step 3 finished: Confidential-Merger-Memo processed",
+            "time": "23:35:58",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 3 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:36:35] [PIPELINE] Step 4 finished: Private-Salary-Review processed",
+            "time": "23:36:35",
+            "tags": ["PIPELINE"],
+            "message": "Step 4 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:37:12] [DASHBOARD] [CLAUDE] Step 5 finished: Secret-Launch-Codename processed",
+            "time": "23:37:12",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 5 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:37:49] [PIPELINE] [GEMINI] Step 6 finished: Confidential-Merger-Memo processed",
+            "time": "23:37:49",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 6 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:38:26] [DASHBOARD] [CLAUDE] Step 7 raised a warning about Confidential-Merger-Memo",
+            "time": "23:38:26",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 7 raised a warning about Confidential-Merger-Memo"
+          },
+          {
+            "raw": "[23:39:03] [V2] [BACKEND] Step 8 finished: Secret-Launch-Codename processed",
+            "time": "23:39:03",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 8 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:39:40] [PIPELINE] Step 9 finished: Confidential-Merger-Memo processed",
+            "time": "23:39:40",
+            "tags": ["PIPELINE"],
+            "message": "Step 9 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:40:17] [DASHBOARD] [CLAUDE] Step 10 finished: Private-Salary-Review processed",
+            "time": "23:40:17",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 10 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:40:54] [PIPELINE] [GEMINI] Step 11 finished: Secret-Launch-Codename processed continued on a second line: this fragment re-joins the entry above",
+            "time": "23:40:54",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 11 finished: Secret-Launch-Codename processed continued on a second line: this fragment re-joins the entry above"
+          },
+          {
+            "raw": "[23:41:31] [DASHBOARD] [CLAUDE] Step 12 finished: Confidential-Merger-Memo processed",
+            "time": "23:41:31",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 12 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:42:08] [V2] [BACKEND] Step 13 finished: Private-Salary-Review processed",
+            "time": "23:42:08",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 13 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:42:45] [PIPELINE] Step 14 finished: Secret-Launch-Codename processed",
+            "time": "23:42:45",
+            "tags": ["PIPELINE"],
+            "message": "Step 14 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:43:22] [DASHBOARD] [CLAUDE] Step 15 finished: Confidential-Merger-Memo processed",
+            "time": "23:43:22",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 15 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:43:59] [PIPELINE] [GEMINI] Step 16 finished: Private-Salary-Review processed",
+            "time": "23:43:59",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 16 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:44:36] [DASHBOARD] [CLAUDE] Step 17 finished: Secret-Launch-Codename processed",
+            "time": "23:44:36",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 17 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:45:13] [V2] [BACKEND] Step 18 finished: Confidential-Merger-Memo processed",
+            "time": "23:45:13",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 18 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:45:50] [PIPELINE] Step 19 finished: Private-Salary-Review processed",
+            "time": "23:45:50",
+            "tags": ["PIPELINE"],
+            "message": "Step 19 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:46:27] [DASHBOARD] [CLAUDE] Step 20 finished: Secret-Launch-Codename processed",
+            "time": "23:46:27",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 20 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:47:04] [PIPELINE] [GEMINI] Step 21 finished: Confidential-Merger-Memo processed",
+            "time": "23:47:04",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 21 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:47:41] [DASHBOARD] [CLAUDE] Step 22 finished: Private-Salary-Review processed",
+            "time": "23:47:41",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 22 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:48:18] [V2] [BACKEND] Step 23 finished: Secret-Launch-Codename processed",
+            "time": "23:48:18",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 23 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:48:55] [PIPELINE] Step 24 finished: Confidential-Merger-Memo processed",
+            "time": "23:48:55",
+            "tags": ["PIPELINE"],
+            "message": "Step 24 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:49:32] [DASHBOARD] [CLAUDE] Step 25 finished: Private-Salary-Review processed",
+            "time": "23:49:32",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 25 finished: Private-Salary-Review processed"
+          },
+          {
+            "raw": "[23:50:09] [PIPELINE] [GEMINI] Step 26 finished: Secret-Launch-Codename processed",
+            "time": "23:50:09",
+            "tags": ["PIPELINE", "GEMINI"],
+            "message": "Step 26 finished: Secret-Launch-Codename processed"
+          },
+          {
+            "raw": "[23:50:46] [DASHBOARD] [CLAUDE] Step 27 finished: Confidential-Merger-Memo processed",
+            "time": "23:50:46",
+            "tags": ["DASHBOARD", "CLAUDE"],
+            "message": "Step 27 finished: Confidential-Merger-Memo processed"
+          },
+          {
+            "raw": "[23:51:23] [V2] [BACKEND] Step 28 finished: Private-Salary-Review processed",
+            "time": "23:51:23",
+            "tags": ["V2", "BACKEND"],
+            "message": "Step 28 finished: Private-Salary-Review processed"
+          }
+        ],
+        "total": 30,
+        "max_buffer": 100,
+        "file_found": true,
+        "truncated": false,
+        "read_at": "2026-11-14T04:52:36.290247Z",
+        "error": null
+      }
+    },
+    "/api/deadlines": {
+      "status": 200,
+      "body": {
+        "tasks": [
+          {
+            "id": "da1f90a1430d",
+            "name": "Demo Secret Task Echo",
+            "alias": "DemoAlias-E",
+            "start": "2026-11-13T18:52:00-05:00",
+            "deadline": "2026-11-13T23:42:00-05:00",
+            "completed": false,
+            "state": "grace",
+            "progress": 0,
+            "status": "red",
+            "remaining_seconds": -636.3,
+            "grace_remaining_seconds": 2963.7
+          },
+          {
+            "id": "3d2176541a3e",
+            "name": "Demo Secret Task Delta",
+            "alias": "DemoAlias-D",
+            "start": "2026-11-12T23:52:00-05:00",
+            "deadline": "2026-11-14T01:22:00-05:00",
+            "completed": false,
+            "state": "active",
+            "progress": 0.0584,
+            "status": "red",
+            "remaining_seconds": 5363.7,
+            "grace_remaining_seconds": 8963.7
+          },
+          {
+            "id": "f6d99443474f",
+            "name": "Demo Secret Task Golf",
+            "alias": "DemoAlias-G",
+            "start": "2026-11-14T02:52:00-05:00",
+            "deadline": "2026-11-14T02:52:00-05:00",
+            "completed": false,
+            "state": "invalid_range",
+            "progress": 0,
+            "status": "red",
+            "remaining_seconds": 10763.7,
+            "grace_remaining_seconds": 14363.7
+          },
+          {
+            "id": "c763c57334a6",
+            "name": "Demo Secret Task Foxtrot",
+            "alias": "DemoAlias-F",
+            "start": "2026-11-13T20:52:00-05:00",
+            "deadline": "2026-11-14T05:52:00-05:00",
+            "completed": true,
+            "state": "completed",
+            "progress": 0,
+            "status": "completed",
+            "remaining_seconds": 21563.7,
+            "grace_remaining_seconds": 25163.7
+          },
+          {
+            "id": "6926bcac7485",
+            "name": "Demo Secret Task Charlie",
+            "alias": "DemoAlias-C",
+            "start": "2026-11-12T17:52:00-05:00",
+            "deadline": "2026-11-14T19:52:00-05:00",
+            "completed": false,
+            "state": "active",
+            "progress": 0.3998,
+            "status": "yellow",
+            "remaining_seconds": 71963.7,
+            "grace_remaining_seconds": 75563.7
+          },
+          {
+            "id": "a2ac12fb957b",
+            "name": "Demo Secret Task Bravo",
+            "alias": "DemoAlias-B",
+            "start": "2026-11-13T22:52:00-05:00",
+            "deadline": "2026-11-14T22:52:00-05:00",
+            "completed": false,
+            "state": "active",
+            "progress": 0.9579,
+            "status": "green",
+            "remaining_seconds": 82763.7,
+            "grace_remaining_seconds": 86363.7
+          },
+          {
+            "id": "0d29399558da",
+            "name": "Demo Secret Task Alpha",
+            "alias": "DemoAlias-A",
+            "start": "2026-11-14T01:52:00-05:00",
+            "deadline": "2026-11-15T01:52:00-05:00",
+            "completed": false,
+            "state": "pending",
+            "progress": 1,
+            "status": "green",
+            "remaining_seconds": 93563.7,
+            "grace_remaining_seconds": 97163.7
+          }
+        ],
+        "skipped_lines": 0,
+        "file_found": true,
+        "generated_at": "2026-11-13T23:52:36.293715-05:00"
+      }
+    },
+    "/api/deadlines/archive": {
+      "status": 200,
+      "body": {
+        "entries": [
+          {
+            "archived_at": "2026-11-13T21:52:00-05:00",
+            "label": "COMPLETED / PRUNED (>1H POST-DEADLINE)",
+            "name": "Demo Secret Archived Hotel",
+            "alias": "DemoAlias-H",
+            "start": "2026-11-12T17:52:00-05:00",
+            "deadline": "2026-11-13T20:52:00-05:00",
+            "raw": "[2026-11-13 21:52:00] COMPLETED / PRUNED (>1H POST-DEADLINE): Demo Secret Archived Hotel | DemoAlias-H | 2026-11-12 17:52 | 2026-11-13 20:52"
+          },
+          {
+            "archived_at": "2026-11-13T20:52:00-05:00",
+            "label": "COMPLETED (100% Score)",
+            "name": "Demo Secret Archived India",
+            "alias": "DemoAlias-I",
+            "start": "2026-11-12T07:52:00-05:00",
+            "deadline": "2026-11-13T18:52:00-05:00",
+            "raw": "[2026-11-13 20:52:00] COMPLETED (100% Score): Demo Secret Archived India | DemoAlias-I | 2026-11-12 07:52 | 2026-11-13 18:52"
+          }
+        ],
+        "file_found": true
+      }
+    },
+    "/api/finance/NOPE": {
+      "status": 404,
+      "body": {
+        "detail": {
+          "message": "untracked symbol: NOPE",
+          "error": null
+        }
+      }
+    },
+    "/api/pipeline-log?limit=x": {
+      "status": 422,
+      "body": {
+        "detail": {
+          "message": "invalid request",
+          "error": "invalid query.limit"
+        }
+      }
+    },
+    "/api/git": {
+      "status": 200,
+      "body": {
+        "projects": [
+          {
+            "id": "h:d3a0c0ffee000001",
+            "name": "Mission Control (demo)",
+            "git": {
+              "branch": "feature/demo-widgets",
+              "detached": false,
+              "ahead": 1,
+              "behind": 0,
+              "staged": 0,
+              "changed": 1,
+              "untracked": 1,
+              "conflicted": 0,
+              "worktrees": 1
+            },
+            "error": null,
+            "prs": [
+              {
+                "number": 12,
+                "title": "Demo Secret PR Widget Polish",
+                "draft": false
+              },
+              {
+                "number": 14,
+                "title": "Demo Secret PR Draft Layout",
+                "draft": true
+              }
+            ],
+            "prs_reason": null,
+            "agents": {
+              "running": 3,
+              "waiting": 1,
+              "idle": 3
+            },
+            "agents_reason": null
+          },
+          {
+            "id": "h:d3a0c0ffee000002",
+            "name": "Website (demo)",
+            "git": {
+              "branch": "redesign/landing-page",
+              "detached": false,
+              "ahead": null,
+              "behind": null,
+              "staged": 0,
+              "changed": 1,
+              "untracked": 1,
+              "conflicted": 0,
+              "worktrees": 1
+            },
+            "error": null,
+            "prs": null,
+            "prs_reason": "gh missing",
+            "agents": null,
+            "agents_reason": "none seen yet"
+          }
+        ],
+        "available": true,
+        "reason": null,
+        "fetched_at": "2026-11-23T01:58:37.501271Z",
+        "stale": false,
+        "error": null
+      }
+    }
+  },
+  "refresh": {
+    "/api/weather/refresh": {
+      "status": 200,
+      "body": {
+        "temperature": 48.9,
+        "windspeed": 9.9,
+        "condition_text": "PARTLY CLOUDY",
+        "weathercode": null,
+        "source": "KBOS_METAR",
+        "fetched_at": "2026-11-14T04:52:36.304174Z",
+        "stale": false,
+        "error": null,
+        "locations": {
+          "4237_-7111": {
+            "temperature": 48.9,
+            "windspeed": 9.9,
+            "condition_text": "PARTLY CLOUDY",
+            "weathercode": null,
+            "source": "KBOS_METAR",
+            "fetched_at": "2026-11-14T04:52:36.304174Z",
+            "stale": false,
+            "error": null
+          }
+        },
+        "default": "4237_-7111",
+        "errors": {},
+        "capped": []
+      }
+    },
+    "/api/finance/refresh": {
+      "status": 200,
+      "body": {
+        "tickers": {
+          "VOO": {
+            "symbol": "VOO",
+            "name": "VANGUARD S&P 500 ETF",
+            "price": 612.68,
+            "prev_close": 611.12,
+            "change": 1.56,
+            "change_pct": 0.26,
+            "history": [
+              607.45, 612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45,
+              612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45, 612.68,
+              617.23, 612, 607.45, 612.68
+            ],
+            "history_times": [
+              1794623256, 1794623556, 1794623856, 1794624156, 1794624456, 1794624756, 1794625056, 1794625356,
+              1794625656, 1794625956, 1794626256, 1794626556, 1794626856, 1794627156, 1794627456, 1794627756,
+              1794628056, 1794628356, 1794628656, 1794628956, 1794629256, 1794629556, 1794629856, 1794630156,
+              1794630456, 1794630756, 1794631056, 1794631356, 1794631656, 1794631956
+            ],
+            "history_period": "1d",
+            "session_high": 617.23,
+            "session_low": 607.45,
+            "stale": false,
+            "fetched_at": "2026-11-14T04:52:36.307435Z",
+            "error": null
+          },
+          "SCHD": {
+            "symbol": "SCHD",
+            "name": "SCHWAB US DIVIDEND ETF",
+            "price": 28.96,
+            "prev_close": 28.7,
+            "change": 0.26,
+            "change_pct": 0.91,
+            "history": [
+              28.65, 28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65,
+              28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65, 28.96,
+              28.87, 28.56, 28.65, 28.96
+            ],
+            "history_times": [
+              1794623256, 1794623556, 1794623856, 1794624156, 1794624456, 1794624756, 1794625056, 1794625356,
+              1794625656, 1794625956, 1794626256, 1794626556, 1794626856, 1794627156, 1794627456, 1794627756,
+              1794628056, 1794628356, 1794628656, 1794628956, 1794629256, 1794629556, 1794629856, 1794630156,
+              1794630456, 1794630756, 1794631056, 1794631356, 1794631656, 1794631956
+            ],
+            "history_period": "1d",
+            "session_high": 28.96,
+            "session_low": 28.56,
+            "stale": false,
+            "fetched_at": "2026-11-14T04:52:36.307435Z",
+            "error": null
+          }
+        },
+        "unavailable": {},
+        "capped": [],
+        "fetched_at": "2026-11-14T04:52:36.307504Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/hn/refresh": {
+      "status": 200,
+      "body": {
+        "stories": [
+          {
+            "id": 40000001,
+            "rank": 1,
+            "title": "Demo story 1: a deterministic headline",
+            "score": 110,
+            "domain": "example.com",
+            "comments": 35,
+            "posted_at": "2026-11-14T04:05:36Z",
+            "by": "demo_user_1",
+            "description": "A short deterministic description of demo story 1.",
+            "url": "https://example.com/story/1",
+            "hn_url": "https://news.ycombinator.com/item?id=40000001"
+          },
+          {
+            "id": 40000002,
+            "rank": 2,
+            "title": "Demo story 2: a deterministic headline",
+            "score": 99,
+            "domain": "example.com",
+            "comments": 30,
+            "posted_at": "2026-11-14T03:18:36Z",
+            "by": "demo_user_2",
+            "description": "A short deterministic description of demo story 2.",
+            "url": "https://example.com/story/2",
+            "hn_url": "https://news.ycombinator.com/item?id=40000002"
+          },
+          {
+            "id": 40000003,
+            "rank": 3,
+            "title": "Demo story 3: a deterministic headline",
+            "score": 88,
+            "domain": "example.com",
+            "comments": 25,
+            "posted_at": "2026-11-14T02:31:36Z",
+            "by": "demo_user_3",
+            "description": "A short deterministic description of demo story 3.",
+            "url": "https://example.com/story/3",
+            "hn_url": "https://news.ycombinator.com/item?id=40000003"
+          },
+          {
+            "id": 40000004,
+            "rank": 4,
+            "title": "Demo story 4: a deterministic headline",
+            "score": 77,
+            "domain": "example.com",
+            "comments": 20,
+            "posted_at": "2026-11-14T01:44:36Z",
+            "by": "demo_user_4",
+            "description": "A short deterministic description of demo story 4.",
+            "url": "https://example.com/story/4",
+            "hn_url": "https://news.ycombinator.com/item?id=40000004"
+          },
+          {
+            "id": 40000005,
+            "rank": 5,
+            "title": "Demo story 5: a deterministic headline",
+            "score": 66,
+            "domain": "example.com",
+            "comments": 15,
+            "posted_at": "2026-11-14T00:57:36Z",
+            "by": "demo_user_5",
+            "description": "A short deterministic description of demo story 5.",
+            "url": "https://example.com/story/5",
+            "hn_url": "https://news.ycombinator.com/item?id=40000005"
+          }
+        ],
+        "fetched_at": "2026-11-14T04:52:36.310617Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/news/refresh": {
+      "status": 200,
+      "body": {
+        "headlines": [
+          {
+            "title": "Demo headline 1: something deterministic happened in the world",
+            "link": "https://example.com/news/1",
+            "published_at": "2026-11-14T04:29:36Z"
+          },
+          {
+            "title": "Demo headline 2: something deterministic happened in the world",
+            "link": "https://example.com/news/2",
+            "published_at": "2026-11-14T04:06:36Z"
+          },
+          {
+            "title": "Demo headline 3: something deterministic happened in the world",
+            "link": "https://example.com/news/3",
+            "published_at": "2026-11-14T03:43:36Z"
+          },
+          {
+            "title": "Demo headline 4: something deterministic happened in the world",
+            "link": "https://example.com/news/4",
+            "published_at": "2026-11-14T03:20:36Z"
+          },
+          {
+            "title": "Demo headline 5: something deterministic happened in the world",
+            "link": "https://example.com/news/5",
+            "published_at": "2026-11-14T02:57:36Z"
+          },
+          {
+            "title": "Demo headline 6: something deterministic happened in the world",
+            "link": "https://example.com/news/6",
+            "published_at": "2026-11-14T02:34:36Z"
+          },
+          {
+            "title": "Demo headline 7: something deterministic happened in the world",
+            "link": "https://example.com/news/7",
+            "published_at": "2026-11-14T02:11:36Z"
+          },
+          {
+            "title": "Demo headline 8: something deterministic happened in the world",
+            "link": "https://example.com/news/8",
+            "published_at": "2026-11-14T01:48:36Z"
+          },
+          {
+            "title": "Demo headline 9: something deterministic happened in the world",
+            "link": "https://example.com/news/9",
+            "published_at": "2026-11-14T01:25:36Z"
+          },
+          {
+            "title": "Demo headline 10: something deterministic happened in the world",
+            "link": "https://example.com/news/10",
+            "published_at": "2026-11-14T01:02:36Z"
+          },
+          {
+            "title": "Demo headline 11: something deterministic happened in the world",
+            "link": "https://example.com/news/11",
+            "published_at": "2026-11-14T00:39:36Z"
+          },
+          {
+            "title": "Demo headline 12: something deterministic happened in the world",
+            "link": "https://example.com/news/12",
+            "published_at": "2026-11-14T00:16:36Z"
+          },
+          {
+            "title": "Demo headline 13: something deterministic happened in the world",
+            "link": "https://example.com/news/13",
+            "published_at": "2026-11-13T23:53:36Z"
+          },
+          {
+            "title": "Demo headline 14: something deterministic happened in the world",
+            "link": "https://example.com/news/14",
+            "published_at": "2026-11-13T23:30:36Z"
+          },
+          {
+            "title": "Demo headline 15: something deterministic happened in the world",
+            "link": "https://example.com/news/15",
+            "published_at": "2026-11-13T23:07:36Z"
+          }
+        ],
+        "source": "BBC_WORLD",
+        "fetched_at": "2026-11-14T04:52:36.314733Z",
+        "stale": false,
+        "error": null
+      }
+    },
+    "/api/git/refresh": {
+      "status": 200,
+      "body": {
+        "projects": [
+          {
+            "id": "h:d3a0c0ffee000001",
+            "name": "Mission Control (demo)",
+            "git": {
+              "branch": "feature/demo-widgets",
+              "detached": false,
+              "ahead": 1,
+              "behind": 0,
+              "staged": 0,
+              "changed": 1,
+              "untracked": 1,
+              "conflicted": 0,
+              "worktrees": 1
+            },
+            "error": null,
+            "prs": [
+              {
+                "number": 12,
+                "title": "Demo Secret PR Widget Polish",
+                "draft": false
+              },
+              {
+                "number": 14,
+                "title": "Demo Secret PR Draft Layout",
+                "draft": true
+              }
+            ],
+            "prs_reason": null,
+            "agents": {
+              "running": 3,
+              "waiting": 1,
+              "idle": 3
+            },
+            "agents_reason": null
+          },
+          {
+            "id": "h:d3a0c0ffee000002",
+            "name": "Website (demo)",
+            "git": {
+              "branch": "redesign/landing-page",
+              "detached": false,
+              "ahead": null,
+              "behind": null,
+              "staged": 0,
+              "changed": 1,
+              "untracked": 1,
+              "conflicted": 0,
+              "worktrees": 1
+            },
+            "error": null,
+            "prs": null,
+            "prs_reason": "gh missing",
+            "agents": null,
+            "agents_reason": "none seen yet"
+          }
+        ],
+        "available": true,
+        "reason": null,
+        "fetched_at": "2026-11-23T01:58:39.884722Z",
+        "stale": false,
+        "error": null
+      }
+    }
+  },
+  "streamEvents": [
+    {
+      "event": "finance",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "tickers": {
+            "VOO": {
+              "symbol": "VOO",
+              "name": "VANGUARD S&P 500 ETF",
+              "price": 612.68,
+              "prev_close": 611.12,
+              "change": 1.56,
+              "change_pct": 0.26,
+              "history": [
+                607.45, 612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45,
+                612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45, 612.68, 617.23, 612, 607.45, 612.68,
+                617.23, 612, 607.45, 612.68
+              ],
+              "history_times": [
+                1794623256, 1794623556, 1794623856, 1794624156, 1794624456, 1794624756, 1794625056,
+                1794625356, 1794625656, 1794625956, 1794626256, 1794626556, 1794626856, 1794627156,
+                1794627456, 1794627756, 1794628056, 1794628356, 1794628656, 1794628956, 1794629256,
+                1794629556, 1794629856, 1794630156, 1794630456, 1794630756, 1794631056, 1794631356,
+                1794631656, 1794631956
+              ],
+              "history_period": "1d",
+              "session_high": 617.23,
+              "session_low": 607.45,
+              "stale": false,
+              "fetched_at": "2026-11-14T04:52:36.307435Z",
+              "error": null
+            },
+            "SCHD": {
+              "symbol": "SCHD",
+              "name": "SCHWAB US DIVIDEND ETF",
+              "price": 28.96,
+              "prev_close": 28.7,
+              "change": 0.26,
+              "change_pct": 0.91,
+              "history": [
+                28.65, 28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65,
+                28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65, 28.96, 28.87, 28.56, 28.65, 28.96,
+                28.87, 28.56, 28.65, 28.96
+              ],
+              "history_times": [
+                1794623256, 1794623556, 1794623856, 1794624156, 1794624456, 1794624756, 1794625056,
+                1794625356, 1794625656, 1794625956, 1794626256, 1794626556, 1794626856, 1794627156,
+                1794627456, 1794627756, 1794628056, 1794628356, 1794628656, 1794628956, 1794629256,
+                1794629556, 1794629856, 1794630156, 1794630456, 1794630756, 1794631056, 1794631356,
+                1794631656, 1794631956
+              ],
+              "history_period": "1d",
+              "session_high": 28.96,
+              "session_low": 28.56,
+              "stale": false,
+              "fetched_at": "2026-11-14T04:52:36.307435Z",
+              "error": null
+            }
+          },
+          "unavailable": {},
+          "capped": [],
+          "fetched_at": "2026-11-14T04:52:36.307504Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "hn",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "stories": [
+            {
+              "id": 40000001,
+              "rank": 1,
+              "title": "Demo story 1: a deterministic headline",
+              "score": 110,
+              "domain": "example.com",
+              "comments": 35,
+              "posted_at": "2026-11-14T04:05:36Z",
+              "by": "demo_user_1",
+              "description": "A short deterministic description of demo story 1.",
+              "url": "https://example.com/story/1",
+              "hn_url": "https://news.ycombinator.com/item?id=40000001"
+            },
+            {
+              "id": 40000002,
+              "rank": 2,
+              "title": "Demo story 2: a deterministic headline",
+              "score": 99,
+              "domain": "example.com",
+              "comments": 30,
+              "posted_at": "2026-11-14T03:18:36Z",
+              "by": "demo_user_2",
+              "description": "A short deterministic description of demo story 2.",
+              "url": "https://example.com/story/2",
+              "hn_url": "https://news.ycombinator.com/item?id=40000002"
+            },
+            {
+              "id": 40000003,
+              "rank": 3,
+              "title": "Demo story 3: a deterministic headline",
+              "score": 88,
+              "domain": "example.com",
+              "comments": 25,
+              "posted_at": "2026-11-14T02:31:36Z",
+              "by": "demo_user_3",
+              "description": "A short deterministic description of demo story 3.",
+              "url": "https://example.com/story/3",
+              "hn_url": "https://news.ycombinator.com/item?id=40000003"
+            },
+            {
+              "id": 40000004,
+              "rank": 4,
+              "title": "Demo story 4: a deterministic headline",
+              "score": 77,
+              "domain": "example.com",
+              "comments": 20,
+              "posted_at": "2026-11-14T01:44:36Z",
+              "by": "demo_user_4",
+              "description": "A short deterministic description of demo story 4.",
+              "url": "https://example.com/story/4",
+              "hn_url": "https://news.ycombinator.com/item?id=40000004"
+            },
+            {
+              "id": 40000005,
+              "rank": 5,
+              "title": "Demo story 5: a deterministic headline",
+              "score": 66,
+              "domain": "example.com",
+              "comments": 15,
+              "posted_at": "2026-11-14T00:57:36Z",
+              "by": "demo_user_5",
+              "description": "A short deterministic description of demo story 5.",
+              "url": "https://example.com/story/5",
+              "hn_url": "https://news.ycombinator.com/item?id=40000005"
+            }
+          ],
+          "fetched_at": "2026-11-14T04:52:36.310617Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "news",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "headlines": [
+            {
+              "title": "Demo headline 1: something deterministic happened in the world",
+              "link": "https://example.com/news/1",
+              "published_at": "2026-11-14T04:29:36Z"
+            },
+            {
+              "title": "Demo headline 2: something deterministic happened in the world",
+              "link": "https://example.com/news/2",
+              "published_at": "2026-11-14T04:06:36Z"
+            },
+            {
+              "title": "Demo headline 3: something deterministic happened in the world",
+              "link": "https://example.com/news/3",
+              "published_at": "2026-11-14T03:43:36Z"
+            },
+            {
+              "title": "Demo headline 4: something deterministic happened in the world",
+              "link": "https://example.com/news/4",
+              "published_at": "2026-11-14T03:20:36Z"
+            },
+            {
+              "title": "Demo headline 5: something deterministic happened in the world",
+              "link": "https://example.com/news/5",
+              "published_at": "2026-11-14T02:57:36Z"
+            },
+            {
+              "title": "Demo headline 6: something deterministic happened in the world",
+              "link": "https://example.com/news/6",
+              "published_at": "2026-11-14T02:34:36Z"
+            },
+            {
+              "title": "Demo headline 7: something deterministic happened in the world",
+              "link": "https://example.com/news/7",
+              "published_at": "2026-11-14T02:11:36Z"
+            },
+            {
+              "title": "Demo headline 8: something deterministic happened in the world",
+              "link": "https://example.com/news/8",
+              "published_at": "2026-11-14T01:48:36Z"
+            },
+            {
+              "title": "Demo headline 9: something deterministic happened in the world",
+              "link": "https://example.com/news/9",
+              "published_at": "2026-11-14T01:25:36Z"
+            },
+            {
+              "title": "Demo headline 10: something deterministic happened in the world",
+              "link": "https://example.com/news/10",
+              "published_at": "2026-11-14T01:02:36Z"
+            },
+            {
+              "title": "Demo headline 11: something deterministic happened in the world",
+              "link": "https://example.com/news/11",
+              "published_at": "2026-11-14T00:39:36Z"
+            },
+            {
+              "title": "Demo headline 12: something deterministic happened in the world",
+              "link": "https://example.com/news/12",
+              "published_at": "2026-11-14T00:16:36Z"
+            },
+            {
+              "title": "Demo headline 13: something deterministic happened in the world",
+              "link": "https://example.com/news/13",
+              "published_at": "2026-11-13T23:53:36Z"
+            },
+            {
+              "title": "Demo headline 14: something deterministic happened in the world",
+              "link": "https://example.com/news/14",
+              "published_at": "2026-11-13T23:30:36Z"
+            },
+            {
+              "title": "Demo headline 15: something deterministic happened in the world",
+              "link": "https://example.com/news/15",
+              "published_at": "2026-11-13T23:07:36Z"
+            }
+          ],
+          "source": "BBC_WORLD",
+          "fetched_at": "2026-11-14T04:52:36.314733Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "system",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": true,
+        "body": {
+          "cpu_pct": 34.8,
+          "ram_pct": 71.4,
+          "disk_pct": 88,
+          "disk_path": "C:\\",
+          "net": {
+            "recv_bps": 1807876,
+            "sent_bps": 163597
+          },
+          "disk_io": {
+            "read_bps": 743169,
+            "write_bps": 1642090
+          },
+          "fetched_at": "2026-11-14T04:52:35.756883Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "weather",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "temperature": 48.9,
+          "windspeed": 9.9,
+          "condition_text": "PARTLY CLOUDY",
+          "weathercode": null,
+          "source": "KBOS_METAR",
+          "fetched_at": "2026-11-14T04:52:36.304174Z",
+          "stale": false,
+          "error": null,
+          "locations": {
+            "4237_-7111": {
+              "temperature": 48.9,
+              "windspeed": 9.9,
+              "condition_text": "PARTLY CLOUDY",
+              "weathercode": null,
+              "source": "KBOS_METAR",
+              "fetched_at": "2026-11-14T04:52:36.304174Z",
+              "stale": false,
+              "error": null
+            }
+          },
+          "default": "4237_-7111",
+          "errors": {},
+          "capped": []
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "finance",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": true,
+        "body": {
+          "tickers": {
+            "VOO": {
+              "symbol": "VOO",
+              "name": "VANGUARD S&P 500 ETF",
+              "price": 612.99,
+              "prev_close": 611.12,
+              "change": 1.87,
+              "change_pct": 0.31,
+              "history": [
+                607.48, 612.99, 617.2, 611.69, 607.48, 612.99, 617.2, 611.69, 607.48, 612.99, 617.2, 611.69,
+                607.48, 612.99, 617.2, 611.69, 607.48, 612.99, 617.2, 611.69, 607.48, 612.99, 617.2, 611.69,
+                607.48, 612.99, 617.2, 611.69, 607.48, 612.99
+              ],
+              "history_times": [
+                1794623258, 1794623558, 1794623858, 1794624158, 1794624458, 1794624758, 1794625058,
+                1794625358, 1794625658, 1794625958, 1794626258, 1794626558, 1794626858, 1794627158,
+                1794627458, 1794627758, 1794628058, 1794628358, 1794628658, 1794628958, 1794629258,
+                1794629558, 1794629858, 1794630158, 1794630458, 1794630758, 1794631058, 1794631358,
+                1794631658, 1794631958
+              ],
+              "history_period": "1d",
+              "session_high": 617.2,
+              "session_low": 607.48,
+              "stale": false,
+              "fetched_at": "2026-11-14T04:52:38.742412Z",
+              "error": null
+            },
+            "SCHD": {
+              "symbol": "SCHD",
+              "name": "SCHWAB US DIVIDEND ETF",
+              "price": 28.97,
+              "prev_close": 28.7,
+              "change": 0.27,
+              "change_pct": 0.94,
+              "history": [
+                28.66, 28.97, 28.86, 28.55, 28.66, 28.97, 28.86, 28.55, 28.66, 28.97, 28.86, 28.55, 28.66,
+                28.97, 28.86, 28.55, 28.66, 28.97, 28.86, 28.55, 28.66, 28.97, 28.86, 28.55, 28.66, 28.97,
+                28.86, 28.55, 28.66, 28.97
+              ],
+              "history_times": [
+                1794623258, 1794623558, 1794623858, 1794624158, 1794624458, 1794624758, 1794625058,
+                1794625358, 1794625658, 1794625958, 1794626258, 1794626558, 1794626858, 1794627158,
+                1794627458, 1794627758, 1794628058, 1794628358, 1794628658, 1794628958, 1794629258,
+                1794629558, 1794629858, 1794630158, 1794630458, 1794630758, 1794631058, 1794631358,
+                1794631658, 1794631958
+              ],
+              "history_period": "1d",
+              "session_high": 28.97,
+              "session_low": 28.55,
+              "stale": false,
+              "fetched_at": "2026-11-14T04:52:38.742412Z",
+              "error": null
+            }
+          },
+          "unavailable": {},
+          "capped": [],
+          "fetched_at": "2026-11-14T04:52:38.742498Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "hn",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": true,
+        "body": {
+          "stories": [
+            {
+              "id": 40000001,
+              "rank": 1,
+              "title": "Demo story 1: a deterministic headline",
+              "score": 111,
+              "domain": "example.com",
+              "comments": 36,
+              "posted_at": "2026-11-14T04:05:38Z",
+              "by": "demo_user_1",
+              "description": "A short deterministic description of demo story 1.",
+              "url": "https://example.com/story/1",
+              "hn_url": "https://news.ycombinator.com/item?id=40000001"
+            },
+            {
+              "id": 40000002,
+              "rank": 2,
+              "title": "Demo story 2: a deterministic headline",
+              "score": 100,
+              "domain": "example.com",
+              "comments": 31,
+              "posted_at": "2026-11-14T03:18:38Z",
+              "by": "demo_user_2",
+              "description": "A short deterministic description of demo story 2.",
+              "url": "https://example.com/story/2",
+              "hn_url": "https://news.ycombinator.com/item?id=40000002"
+            },
+            {
+              "id": 40000003,
+              "rank": 3,
+              "title": "Demo story 3: a deterministic headline",
+              "score": 89,
+              "domain": "example.com",
+              "comments": 26,
+              "posted_at": "2026-11-14T02:31:38Z",
+              "by": "demo_user_3",
+              "description": "A short deterministic description of demo story 3.",
+              "url": "https://example.com/story/3",
+              "hn_url": "https://news.ycombinator.com/item?id=40000003"
+            },
+            {
+              "id": 40000004,
+              "rank": 4,
+              "title": "Demo story 4: a deterministic headline",
+              "score": 78,
+              "domain": "example.com",
+              "comments": 21,
+              "posted_at": "2026-11-14T01:44:38Z",
+              "by": "demo_user_4",
+              "description": "A short deterministic description of demo story 4.",
+              "url": "https://example.com/story/4",
+              "hn_url": "https://news.ycombinator.com/item?id=40000004"
+            },
+            {
+              "id": 40000005,
+              "rank": 5,
+              "title": "Demo story 5: a deterministic headline",
+              "score": 67,
+              "domain": "example.com",
+              "comments": 16,
+              "posted_at": "2026-11-14T00:57:38Z",
+              "by": "demo_user_5",
+              "description": "A short deterministic description of demo story 5.",
+              "url": "https://example.com/story/5",
+              "hn_url": "https://news.ycombinator.com/item?id=40000005"
+            }
+          ],
+          "fetched_at": "2026-11-14T04:52:38.742634Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "news",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "headlines": [
+            {
+              "title": "Demo headline 1: something deterministic happened in the world",
+              "link": "https://example.com/news/1",
+              "published_at": "2026-11-14T04:29:36Z"
+            },
+            {
+              "title": "Demo headline 2: something deterministic happened in the world",
+              "link": "https://example.com/news/2",
+              "published_at": "2026-11-14T04:06:36Z"
+            },
+            {
+              "title": "Demo headline 3: something deterministic happened in the world",
+              "link": "https://example.com/news/3",
+              "published_at": "2026-11-14T03:43:36Z"
+            },
+            {
+              "title": "Demo headline 4: something deterministic happened in the world",
+              "link": "https://example.com/news/4",
+              "published_at": "2026-11-14T03:20:36Z"
+            },
+            {
+              "title": "Demo headline 5: something deterministic happened in the world",
+              "link": "https://example.com/news/5",
+              "published_at": "2026-11-14T02:57:36Z"
+            },
+            {
+              "title": "Demo headline 6: something deterministic happened in the world",
+              "link": "https://example.com/news/6",
+              "published_at": "2026-11-14T02:34:36Z"
+            },
+            {
+              "title": "Demo headline 7: something deterministic happened in the world",
+              "link": "https://example.com/news/7",
+              "published_at": "2026-11-14T02:11:36Z"
+            },
+            {
+              "title": "Demo headline 8: something deterministic happened in the world",
+              "link": "https://example.com/news/8",
+              "published_at": "2026-11-14T01:48:36Z"
+            },
+            {
+              "title": "Demo headline 9: something deterministic happened in the world",
+              "link": "https://example.com/news/9",
+              "published_at": "2026-11-14T01:25:36Z"
+            },
+            {
+              "title": "Demo headline 10: something deterministic happened in the world",
+              "link": "https://example.com/news/10",
+              "published_at": "2026-11-14T01:02:36Z"
+            },
+            {
+              "title": "Demo headline 11: something deterministic happened in the world",
+              "link": "https://example.com/news/11",
+              "published_at": "2026-11-14T00:39:36Z"
+            },
+            {
+              "title": "Demo headline 12: something deterministic happened in the world",
+              "link": "https://example.com/news/12",
+              "published_at": "2026-11-14T00:16:36Z"
+            },
+            {
+              "title": "Demo headline 13: something deterministic happened in the world",
+              "link": "https://example.com/news/13",
+              "published_at": "2026-11-13T23:53:36Z"
+            },
+            {
+              "title": "Demo headline 14: something deterministic happened in the world",
+              "link": "https://example.com/news/14",
+              "published_at": "2026-11-13T23:30:36Z"
+            },
+            {
+              "title": "Demo headline 15: something deterministic happened in the world",
+              "link": "https://example.com/news/15",
+              "published_at": "2026-11-13T23:07:36Z"
+            }
+          ],
+          "source": "BBC_WORLD",
+          "fetched_at": "2026-11-14T04:52:36.314733Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "system",
+      "id": "9",
+      "data": {
+        "version": 9,
+        "available": true,
+        "body": {
+          "cpu_pct": 44.4,
+          "ram_pct": 71.5,
+          "disk_pct": 88,
+          "disk_path": "C:\\",
+          "net": {
+            "recv_bps": 1751686,
+            "sent_bps": 115802
+          },
+          "disk_io": {
+            "read_bps": 133189,
+            "write_bps": 101583
+          },
+          "fetched_at": "2026-11-14T04:52:41.816963Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "weather",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": true,
+        "body": {
+          "temperature": 48.8,
+          "windspeed": 9.8,
+          "condition_text": "PARTLY CLOUDY",
+          "weathercode": null,
+          "source": "KBOS_METAR",
+          "fetched_at": "2026-11-14T04:52:38.742189Z",
+          "stale": false,
+          "error": null,
+          "locations": {
+            "4237_-7111": {
+              "temperature": 48.8,
+              "windspeed": 9.8,
+              "condition_text": "PARTLY CLOUDY",
+              "weathercode": null,
+              "source": "KBOS_METAR",
+              "fetched_at": "2026-11-14T04:52:38.742189Z",
+              "stale": false,
+              "error": null
+            }
+          },
+          "default": "4237_-7111",
+          "errors": {},
+          "capped": []
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "finance",
+      "id": "4",
+      "data": {
+        "version": 4,
+        "available": true,
+        "body": {
+          "tickers": {
+            "VOO": {
+              "symbol": "VOO",
+              "name": "VANGUARD S&P 500 ETF",
+              "price": 613.62,
+              "prev_close": 611.12,
+              "change": 2.5,
+              "change_pct": 0.41,
+              "history": [
+                607.61, 613.62, 617.07, 611.06, 607.61, 613.62, 617.07, 611.06, 607.61, 613.62, 617.07,
+                611.06, 607.61, 613.62, 617.07, 611.06, 607.61, 613.62, 617.07, 611.06, 607.61, 613.62,
+                617.07, 611.06, 607.61, 613.62, 617.07, 611.06, 607.61, 613.62
+              ],
+              "history_times": [
+                1794623263, 1794623563, 1794623863, 1794624163, 1794624463, 1794624763, 1794625063,
+                1794625363, 1794625663, 1794625963, 1794626263, 1794626563, 1794626863, 1794627163,
+                1794627463, 1794627763, 1794628063, 1794628363, 1794628663, 1794628963, 1794629263,
+                1794629563, 1794629863, 1794630163, 1794630463, 1794630763, 1794631063, 1794631363,
+                1794631663, 1794631963
+              ],
+              "history_period": "1d",
+              "session_high": 617.07,
+              "session_low": 607.61,
+              "stale": false,
+              "fetched_at": "2026-11-14T04:52:43.757114Z",
+              "error": null
+            },
+            "SCHD": {
+              "symbol": "SCHD",
+              "name": "SCHWAB US DIVIDEND ETF",
+              "price": 28.98,
+              "prev_close": 28.7,
+              "change": 0.28,
+              "change_pct": 0.98,
+              "history": [
+                28.69, 28.98, 28.83, 28.54, 28.69, 28.98, 28.83, 28.54, 28.69, 28.98, 28.83, 28.54, 28.69,
+                28.98, 28.83, 28.54, 28.69, 28.98, 28.83, 28.54, 28.69, 28.98, 28.83, 28.54, 28.69, 28.98,
+                28.83, 28.54, 28.69, 28.98
+              ],
+              "history_times": [
+                1794623263, 1794623563, 1794623863, 1794624163, 1794624463, 1794624763, 1794625063,
+                1794625363, 1794625663, 1794625963, 1794626263, 1794626563, 1794626863, 1794627163,
+                1794627463, 1794627763, 1794628063, 1794628363, 1794628663, 1794628963, 1794629263,
+                1794629563, 1794629863, 1794630163, 1794630463, 1794630763, 1794631063, 1794631363,
+                1794631663, 1794631963
+              ],
+              "history_period": "1d",
+              "session_high": 28.98,
+              "session_low": 28.54,
+              "stale": false,
+              "fetched_at": "2026-11-14T04:52:43.757114Z",
+              "error": null
+            }
+          },
+          "unavailable": {},
+          "capped": [],
+          "fetched_at": "2026-11-14T04:52:43.757165Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "hn",
+      "id": "4",
+      "data": {
+        "version": 4,
+        "available": true,
+        "body": {
+          "stories": [
+            {
+              "id": 40000001,
+              "rank": 1,
+              "title": "Demo story 1: a deterministic headline",
+              "score": 112,
+              "domain": "example.com",
+              "comments": 36,
+              "posted_at": "2026-11-14T04:05:43Z",
+              "by": "demo_user_1",
+              "description": "A short deterministic description of demo story 1.",
+              "url": "https://example.com/story/1",
+              "hn_url": "https://news.ycombinator.com/item?id=40000001"
+            },
+            {
+              "id": 40000002,
+              "rank": 2,
+              "title": "Demo story 2: a deterministic headline",
+              "score": 101,
+              "domain": "example.com",
+              "comments": 31,
+              "posted_at": "2026-11-14T03:18:43Z",
+              "by": "demo_user_2",
+              "description": "A short deterministic description of demo story 2.",
+              "url": "https://example.com/story/2",
+              "hn_url": "https://news.ycombinator.com/item?id=40000002"
+            },
+            {
+              "id": 40000003,
+              "rank": 3,
+              "title": "Demo story 3: a deterministic headline",
+              "score": 90,
+              "domain": "example.com",
+              "comments": 26,
+              "posted_at": "2026-11-14T02:31:43Z",
+              "by": "demo_user_3",
+              "description": "A short deterministic description of demo story 3.",
+              "url": "https://example.com/story/3",
+              "hn_url": "https://news.ycombinator.com/item?id=40000003"
+            },
+            {
+              "id": 40000004,
+              "rank": 4,
+              "title": "Demo story 4: a deterministic headline",
+              "score": 79,
+              "domain": "example.com",
+              "comments": 21,
+              "posted_at": "2026-11-14T01:44:43Z",
+              "by": "demo_user_4",
+              "description": "A short deterministic description of demo story 4.",
+              "url": "https://example.com/story/4",
+              "hn_url": "https://news.ycombinator.com/item?id=40000004"
+            },
+            {
+              "id": 40000005,
+              "rank": 5,
+              "title": "Demo story 5: a deterministic headline",
+              "score": 68,
+              "domain": "example.com",
+              "comments": 16,
+              "posted_at": "2026-11-14T00:57:43Z",
+              "by": "demo_user_5",
+              "description": "A short deterministic description of demo story 5.",
+              "url": "https://example.com/story/5",
+              "hn_url": "https://news.ycombinator.com/item?id=40000005"
+            }
+          ],
+          "fetched_at": "2026-11-14T04:52:43.757240Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "news",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "headlines": [
+            {
+              "title": "Demo headline 1: something deterministic happened in the world",
+              "link": "https://example.com/news/1",
+              "published_at": "2026-11-14T04:29:36Z"
+            },
+            {
+              "title": "Demo headline 2: something deterministic happened in the world",
+              "link": "https://example.com/news/2",
+              "published_at": "2026-11-14T04:06:36Z"
+            },
+            {
+              "title": "Demo headline 3: something deterministic happened in the world",
+              "link": "https://example.com/news/3",
+              "published_at": "2026-11-14T03:43:36Z"
+            },
+            {
+              "title": "Demo headline 4: something deterministic happened in the world",
+              "link": "https://example.com/news/4",
+              "published_at": "2026-11-14T03:20:36Z"
+            },
+            {
+              "title": "Demo headline 5: something deterministic happened in the world",
+              "link": "https://example.com/news/5",
+              "published_at": "2026-11-14T02:57:36Z"
+            },
+            {
+              "title": "Demo headline 6: something deterministic happened in the world",
+              "link": "https://example.com/news/6",
+              "published_at": "2026-11-14T02:34:36Z"
+            },
+            {
+              "title": "Demo headline 7: something deterministic happened in the world",
+              "link": "https://example.com/news/7",
+              "published_at": "2026-11-14T02:11:36Z"
+            },
+            {
+              "title": "Demo headline 8: something deterministic happened in the world",
+              "link": "https://example.com/news/8",
+              "published_at": "2026-11-14T01:48:36Z"
+            },
+            {
+              "title": "Demo headline 9: something deterministic happened in the world",
+              "link": "https://example.com/news/9",
+              "published_at": "2026-11-14T01:25:36Z"
+            },
+            {
+              "title": "Demo headline 10: something deterministic happened in the world",
+              "link": "https://example.com/news/10",
+              "published_at": "2026-11-14T01:02:36Z"
+            },
+            {
+              "title": "Demo headline 11: something deterministic happened in the world",
+              "link": "https://example.com/news/11",
+              "published_at": "2026-11-14T00:39:36Z"
+            },
+            {
+              "title": "Demo headline 12: something deterministic happened in the world",
+              "link": "https://example.com/news/12",
+              "published_at": "2026-11-14T00:16:36Z"
+            },
+            {
+              "title": "Demo headline 13: something deterministic happened in the world",
+              "link": "https://example.com/news/13",
+              "published_at": "2026-11-13T23:53:36Z"
+            },
+            {
+              "title": "Demo headline 14: something deterministic happened in the world",
+              "link": "https://example.com/news/14",
+              "published_at": "2026-11-13T23:30:36Z"
+            },
+            {
+              "title": "Demo headline 15: something deterministic happened in the world",
+              "link": "https://example.com/news/15",
+              "published_at": "2026-11-13T23:07:36Z"
+            }
+          ],
+          "source": "BBC_WORLD",
+          "fetched_at": "2026-11-14T04:52:36.314733Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "system",
+      "id": "14",
+      "data": {
+        "version": 14,
+        "available": true,
+        "body": {
+          "cpu_pct": 43.2,
+          "ram_pct": 71.4,
+          "disk_pct": 88,
+          "disk_path": "C:\\",
+          "net": {
+            "recv_bps": 357637,
+            "sent_bps": 236770
+          },
+          "disk_io": {
+            "read_bps": 260879,
+            "write_bps": 1659185
+          },
+          "fetched_at": "2026-11-14T04:52:46.865454Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "weather",
+      "id": "4",
+      "data": {
+        "version": 4,
+        "available": true,
+        "body": {
+          "temperature": 48.7,
+          "windspeed": 9.7,
+          "condition_text": "PARTLY CLOUDY",
+          "weathercode": null,
+          "source": "KBOS_METAR",
+          "fetched_at": "2026-11-14T04:52:43.756963Z",
+          "stale": false,
+          "error": null,
+          "locations": {
+            "4237_-7111": {
+              "temperature": 48.7,
+              "windspeed": 9.7,
+              "condition_text": "PARTLY CLOUDY",
+              "weathercode": null,
+              "source": "KBOS_METAR",
+              "fetched_at": "2026-11-14T04:52:43.756963Z",
+              "stale": false,
+              "error": null
+            }
+          },
+          "default": "4237_-7111",
+          "errors": {},
+          "capped": []
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "git",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "projects": [
+            {
+              "id": "h:d3a0c0ffee000001",
+              "name": "Mission Control (demo)",
+              "git": {
+                "branch": "feature/demo-widgets",
+                "detached": false,
+                "ahead": 1,
+                "behind": 0,
+                "staged": 0,
+                "changed": 1,
+                "untracked": 1,
+                "conflicted": 0,
+                "worktrees": 1
+              },
+              "error": null,
+              "prs": [
+                {
+                  "number": 12,
+                  "title": "Demo Secret PR Widget Polish",
+                  "draft": false
+                },
+                {
+                  "number": 14,
+                  "title": "Demo Secret PR Draft Layout",
+                  "draft": true
+                }
+              ],
+              "prs_reason": null,
+              "agents": {
+                "running": 3,
+                "waiting": 1,
+                "idle": 3
+              },
+              "agents_reason": null
+            },
+            {
+              "id": "h:d3a0c0ffee000002",
+              "name": "Website (demo)",
+              "git": {
+                "branch": "redesign/landing-page",
+                "detached": false,
+                "ahead": null,
+                "behind": null,
+                "staged": 0,
+                "changed": 1,
+                "untracked": 1,
+                "conflicted": 0,
+                "worktrees": 1
+              },
+              "error": null,
+              "prs": null,
+              "prs_reason": "gh missing",
+              "agents": null,
+              "agents_reason": "none seen yet"
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "fetched_at": "2026-11-23T01:58:39.884722Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "git",
+      "id": "2",
+      "data": {
+        "version": 2,
+        "available": true,
+        "body": {
+          "projects": [
+            {
+              "id": "h:d3a0c0ffee000001",
+              "name": "Mission Control (demo)",
+              "git": {
+                "branch": "feature/demo-widgets",
+                "detached": false,
+                "ahead": 1,
+                "behind": 0,
+                "staged": 0,
+                "changed": 1,
+                "untracked": 1,
+                "conflicted": 0,
+                "worktrees": 1
+              },
+              "error": null,
+              "prs": [
+                {
+                  "number": 12,
+                  "title": "Demo Secret PR Widget Polish",
+                  "draft": false
+                },
+                {
+                  "number": 14,
+                  "title": "Demo Secret PR Draft Layout",
+                  "draft": true
+                }
+              ],
+              "prs_reason": null,
+              "agents": {
+                "running": 3,
+                "waiting": 1,
+                "idle": 3
+              },
+              "agents_reason": null
+            },
+            {
+              "id": "h:d3a0c0ffee000002",
+              "name": "Website (demo)",
+              "git": {
+                "branch": "redesign/landing-page",
+                "detached": false,
+                "ahead": null,
+                "behind": null,
+                "staged": 0,
+                "changed": 1,
+                "untracked": 1,
+                "conflicted": 0,
+                "worktrees": 1
+              },
+              "error": null,
+              "prs": null,
+              "prs_reason": "gh missing",
+              "agents": null,
+              "agents_reason": "none seen yet"
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "fetched_at": "2026-11-23T01:58:39.884722Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    },
+    {
+      "event": "git",
+      "id": "3",
+      "data": {
+        "version": 3,
+        "available": true,
+        "body": {
+          "projects": [
+            {
+              "id": "h:d3a0c0ffee000001",
+              "name": "Mission Control (demo)",
+              "git": {
+                "branch": "feature/demo-widgets",
+                "detached": false,
+                "ahead": 1,
+                "behind": 0,
+                "staged": 0,
+                "changed": 1,
+                "untracked": 1,
+                "conflicted": 0,
+                "worktrees": 1
+              },
+              "error": null,
+              "prs": [
+                {
+                  "number": 12,
+                  "title": "Demo Secret PR Widget Polish",
+                  "draft": false
+                },
+                {
+                  "number": 14,
+                  "title": "Demo Secret PR Draft Layout",
+                  "draft": true
+                }
+              ],
+              "prs_reason": null,
+              "agents": {
+                "running": 3,
+                "waiting": 1,
+                "idle": 3
+              },
+              "agents_reason": null
+            },
+            {
+              "id": "h:d3a0c0ffee000002",
+              "name": "Website (demo)",
+              "git": {
+                "branch": "redesign/landing-page",
+                "detached": false,
+                "ahead": null,
+                "behind": null,
+                "staged": 0,
+                "changed": 1,
+                "untracked": 1,
+                "conflicted": 0,
+                "worktrees": 1
+              },
+              "error": null,
+              "prs": null,
+              "prs_reason": "gh missing",
+              "agents": null,
+              "agents_reason": "none seen yet"
+            }
+          ],
+          "available": true,
+          "reason": null,
+          "fetched_at": "2026-11-23T01:58:49.239371Z",
+          "stale": false,
+          "error": null
+        },
+        "error": null
+      }
+    }
+  ]
+}

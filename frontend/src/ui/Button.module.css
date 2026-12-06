@@ -1,0 +1,81 @@
+.btn,
+.icon,
+.nav {
+  font: inherit;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.btn:disabled,
+.icon:disabled,
+.nav:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn {
+  font-size: var(--fs-button);
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  padding: 10px 16px;
+  min-height: var(--target);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: var(--fw-medium);
+}
+
+.nav {
+  font-size: var(--fs-body);
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-nav);
+  padding: 10px 12px;
+  min-height: var(--target);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.nav:hover:not(:disabled),
+.on {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.on {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.icon {
+  width: var(--target);
+  height: var(--target);
+  border-radius: var(--radius-nav);
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.icon:hover:not(:disabled) {
+  color: var(--text);
+  border-color: var(--accent);
+}

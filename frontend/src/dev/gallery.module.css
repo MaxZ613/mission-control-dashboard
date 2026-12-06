@@ -1,0 +1,155 @@
+.page {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: var(--page-pad);
+  box-sizing: border-box;
+}
+
+.title {
+  margin: 0 0 20px;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.span-3 {
+  grid-column: span 3;
+}
+.span-4 {
+  grid-column: span 4;
+}
+.span-5 {
+  grid-column: span 5;
+}
+.span-6 {
+  grid-column: span 6;
+}
+.span-12 {
+  grid-column: span 12;
+}
+
+@media (max-width: 1100px) {
+  .page {
+    padding: 24px;
+  }
+  .span-3,
+  .span-4,
+  .span-5 {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 16px;
+  }
+  .span-3,
+  .span-4,
+  .span-5,
+  .span-6 {
+    grid-column: span 12;
+  }
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.rings {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-around;
+  font-size: var(--fs-meta);
+  color: var(--muted);
+  margin: 6px 0 10px;
+}
+
+.note {
+  margin: 4px 0 12px;
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+
+.ticker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.ticker > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--fs-price);
+}
+
+.up {
+  font-size: var(--fs-meta);
+  color: var(--green);
+}
+
+.down {
+  font-size: var(--fs-meta);
+  color: var(--red);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.tokens {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  font-size: var(--fs-meta);
+}
+
+.token {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chipbox {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-chip);
+  border: 1px solid var(--card-border);
+  flex: none;
+}
+
+/* "Reduce motion" in the gallery stands in for the OS setting, which a page cannot flip. */
+[data-still="true"] * {
+  transition: none !important;
+  animation: none !important;
+}
+.gauge {
+  max-width: 260px;
+  margin: 0 auto;
+}

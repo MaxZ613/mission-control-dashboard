@@ -1,0 +1,37 @@
+"""5.2 SL planted bugs (docs/briefs/s5-2-sl-scope-progress.md): one scope rule, progress matched by folder."""
+
+MUTANTS = [
+    # --- 5.2 SL (docs/briefs/s5-2-sl-scope-progress.md): one scope rule, progress matched by folder.
+    #      Run with: --prefix "sl:" --jobs 6 -- tests/test_sl_scope_progress.py tests/test_tp_test_progress.py
+    ('core/agents/test_scope.py', '    if tuple(rest[:2]) == WORKTREES:', '    if False:', "sl: where: a worktree's folder is called the main checkout"),
+    ('core/agents/test_scope.py', ' or ".." in c or len(c) < len(m)', ' or len(c) < len(m)', 'sl: where: a path with .. is trusted'),
+    ('core/agents/test_scope.py', 'return worktree_where(rest[2]) if len(rest) >= 3 else None', 'return worktree_where(rest[2]) if len(rest) >= 3 else WHERE_MAIN', 'sl: where: the worktrees folder itself is the main checkout'),
+    ('core/agents/test_scope.py', '    return "wt-" + hashlib.sha256(name.casefold().encode', '    return "wt-" + hashlib.sha256(name.encode', 'sl: where: case splits one worktree into two words'),
+    ('core/agents/test_scope.py', '    return [p.casefold() for p in text.split("/") if p not in ("", ".")]', '    return [p for p in text.split("/") if p not in ("", ".")]', 'sl: where: a different letter case makes the checkout another folder'),
+    ('core/agents/test_scope.py', '        return "/".join(parts[:-3])', '        return "/".join(parts[:-2])', "sl: where: a worktree's main checkout is the folder above its worktrees"),
+    ('core/agents/test_scope.py', '        return None  # relative: not a usable checkout', '        pass  # relative: not a usable checkout', 'sl: where: a relative path is a checkout'),
+    ('core/agents/test_scope.py', '    if c is None or m is None or', '    if c is None or m is None and False or', 'sl: where: no main checkout still names one'),
+    ('core/agents/adapters/claude_transcript.py', '            where = self._where if label == TEST_LABEL and scope != SCOPE_UNTIMED else None  # (5.2 SL)', '            where = None  # (5.2 SL)', 'sl: adapter: a test start never says where it ran'),
+    ('core/agents/adapters/claude_transcript.py', '            self._where = test_scope.checkout_where(rec.get("cwd"), self.checkout_root)', '            self._where = test_scope.WHERE_MAIN', 'sl: adapter: every test is said to run in the main checkout'),
+    ('core/agents/adapters/claude_transcript.py', '            data["untimed"] = True', '            pass', 'sl: adapter: a test script run does not say it is untimed'),
+    ('core/agents/adapters/claude_transcript.py', '_bg_put(state.bg_calls, item, [ctx[1], scope] + ([where] if where else []))', '_bg_put(state.bg_calls, item, [ctx[1], scope])', 'sl: adapter: a command sent to the background later loses where it ran'),
+    ('core/agents/adapters/claude_transcript.py', 'where=call[2] if call is not None and len(call) > 2 else None)', 'where=None)', "sl: adapter: a later start ignores its call's checkout"),
+    ('core/agents/adapters/claude_transcript.py', '(isinstance(v[2], str) and schema.WHERE_RX.fullmatch(v[2]))', '(isinstance(v[2], str))', "sl: adapter: any text is kept as a call's checkout"),
+    ('core/agents/projections.py', '                    got[4] = _where_of(data)  # (5.2 SL) the checkout the item ran in', '                    got[4] = None  # (5.2 SL) the checkout the item ran in', 'sl: tracker: an item forgets where it ran'),
+    ('core/agents/projections.py', '                    got[5] = data.get("untimed") is True  # (5.2 SL) a test script\'s run', "                    got[5] = False  # (5.2 SL) a test script's run", 'sl: tracker: an untimed item is timed'),
+    ('core/agents/projections.py', '                    got[5] = got[5] or data.get("untimed") is True', '                    got[5] = got[5] and data.get("untimed") is True', 'sl: tracker: a tied start can lose the untimed mark'),
+    ('core/agents/projections.py', '    return value if isinstance(value, str) and test_scope.WHERE_RX.fullmatch(value) else None', '    return value if isinstance(value, str) else None', 'sl: tracker: any text is kept as where an item ran'),
+    ('core/agents/eta.py', '        if where is not None:\n            files = [f for f in files if f.get("where") == where]', '        if False:\n            files = [f for f in files if f.get("where") == where]', 'sl: reader: a file in another folder matches'),
+    ('core/agents/eta.py', '            if where is not None and (meta[4] if len(meta) > 4 else None) != where:\n                continue', '            if False:\n                continue', 'sl: reader: open runs in other folders make a folder ambiguous'),
+    ('core/agents/eta.py', '                facts["where"] = where  # (5.2 SL)', '                facts["where"] = test_scope.WHERE_MAIN  # (5.2 SL)', 'sl: reader: every file is in the main checkout'),
+    ('core/agents/eta.py', '        if where is None or not self.active():', '        if not self.active():', 'sl: reader: a run that did not say where it ran can be stopped'),
+    ('core/agents/eta.py', '        if self._match([f for f in listing if self._live(f, now)], start, tracker, scope, where) is not None:\n            return False', '        if False:\n            return False', 'sl: reader: a live file does not stop a run being called stopped'),
+    ('core/agents/eta.py', '    if counts is None and callable(stopped) and stopped(', '    if False and callable(stopped) and stopped(', 'sl: estimate: a run whose file went stale keeps its overrun'),
+    ('core/agents/eta.py', '    if open_untimed(tracker, row.run_id, row.bg_tests_since):\n        return None', '    if False:\n        return None', "sl: estimate: a planted-bug run shows a pytest child's counts"),
+    ('core/agents/eta.py', '    where = open_where(tracker, row.run_id, row.bg_tests_since)', '    where = None', "sl: estimate: the item's folder is not passed on"),
+    ('core/agents/eta.py', '    return any(label == "tests" and start == since and not end and len(state.bg_meta.get(item) or ()) > 5\n               and state.bg_meta[item][5] is True', '    return any(label == "tests" and start == since and not end and len(state.bg_meta.get(item) or ()) > 5\n               and True', 'sl: estimate: any item with a mark is untimed'),
+    ('tools/test_record_pytest.py', 'getattr(config.option, "keyword", ""),\n                      getattr(getattr(config, "invocation_params", None), "args", None))', 'getattr(config.option, "keyword", ""))', "sl: recorder: pytest's own options (-x, -m, a folder) are not read for the scope"),
+    ('tools/test_record_pytest.py', '    return SCOPE_FOCUSED if has_keyword or rule.pytest_focused(words) else SCOPE_SUITE', '    return SCOPE_FOCUSED if has_keyword or any(str(a).endswith(".py") for a in words) else SCOPE_SUITE', 'sl: recorder: the old narrower rule labels the run'),
+    ('core/agents/adapters/claude_transcript.py', '    if py is not None:\n        return test_scope.pytest_focused(py)', '    if py is not None:\n        return not test_scope.pytest_focused(py)', 'sl: adapter: the scope rule is turned around'),
+    ('core/agents/eta.py', '                            if info.st_mtime >= now - STOPPED_KEEP_S:', '                            if False:', 'sl: reader: a stopped run overrun comes back once its file is a few minutes old'),
+]

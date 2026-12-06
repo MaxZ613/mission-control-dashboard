@@ -1,0 +1,618 @@
+{
+ "steps": [
+  {
+   "health": {
+    "finance": {
+     "error": "not fetched yet",
+     "fetched_at": null,
+     "has_data": false,
+     "stale": true
+    },
+    "weather": {
+     "error": "not fetched yet",
+     "fetched_at": null,
+     "has_data": false,
+     "stale": true
+    }
+   },
+   "label": "empty",
+   "routes": {
+    "/api/finance": [
+     503,
+     {
+      "detail": {
+       "error": null,
+       "message": "finance not available yet"
+      }
+     }
+    ],
+    "/api/finance/SCHD": [
+     503,
+     {
+      "detail": {
+       "error": null,
+       "message": "finance not available yet"
+      }
+     }
+    ],
+    "/api/finance/VOO": [
+     503,
+     {
+      "detail": {
+       "error": null,
+       "message": "finance not available yet"
+      }
+     }
+    ],
+    "/api/weather": [
+     503,
+     {
+      "detail": {
+       "error": null,
+       "message": "weather not available yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "health": {
+    "finance": {
+     "error": null,
+     "fetched_at": "2026-11-12T22:41:00Z",
+     "has_data": true,
+     "stale": false
+    },
+    "weather": {
+     "error": null,
+     "fetched_at": "2026-11-12T22:41:00Z",
+     "has_data": true,
+     "stale": false
+    }
+   },
+   "label": "round 1",
+   "routes": {
+    "/api/finance": [
+     200,
+     {
+      "capped": [],
+      "error": null,
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "stale": false,
+      "tickers": {
+       "SCHD": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": null,
+        "fetched_at": "2026-11-12T22:41:00Z",
+        "history": [
+         29.0,
+         30.0
+        ],
+        "history_period": "1d",
+        "name": "SCHWAB US DIVIDEND ETF",
+        "prev_close": 29.0,
+        "price": 30.0,
+        "session_high": 30.0,
+        "session_low": 29.0,
+        "stale": false,
+        "symbol": "SCHD"
+       },
+       "VOO": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": null,
+        "fetched_at": "2026-11-12T22:41:00Z",
+        "history": [
+         599.0,
+         600.0
+        ],
+        "history_period": "1d",
+        "name": "VANGUARD S&P 500 ETF",
+        "prev_close": 599.0,
+        "price": 600.0,
+        "session_high": 600.0,
+        "session_low": 599.0,
+        "stale": false,
+        "symbol": "VOO"
+       }
+      },
+      "unavailable": {}
+     }
+    ],
+    "/api/finance/SCHD": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": null,
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "history": [
+       29.0,
+       30.0
+      ],
+      "history_period": "1d",
+      "name": "SCHWAB US DIVIDEND ETF",
+      "prev_close": 29.0,
+      "price": 30.0,
+      "session_high": 30.0,
+      "session_low": 29.0,
+      "stale": false,
+      "symbol": "SCHD"
+     }
+    ],
+    "/api/finance/VOO": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": null,
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "history": [
+       599.0,
+       600.0
+      ],
+      "history_period": "1d",
+      "name": "VANGUARD S&P 500 ETF",
+      "prev_close": 599.0,
+      "price": 600.0,
+      "session_high": 600.0,
+      "session_low": 599.0,
+      "stale": false,
+      "symbol": "VOO"
+     }
+    ],
+    "/api/weather": [
+     200,
+     {
+      "capped": [],
+      "condition_text": "PARTLY CLOUDY",
+      "default": "4237_-7111",
+      "error": null,
+      "errors": {},
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "locations": {
+       "4237_-7111": {
+        "condition_text": "PARTLY CLOUDY",
+        "error": null,
+        "fetched_at": "2026-11-12T22:41:00Z",
+        "source": "OPEN_METEO",
+        "stale": false,
+        "temperature": 47.9,
+        "weathercode": 2,
+        "windspeed": 9.8
+       }
+      },
+      "source": "OPEN_METEO",
+      "stale": false,
+      "temperature": 47.9,
+      "weathercode": 2,
+      "windspeed": 9.8
+     }
+    ]
+   }
+  },
+  {
+   "health": {
+    "finance": {
+     "error": "SCHD: no data",
+     "fetched_at": "2026-11-12T22:42:00Z",
+     "has_data": true,
+     "stale": true
+    },
+    "weather": {
+     "error": null,
+     "fetched_at": "2026-11-12T22:42:00Z",
+     "has_data": true,
+     "stale": false
+    }
+   },
+   "label": "round 2",
+   "routes": {
+    "/api/finance": [
+     200,
+     {
+      "capped": [],
+      "error": "SCHD: no data",
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "stale": true,
+      "tickers": {
+       "SCHD": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": "no data",
+        "fetched_at": "2026-11-12T22:41:00Z",
+        "history": [
+         29.0,
+         30.0
+        ],
+        "history_period": "1d",
+        "name": "SCHWAB US DIVIDEND ETF",
+        "prev_close": 29.0,
+        "price": 30.0,
+        "session_high": 30.0,
+        "session_low": 29.0,
+        "stale": true,
+        "symbol": "SCHD"
+       },
+       "VOO": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": null,
+        "fetched_at": "2026-11-12T22:42:00Z",
+        "history": [
+         600.5,
+         601.5
+        ],
+        "history_period": "1d",
+        "name": "VANGUARD S&P 500 ETF",
+        "prev_close": 600.5,
+        "price": 601.5,
+        "session_high": 601.5,
+        "session_low": 600.5,
+        "stale": false,
+        "symbol": "VOO"
+       }
+      },
+      "unavailable": {}
+     }
+    ],
+    "/api/finance/SCHD": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": "no data",
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "history": [
+       29.0,
+       30.0
+      ],
+      "history_period": "1d",
+      "name": "SCHWAB US DIVIDEND ETF",
+      "prev_close": 29.0,
+      "price": 30.0,
+      "session_high": 30.0,
+      "session_low": 29.0,
+      "stale": true,
+      "symbol": "SCHD"
+     }
+    ],
+    "/api/finance/VOO": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": null,
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "history": [
+       600.5,
+       601.5
+      ],
+      "history_period": "1d",
+      "name": "VANGUARD S&P 500 ETF",
+      "prev_close": 600.5,
+      "price": 601.5,
+      "session_high": 601.5,
+      "session_low": 600.5,
+      "stale": false,
+      "symbol": "VOO"
+     }
+    ],
+    "/api/weather": [
+     200,
+     {
+      "capped": [],
+      "condition_text": "PARTLY CLOUDY",
+      "default": "4237_-7111",
+      "error": null,
+      "errors": {},
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "locations": {
+       "4237_-7111": {
+        "condition_text": "PARTLY CLOUDY",
+        "error": null,
+        "fetched_at": "2026-11-12T22:42:00Z",
+        "source": "OPEN_METEO",
+        "stale": false,
+        "temperature": 51.5,
+        "weathercode": 2,
+        "windspeed": 9.8
+       }
+      },
+      "source": "OPEN_METEO",
+      "stale": false,
+      "temperature": 51.5,
+      "weathercode": 2,
+      "windspeed": 9.8
+     }
+    ]
+   }
+  },
+  {
+   "health": {
+    "finance": {
+     "error": "VOO: down; SCHD: down",
+     "fetched_at": "2026-11-12T22:42:00Z",
+     "has_data": true,
+     "stale": true
+    },
+    "weather": {
+     "error": "METAR: HTTP 500; Open-Meteo: down",
+     "fetched_at": "2026-11-12T22:42:00Z",
+     "has_data": true,
+     "stale": true
+    }
+   },
+   "label": "round 3",
+   "routes": {
+    "/api/finance": [
+     200,
+     {
+      "capped": [],
+      "error": "VOO: down; SCHD: down",
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "stale": true,
+      "tickers": {
+       "SCHD": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": "down",
+        "fetched_at": "2026-11-12T22:41:00Z",
+        "history": [
+         29.0,
+         30.0
+        ],
+        "history_period": "1d",
+        "name": "SCHWAB US DIVIDEND ETF",
+        "prev_close": 29.0,
+        "price": 30.0,
+        "session_high": 30.0,
+        "session_low": 29.0,
+        "stale": true,
+        "symbol": "SCHD"
+       },
+       "VOO": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": "down",
+        "fetched_at": "2026-11-12T22:42:00Z",
+        "history": [
+         600.5,
+         601.5
+        ],
+        "history_period": "1d",
+        "name": "VANGUARD S&P 500 ETF",
+        "prev_close": 600.5,
+        "price": 601.5,
+        "session_high": 601.5,
+        "session_low": 600.5,
+        "stale": true,
+        "symbol": "VOO"
+       }
+      },
+      "unavailable": {}
+     }
+    ],
+    "/api/finance/SCHD": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": "down",
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "history": [
+       29.0,
+       30.0
+      ],
+      "history_period": "1d",
+      "name": "SCHWAB US DIVIDEND ETF",
+      "prev_close": 29.0,
+      "price": 30.0,
+      "session_high": 30.0,
+      "session_low": 29.0,
+      "stale": true,
+      "symbol": "SCHD"
+     }
+    ],
+    "/api/finance/VOO": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": "down",
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "history": [
+       600.5,
+       601.5
+      ],
+      "history_period": "1d",
+      "name": "VANGUARD S&P 500 ETF",
+      "prev_close": 600.5,
+      "price": 601.5,
+      "session_high": 601.5,
+      "session_low": 600.5,
+      "stale": true,
+      "symbol": "VOO"
+     }
+    ],
+    "/api/weather": [
+     200,
+     {
+      "capped": [],
+      "condition_text": "PARTLY CLOUDY",
+      "default": "4237_-7111",
+      "error": "METAR: HTTP 500; Open-Meteo: down",
+      "errors": {},
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "locations": {
+       "4237_-7111": {
+        "condition_text": "PARTLY CLOUDY",
+        "error": null,
+        "fetched_at": "2026-11-12T22:42:00Z",
+        "source": "OPEN_METEO",
+        "stale": false,
+        "temperature": 51.5,
+        "weathercode": 2,
+        "windspeed": 9.8
+       }
+      },
+      "source": "OPEN_METEO",
+      "stale": true,
+      "temperature": 51.5,
+      "weathercode": 2,
+      "windspeed": 9.8
+     }
+    ]
+   }
+  },
+  {
+   "health": {
+    "finance": {
+     "error": "unexpected error: RuntimeError",
+     "fetched_at": "2026-11-12T22:42:00Z",
+     "has_data": true,
+     "stale": true
+    },
+    "weather": {
+     "error": "METAR: HTTP 500; Open-Meteo: down",
+     "fetched_at": "2026-11-12T22:42:00Z",
+     "has_data": true,
+     "stale": true
+    }
+   },
+   "label": "round 4",
+   "routes": {
+    "/api/finance": [
+     200,
+     {
+      "capped": [],
+      "error": "unexpected error: RuntimeError",
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "stale": true,
+      "tickers": {
+       "SCHD": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": "unexpected error: RuntimeError",
+        "fetched_at": "2026-11-12T22:41:00Z",
+        "history": [
+         29.0,
+         30.0
+        ],
+        "history_period": "1d",
+        "name": "SCHWAB US DIVIDEND ETF",
+        "prev_close": 29.0,
+        "price": 30.0,
+        "session_high": 30.0,
+        "session_low": 29.0,
+        "stale": true,
+        "symbol": "SCHD"
+       },
+       "VOO": {
+        "change": 1.0,
+        "change_pct": 0.5,
+        "error": "unexpected error: RuntimeError",
+        "fetched_at": "2026-11-12T22:42:00Z",
+        "history": [
+         600.5,
+         601.5
+        ],
+        "history_period": "1d",
+        "name": "VANGUARD S&P 500 ETF",
+        "prev_close": 600.5,
+        "price": 601.5,
+        "session_high": 601.5,
+        "session_low": 600.5,
+        "stale": true,
+        "symbol": "VOO"
+       }
+      },
+      "unavailable": {}
+     }
+    ],
+    "/api/finance/SCHD": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": "unexpected error: RuntimeError",
+      "fetched_at": "2026-11-12T22:41:00Z",
+      "history": [
+       29.0,
+       30.0
+      ],
+      "history_period": "1d",
+      "name": "SCHWAB US DIVIDEND ETF",
+      "prev_close": 29.0,
+      "price": 30.0,
+      "session_high": 30.0,
+      "session_low": 29.0,
+      "stale": true,
+      "symbol": "SCHD"
+     }
+    ],
+    "/api/finance/VOO": [
+     200,
+     {
+      "change": 1.0,
+      "change_pct": 0.5,
+      "error": "unexpected error: RuntimeError",
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "history": [
+       600.5,
+       601.5
+      ],
+      "history_period": "1d",
+      "name": "VANGUARD S&P 500 ETF",
+      "prev_close": 600.5,
+      "price": 601.5,
+      "session_high": 601.5,
+      "session_low": 600.5,
+      "stale": true,
+      "symbol": "VOO"
+     }
+    ],
+    "/api/weather": [
+     200,
+     {
+      "capped": [],
+      "condition_text": "PARTLY CLOUDY",
+      "default": "4237_-7111",
+      "error": "METAR: HTTP 500; Open-Meteo: down",
+      "errors": {},
+      "fetched_at": "2026-11-12T22:42:00Z",
+      "locations": {
+       "4237_-7111": {
+        "condition_text": "PARTLY CLOUDY",
+        "error": null,
+        "fetched_at": "2026-11-12T22:42:00Z",
+        "source": "OPEN_METEO",
+        "stale": false,
+        "temperature": 51.5,
+        "weathercode": 2,
+        "windspeed": 9.8
+       }
+      },
+      "source": "OPEN_METEO",
+      "stale": true,
+      "temperature": 51.5,
+      "weathercode": 2,
+      "windspeed": 9.8
+     }
+    ]
+   }
+  }
+ ],
+ "stream": [
+  "retry: 5000\n\n",
+  "event: weather\nid: 1\ndata: {\"version\": 1, \"available\": true, \"body\": {\"temperature\": 47.9, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"locations\": {\"4237_-7111\": {\"temperature\": 47.9, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"fetched_at\": \"2026-11-12T22:41:00Z\", \"stale\": false, \"error\": null}}, \"default\": \"4237_-7111\", \"errors\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:41:00Z\", \"stale\": false, \"error\": null}, \"error\": null}\n\n",
+  "event: finance\nid: 1\ndata: {\"version\": 1, \"available\": true, \"body\": {\"tickers\": {\"VOO\": {\"symbol\": \"VOO\", \"name\": \"VANGUARD S&P 500 ETF\", \"price\": 600.0, \"prev_close\": 599.0, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [599.0, 600.0], \"history_period\": \"1d\", \"session_high\": 600.0, \"session_low\": 599.0, \"stale\": false, \"fetched_at\": \"2026-11-12T22:41:00Z\", \"error\": null}, \"SCHD\": {\"symbol\": \"SCHD\", \"name\": \"SCHWAB US DIVIDEND ETF\", \"price\": 30.0, \"prev_close\": 29.0, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [29.0, 30.0], \"history_period\": \"1d\", \"session_high\": 30.0, \"session_low\": 29.0, \"stale\": false, \"fetched_at\": \"2026-11-12T22:41:00Z\", \"error\": null}}, \"unavailable\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:41:00Z\", \"stale\": false, \"error\": null}, \"error\": null}\n\n",
+  "event: weather\nid: 2\ndata: {\"version\": 2, \"available\": true, \"body\": {\"temperature\": 51.5, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"locations\": {\"4237_-7111\": {\"temperature\": 51.5, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": false, \"error\": null}}, \"default\": \"4237_-7111\", \"errors\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": false, \"error\": null}, \"error\": null}\n\n",
+  "event: finance\nid: 2\ndata: {\"version\": 2, \"available\": true, \"body\": {\"tickers\": {\"VOO\": {\"symbol\": \"VOO\", \"name\": \"VANGUARD S&P 500 ETF\", \"price\": 601.5, \"prev_close\": 600.5, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [600.5, 601.5], \"history_period\": \"1d\", \"session_high\": 601.5, \"session_low\": 600.5, \"stale\": false, \"fetched_at\": \"2026-11-12T22:42:00Z\", \"error\": null}, \"SCHD\": {\"symbol\": \"SCHD\", \"name\": \"SCHWAB US DIVIDEND ETF\", \"price\": 30.0, \"prev_close\": 29.0, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [29.0, 30.0], \"history_period\": \"1d\", \"session_high\": 30.0, \"session_low\": 29.0, \"stale\": true, \"fetched_at\": \"2026-11-12T22:41:00Z\", \"error\": \"no data\"}}, \"unavailable\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": true, \"error\": \"SCHD: no data\"}, \"error\": null}\n\n",
+  "event: weather\nid: 3\ndata: {\"version\": 3, \"available\": true, \"body\": {\"temperature\": 51.5, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"locations\": {\"4237_-7111\": {\"temperature\": 51.5, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": false, \"error\": null}}, \"default\": \"4237_-7111\", \"errors\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": true, \"error\": \"METAR: HTTP 500; Open-Meteo: down\"}, \"error\": null}\n\n",
+  "event: finance\nid: 3\ndata: {\"version\": 3, \"available\": true, \"body\": {\"tickers\": {\"VOO\": {\"symbol\": \"VOO\", \"name\": \"VANGUARD S&P 500 ETF\", \"price\": 601.5, \"prev_close\": 600.5, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [600.5, 601.5], \"history_period\": \"1d\", \"session_high\": 601.5, \"session_low\": 600.5, \"stale\": true, \"fetched_at\": \"2026-11-12T22:42:00Z\", \"error\": \"down\"}, \"SCHD\": {\"symbol\": \"SCHD\", \"name\": \"SCHWAB US DIVIDEND ETF\", \"price\": 30.0, \"prev_close\": 29.0, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [29.0, 30.0], \"history_period\": \"1d\", \"session_high\": 30.0, \"session_low\": 29.0, \"stale\": true, \"fetched_at\": \"2026-11-12T22:41:00Z\", \"error\": \"down\"}}, \"unavailable\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": true, \"error\": \"VOO: down; SCHD: down\"}, \"error\": null}\n\n",
+  "event: weather\nid: 4\ndata: {\"version\": 4, \"available\": true, \"body\": {\"temperature\": 51.5, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"locations\": {\"4237_-7111\": {\"temperature\": 51.5, \"windspeed\": 9.8, \"condition_text\": \"PARTLY CLOUDY\", \"weathercode\": 2, \"source\": \"OPEN_METEO\", \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": false, \"error\": null}}, \"default\": \"4237_-7111\", \"errors\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": true, \"error\": \"METAR: HTTP 500; Open-Meteo: down\"}, \"error\": null}\n\n",
+  "event: finance\nid: 4\ndata: {\"version\": 4, \"available\": true, \"body\": {\"tickers\": {\"VOO\": {\"symbol\": \"VOO\", \"name\": \"VANGUARD S&P 500 ETF\", \"price\": 601.5, \"prev_close\": 600.5, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [600.5, 601.5], \"history_period\": \"1d\", \"session_high\": 601.5, \"session_low\": 600.5, \"stale\": true, \"fetched_at\": \"2026-11-12T22:42:00Z\", \"error\": \"unexpected error: RuntimeError\"}, \"SCHD\": {\"symbol\": \"SCHD\", \"name\": \"SCHWAB US DIVIDEND ETF\", \"price\": 30.0, \"prev_close\": 29.0, \"change\": 1.0, \"change_pct\": 0.5, \"history\": [29.0, 30.0], \"history_period\": \"1d\", \"session_high\": 30.0, \"session_low\": 29.0, \"stale\": true, \"fetched_at\": \"2026-11-12T22:41:00Z\", \"error\": \"unexpected error: RuntimeError\"}}, \"unavailable\": {}, \"capped\": [], \"fetched_at\": \"2026-11-12T22:42:00Z\", \"stale\": true, \"error\": \"unexpected error: RuntimeError\"}, \"error\": null}\n\n"
+ ]
+}

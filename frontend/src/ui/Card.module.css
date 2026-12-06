@@ -1,0 +1,69 @@
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius-card);
+  padding: var(--pad-card);
+  /* A card being dragged turns this off (--card-backdrop: none, LayoutGrid): re-blurring a moving card every frame stutters. */
+  -webkit-backdrop-filter: var(--card-backdrop, blur(14px));
+  backdrop-filter: var(--card-backdrop, blur(14px));
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* wi-k (was wi-j1's :has() rule in Panel.module.css): on a card too narrow for the title and the meta side by side
+   (Stage progress at its 3-column minimum: "3 projects" ran past the card's edge), the meta wraps onto its own line under
+   the title. flex-wrap moves only a meta that would not fit, so a header that fits is unchanged (no shift at wider
+   widths). */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin-bottom: 14px;
+}
+
+/* A header that only just fits must not wrap: a meta's settings or refresh icon has a -6 px margin, and it may reach into
+   the card's padding by those few pixels (Weather's place name on Markets at 1101 px is 7 px over). The title gives the
+   line break 8 px of slack, so such a meta stays on the title's line, inside the header (the gap reads as at least 4 px
+   only in that tight band; with space-between the meta keeps to the right edge). */
+.title {
+  margin: 0;
+  margin-inline-end: -8px;
+  white-space: nowrap;
+  font-size: var(--fs-panel);
+  font-weight: var(--fw-medium);
+}
+
+/* min-width: 0 lets the box shrink on a line of its own, but its content keeps its width: a meta wider than the whole
+   card still runs past the edge (an ellipsis applies only where the content itself clips, which the Panel's does not). */
+.meta {
+  min-width: 0;
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+
+/* The part below the header, when the grid fixes the card's height: it keeps the column layout the card had (a body may take
+   the spare height) and scrolls inside, so the header stays. Overflow clips, so the body reaches out to the card's side
+   edges (and 4 px up and down: a focus ring reaches 4 px out) and pads itself back: a chart label that hangs into the card's padding, or a focus ring at
+   the edge, still shows, and the scrollbar sits at the card's edge. */
+.body {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  overflow-y: auto;
+  margin: -4px calc(-1 * var(--pad-card-x));
+  padding: 4px var(--pad-card-x);
+  scrollbar-width: thin;
+  scrollbar-color: var(--track) transparent;
+}
+
+/* wi-k: a body that scrolls with nothing focusable in it is a tab stop (Card.tsx). The app's focus ring, drawn inside the
+   body's box: the body reaches the card's side edges, so a ring outside it would sit on the card's border. */
+.body:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: calc(-1 * var(--focus-offset));
+}

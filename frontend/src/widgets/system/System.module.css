@@ -1,0 +1,53 @@
+.root {
+  display: grid;
+  gap: 18px;
+}
+
+.rings {
+  display: flex;
+  justify-content: space-around;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ring {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+
+.ring-label {
+  font: inherit;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.help {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: help;
+  border-radius: var(--radius-chip);
+}
+
+.rate {
+  display: grid;
+  gap: 6px;
+}
+
+.rate-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: var(--fs-secondary);
+}
+
+.rate-label {
+  color: var(--muted);
+}
+
+.rate-value {
+  font: inherit;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+}

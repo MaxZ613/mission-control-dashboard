@@ -1,0 +1,196 @@
+.projects,
+.suites,
+.ids {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.projects {
+  display: grid;
+  gap: 16px;
+}
+
+.project {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.projectName {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  overflow-wrap: anywhere;
+}
+
+.suites {
+  display: grid;
+  gap: 8px;
+}
+
+.suite {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: var(--fs-secondary);
+}
+
+.dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--green);
+}
+
+.dot[data-tone="red"] {
+  background: var(--red);
+}
+
+.dot[data-tone="amber"] {
+  background: var(--amber);
+}
+
+.dot[data-tone="running"] {
+  background: var(--accent);
+}
+
+.dot[data-tone="running"][data-animate="on"] {
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot[data-tone="running"][data-animate="on"] {
+    animation: none;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.suiteName {
+  flex: none;
+  width: 72px;
+  font-weight: var(--fw-medium);
+}
+
+.counts {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.duration,
+.ago {
+  flex: none;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* "5m 12s · 12 min ago": the two times read as two values, not one */
+.duration + .ago::before {
+  content: "·";
+  margin-right: 8px;
+}
+
+.extras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-left: 16px;
+  font-size: var(--fs-meta);
+}
+
+.muted {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.empty {
+  display: grid;
+  gap: 4px;
+  font-size: var(--fs-secondary);
+}
+
+.empty p {
+  margin: 0;
+}
+
+/* wi-f (R-F5): "Not set up" under the name, the same on both cards (Stages.module.css .unset): body size, semibold */
+.unset {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+
+.empty code {
+  font-family: var(--font-mono);
+}
+
+.flakyWrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.chip {
+  font: inherit;
+  font-weight: var(--fw-medium);
+  color: color-mix(in srgb, var(--amber) 55%, var(--text));
+  background: color-mix(in srgb, var(--amber) 16%, transparent);
+  border: 0;
+  border-radius: var(--radius-chip);
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: color-mix(in srgb, var(--amber) 26%, transparent);
+}
+
+.chip:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 5;
+  min-width: 240px;
+  max-width: min(420px, 80vw);
+  max-height: 200px;
+  overflow: auto;
+  padding: 8px 10px;
+  /* --card is a faint tint (see-through in dark mode): laid over the page colour it is solid */
+  background: linear-gradient(var(--card), var(--card)), var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+  box-shadow: var(--shadow);
+}
+
+.ids {
+  display: grid;
+  gap: 4px;
+  font-size: var(--fs-meta);
+  overflow-wrap: anywhere;
+}

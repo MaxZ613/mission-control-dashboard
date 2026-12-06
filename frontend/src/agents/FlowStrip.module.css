@@ -1,0 +1,115 @@
+/* B6b: the pipeline flow strip. Tokens only. */
+
+.section {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.section h3 {
+  margin: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+}
+
+/* the strip's own side-scroll box: the page never scrolls sideways */
+.scroll {
+  overflow-x: auto;
+  min-width: 0;
+  max-width: 100%;
+  padding-bottom: 4px;
+  border-radius: var(--radius-chip);
+}
+
+.scroll:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.strip {
+  list-style: none;
+  margin: 0;
+  padding: 2px;
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  width: max-content;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.arrow {
+  color: var(--muted);
+}
+
+.card {
+  display: grid;
+  gap: 2px;
+  min-width: 120px;
+  max-width: 180px;
+  padding: 6px 10px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-secondary);
+  text-align: left;
+}
+
+button.card {
+  cursor: pointer;
+}
+
+button.card:hover {
+  background: var(--hover);
+}
+
+button.card:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.card[data-current] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.card[aria-disabled="true"] {
+  color: var(--muted);
+}
+
+.ghost {
+  border-style: dashed;
+  color: var(--muted);
+}
+
+.name {
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-body);
+}
+
+.facts {
+  display: flex;
+  gap: 8px;
+  color: var(--muted);
+}
+
+.verdict {
+  color: var(--text);
+}
+
+.claim {
+  color: var(--muted);
+}
+
+/* the board's "still loading" hint while the live answer catches up */
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}

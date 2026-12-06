@@ -1,0 +1,20 @@
+/* The button and its short note on one line; the note wraps under it on a narrow card. */
+.block {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin-top: 4px;
+}
+
+/* A smaller pill than the shared Button (a hint's fix, not the card's main action); the 44 px target stays. */
+.button {
+  font-size: var(--fs-secondary);
+  padding: 4px 12px;
+  gap: 6px;
+}
+
+.note {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}

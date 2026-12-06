@@ -1,0 +1,12 @@
+{
+  "id": "stage-end-checks",
+  "kind": "script",
+  "title": "Stage-end checks",
+  "about": "Installs the frontend packages offline, then runs pytest, pnpm verify and pnpm e2e in a new worktree at the commit the review passed.",
+  "commands": [
+    {"name": "install", "argv": ["pnpm", "install", "--frozen-lockfile", "--offline", "--store-dir", "{pnpm_store}", "--package-import-method=copy"], "cwd": "frontend", "timeout_s": 300},
+    {"name": "pytest", "check": "pytest", "argv": ["python", "-m", "pytest", "-q"], "cwd": ".", "timeout_s": 3000},
+    {"name": "verify", "check": "verify", "argv": ["pnpm", "verify"], "cwd": "frontend", "timeout_s": 900},
+    {"name": "e2e", "check": "e2e", "argv": ["pnpm", "e2e"], "cwd": "frontend", "timeout_s": 2400}
+  ]
+}

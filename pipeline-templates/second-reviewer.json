@@ -1,0 +1,31 @@
+{
+  "id": "second-reviewer",
+  "title": "Second reviewer",
+  "prompt": "You are a fresh second reviewer. The step's brief is {brief_path}: the launcher copied it, as it was at {diff_base}, to {review_brief} at the top of this worktree; judge the change against that copy. the implementer's launch was {implementer_launch} (fix round {fix_round}). The change under review is {diff_base} .. {snapshot}: the launcher wrote that diff to review-diff.patch at the top of this worktree, which is checked out at {snapshot}. Read the patch, the brief copy and the files it touches. You may not edit any file.\nWrite your findings to review-report.md: each with an id (H1, M1, L1 ...), a severity (high, medium or low), the file, and what to change; under 600 words.\nThen write review-verdict.json: a JSON object with exactly two keys, \"verdict\" (one of \"pass\", \"changes\" or \"fail\") and \"findings\" (an object with exactly the keys \"high\", \"medium\" and \"low\", each a whole number from 0 to 999), and nothing else. Use pass only when nothing high or medium is left. Then stop.",
+  "permission_mode": "dontAsk",
+  "models": [
+    "opus",
+    "sonnet"
+  ],
+  "allowed_tools": [
+    "Read",
+    "Glob",
+    "Grep",
+    "Write(review-verdict.json)",
+    "Write(review-report.md)"
+  ],
+  "disallowed_tools": [
+    "Bash",
+    "PowerShell",
+    "WebFetch",
+    "WebSearch",
+    "Task",
+    "Agent",
+    "Read(~/.claude/**)",
+    "Read(//**/MissionControl/app-secret)",
+    "Read(//**/MissionControl/ingest-token)",
+    "Read(//**/MissionControl/**/*.key)"
+  ],
+  "max_turns": 60,
+  "report_path": "review-report.md"
+}

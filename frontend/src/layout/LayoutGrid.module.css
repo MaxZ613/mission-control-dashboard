@@ -1,0 +1,132 @@
+/* The grid's own CSS (react-grid-layout positions the cards with inline styles; its stylesheet is not imported). */
+
+.grid {
+  position: relative;
+  min-width: 0;
+}
+
+.grid :global(.react-grid-layout) {
+  position: relative;
+}
+
+/* A card sits in a block of cells. No glide on the first paint: only once the grid has settled, and never under reduced
+   motion (the global rule in index.css already shortens it to nothing; this keeps the intent explicit). */
+.cell {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.grid {
+  /* How cards glide when they make room, settle after a drop or follow a resize (user, 2026-11-15: 150 ms ease felt too
+     snappy). A longer ease-out starts quickly and slows gently into place. */
+  --grid-glide: 340ms;
+  --grid-glide-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.grid[data-settled="true"] .cell {
+  transition-property: transform, width, height;
+  transition-duration: var(--grid-glide);
+  transition-timing-function: var(--grid-glide-ease);
+}
+
+/* A card being dragged or resized follows the pointer exactly (this must beat the settled rule). Don't add a trailing
+   transition here: react-grid-layout computes the drop from where the dragged card is drawn, so a lag shifts the drop. */
+.grid[data-settled="true"] .cell:global(.react-draggable-dragging),
+.grid[data-settled="true"] .cell:global(.resizing),
+.cell:global(.react-draggable-dragging),
+.cell:global(.resizing) {
+  transition: none;
+  z-index: 3;
+  /* Keep the moving card cheap to draw (user, 2026-11-15: the held card stuttered while the placeholder glided): its own
+     compositor layer, no frosted-glass blur to recompute each frame, and a solid page-colour backing instead (the card's
+     translucent fill would otherwise show the cards underneath). */
+  will-change: transform;
+  --card-backdrop: none;
+  background: var(--bg);
+  border-radius: var(--radius-card);
+}
+
+/* Where a dragged card would land (edit mode, G2): the accent, softly. */
+.grid :global(.react-grid-placeholder) {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border: 1px dashed var(--accent);
+  border-radius: var(--radius-card);
+  box-sizing: border-box;
+  z-index: 2;
+  user-select: none;
+  /* The landing spot glides from cell to cell instead of jumping (a little quicker than the cards, so it leads). */
+  transition-property: transform, width, height;
+  transition-duration: 300ms;
+  transition-timing-function: var(--grid-glide-ease);
+}
+
+.grid[data-animate="false"] :global(.react-grid-placeholder) {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grid :global(.react-grid-placeholder) {
+    transition: none;
+  }
+}
+
+/* The resize corner (edit mode, G2). Read-only grids render none: the handle is hidden here and shown by edit mode. */
+.cell > :global(.react-resizable-handle) {
+  display: none;
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  width: 20px;
+  height: 20px;
+  cursor: se-resize;
+}
+
+.cell > :global(.react-resizable-handle)::after {
+  content: "";
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  border-bottom-right-radius: 3px;
+}
+
+.grid[data-editing="true"] .cell > :global(.react-resizable-handle) {
+  display: block;
+}
+
+/* Edit mode: a quiet dashed outline marks each card as movable. */
+.grid[data-editing="true"] .cell {
+  outline: 1px dashed color-mix(in srgb, var(--accent) 45%, transparent);
+  outline-offset: 0;
+  border-radius: var(--radius-card);
+}
+
+.grid[data-editing="true"] .cell:global(.react-draggable-dragging) {
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.3);
+}
+
+/* A card the picker just added: a ring for 1.5 s (set by the grid). Not with reduced motion or Animations off. */
+.grid[data-animate="true"] .cell[data-fresh="true"] {
+  box-shadow: 0 0 0 2px var(--accent);
+  border-radius: var(--radius-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grid[data-animate] .cell[data-fresh="true"] {
+    box-shadow: none;
+  }
+}
+
+/* The Animations setting off, and reduced motion: cards jump to their place. */
+.grid[data-animate="false"] .cell {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grid[data-settled="true"] .cell {
+    transition: none;
+  }
+}

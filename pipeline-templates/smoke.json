@@ -1,0 +1,13 @@
+{
+  "id": "smoke",
+  "title": "Smoke test",
+  "prompt": "This is a launcher smoke test. Create exactly one new file named mc-smoke-{launch}.txt in the current folder (the top of this git worktree). Its whole content is one line: smoke ok {launch} {base}\nDo not read, change or run anything else. When the file is written, stop.",
+  "permission_mode": "acceptEdits",
+  "models": ["haiku"],
+  "allowed_tools": ["Write(mc-smoke-*.txt)"],
+  "disallowed_tools": ["Bash", "PowerShell", "WebFetch", "WebSearch", "Task", "Agent", "Read(~/.claude/**)",
+                       "Read(//**/MissionControl/app-secret)", "Read(//**/MissionControl/ingest-token)",
+                       "Read(//**/MissionControl/**/*.key)"],
+  "max_turns": 3,
+  "report_path": "mc-smoke-{launch}.txt"
+}

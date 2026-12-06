@@ -1,0 +1,670 @@
+/* The app shell (mockup Shell.dc.html / Main.dc.html). Breakpoints are in theme/tokens.ts: 1100 and 720. */
+
+/* --titlebar-h is the custom title bar's height, or 0 where there is none (a browser, or fullscreen). */
+.app {
+  --titlebar-h: 0px;
+}
+
+.app[data-titlebar="on"] {
+  --titlebar-h: 36px;
+}
+
+/* In the Tauri window the page scrolls below the title bar, so the scrollbar never runs up behind the window buttons. */
+/* The document itself never scrolls there, so it must not reserve a scrollbar gutter as well (index.css does that for the
+   browser build): two gutters left an empty strip right of the real scrollbar (user, 2026-11-15). */
+:global(html):has(.app-window) {
+  scrollbar-gutter: auto;
+  overflow: hidden;
+}
+
+.app-window {
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.scroller {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable; /* as the page's own: the grid's width must not change when the scrollbar comes */
+  outline: none; /* focused on start so the keyboard scrolls it; it is not a control */
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  min-height: calc(100vh - var(--titlebar-h));
+}
+
+/* ---------- title bar (Tauri only) ---------- */
+
+.titlebar {
+  flex: none;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  height: var(--titlebar-h);
+  background: var(--side);
+  border-bottom: 1px solid var(--card-border);
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.titlebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  padding: 0 12px;
+  font-size: var(--fs-secondary);
+  font-weight: var(--fw-medium);
+  color: var(--muted);
+}
+
+/* Children are not drag regions themselves; they let the press through to the brand, which is. */
+.titlebar-brand > * {
+  pointer-events: none;
+}
+
+.titlebar-controls {
+  display: flex;
+}
+
+.wc {
+  all: unset;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 100%;
+  color: var(--text);
+  cursor: default;
+}
+
+.wc:hover {
+  background: var(--hover);
+}
+
+.wc:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.wc-close:hover {
+  background: var(--close-hover);
+  color: var(--close-hover-text);
+}
+
+/* ---------- sidebar ---------- */
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: calc(100vh - var(--titlebar-h));
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 22px 14px;
+  background: var(--side);
+  border-right: 1px solid var(--card-border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 6px;
+}
+
+.brand-name {
+  font-size: 16px;
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.group {
+  margin: 0 0 6px;
+  padding: 0 12px;
+  font-size: var(--fs-meta);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.nav-label {
+  flex: 1;
+}
+
+.stage-chip {
+  margin-left: auto;
+}
+
+/* Settings → Agents data: a wipe that failed. */
+.agents-problem {
+  margin: 0;
+  color: var(--red);
+  font-size: var(--fs-secondary);
+}
+
+/* The Agents entry's "needs attention" count: the amber "needs you" colour (SS), not the accent. The class is doubled to
+   win over the Chip's own colours whatever order the two stylesheets load in. The text is the token pulled toward --text,
+   so it keeps 4.5:1 on its own tint in both themes (as the Chip's green and red tones do). */
+.nav-badge.nav-badge {
+  margin-left: auto;
+  color: color-mix(in srgb, var(--amber) 70%, var(--text));
+  background: color-mix(in srgb, var(--amber) 16%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* SS: the Agents entry's "your turn" dot (an agent has finished and nothing needs you): lavender, no number. The colour is
+   local to the sidebar (no theme token for it yet); pulled a little toward --text so it reads in both themes. */
+.turn-dot {
+  --turn: #7f77dd;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  margin-right: 4px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--turn) 88%, var(--text));
+}
+
+.bottom {
+  margin-top: auto;
+}
+
+/* ---------- main column ---------- */
+
+.main {
+  min-width: 0;
+}
+
+/* The content fills the space beside the sidebar up to --page-max (2400px, user 2026-11-14), then is centred. */
+.page {
+  padding: var(--page-pad);
+  max-width: calc(var(--page-max) + 2 * var(--page-pad));
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  margin-bottom: 28px;
+}
+
+.heading {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+
+.hint {
+  margin: 4px 0 0;
+  font-size: var(--fs-body);
+  color: var(--muted);
+}
+
+.clockbox {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.clock {
+  font-size: var(--fs-clock);
+  font-weight: var(--fw-medium);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.date {
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.conn {
+  white-space: nowrap;
+}
+
+.privacy-btn {
+  white-space: nowrap;
+}
+
+.grid-wrap {
+  min-width: 0;
+}
+
+/* ---------- banner ---------- */
+
+.banner {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px var(--page-pad);
+  background: color-mix(in srgb, var(--red) 14%, var(--bg));
+  border-bottom: 1px solid var(--red);
+  color: var(--text);
+  font-size: var(--fs-body);
+}
+
+.banner svg {
+  flex: none;
+  color: var(--red);
+}
+
+.banner-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.banner-text span {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+/* ---------- settings ---------- */
+
+.settings-grid {
+  display: grid;
+  gap: var(--gap);
+  max-width: 760px;
+}
+
+.settings-card {
+  height: auto;
+}
+
+/* s4-ui: Settings tabs on the left (a dropdown above the panel below 768 px) */
+.settings-tabs {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 760px);
+  gap: var(--gap);
+  align-items: start;
+}
+
+.settings-tablist {
+  position: sticky;
+  top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.settings-tab {
+  font: inherit;
+  font-size: var(--fs-body);
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-nav);
+  padding: 10px 12px;
+  min-height: var(--target);
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
+
+.settings-tab:hover,
+.settings-tab[aria-selected="true"] {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.settings-tab[aria-selected="true"] {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.settings-tab:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.settings-pick {
+  display: grid;
+  gap: 6px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.settings-pick select {
+  font: inherit;
+  font-size: var(--fs-body);
+  color: var(--text);
+  /* wi-h1: the see-through token over a solid ground, so the open list never draws its frame over white */
+  background: linear-gradient(var(--card), var(--card)) var(--select-ground);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  padding: 10px 12px;
+  min-height: var(--target);
+  max-width: 100%;
+}
+
+.settings-pick select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.settings-panel {
+  display: grid;
+  gap: var(--gap);
+  min-width: 0;
+}
+
+.settings-panel[hidden] {
+  display: none;
+}
+
+.settings-panel:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: var(--radius-card);
+}
+
+@media (max-width: 767px) {
+  .settings-tabs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.row-note {
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.sources {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.source {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 112px;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--card-border);
+}
+
+.interval {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+/* ---------- phone top bar and its menu ---------- */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--side);
+  border-bottom: 1px solid var(--card-border);
+}
+
+.menu {
+  min-width: 200px;
+  padding: 6px;
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-nav);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  color: var(--text);
+  z-index: 10;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--target);
+  padding: 0 12px;
+  border-radius: var(--radius-seg);
+  font-size: var(--fs-body);
+  cursor: pointer;
+  outline: none;
+}
+
+.menu-item[data-highlighted] {
+  background: var(--hover);
+}
+
+.menu-item[data-active="true"] {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.menu-item[data-disabled] {
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.menu-item:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.menu-sep {
+  height: 1px;
+  margin: 6px 4px;
+  background: var(--card-border);
+}
+
+/* ---------- breakpoints ---------- */
+
+@media (max-width: 1100px) {
+  .shell {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+
+  .main {
+    --page-pad: 24px;
+  }
+
+  .sidebar {
+    padding: 22px 10px;
+    align-items: stretch;
+  }
+
+  .brand {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .brand-name,
+  .group,
+  .stage-chip {
+    display: none;
+  }
+
+  /* The label stays for assistive tech and as the button's name; only its pixels go. */
+  .nav-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .nav :global(button),
+  .bottom :global(button) {
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* The top bar has the room the collapsed sidebar did not: the name comes back. */
+  .topbar .brand-name {
+    display: inline;
+  }
+
+  .main {
+    --page-pad: 16px;
+  }
+
+  .clockbox {
+    align-items: flex-start;
+  }
+
+  .banner {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .source {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .source > :last-child {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
+
+/* Settings → Agents data → Projects (A3b) */
+.projects {
+  display: grid;
+  gap: 6px;
+  padding: 8px 0;
+}
+
+.project-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.project-list > li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.project-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.project-actions {
+  display: flex;
+  gap: 6px;
+  flex: none;
+}
+
+/* A3c: the name (with a suggestion) over a quiet line; the folds for older and hidden projects */
+.project-main {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.project-main > .project-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.project-suggestion {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.project-suggestion > button {
+  font-style: normal;
+}
+
+.projects-heading:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-chip);
+}
+
+.project-fold {
+  display: grid;
+  gap: 4px;
+}
+
+.fold-toggle {
+  all: unset;
+  cursor: pointer;
+  justify-self: start;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.fold-toggle:hover {
+  color: var(--text);
+}
+
+.fold-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-chip);
+}
+
+.projects-body {
+  display: grid;
+  gap: 6px;
+}
+
+/* Two-line rows no longer fit the A3b 240px box (a row was cut in half); the folds keep the list short instead. */
+.projects-body .project-list {
+  max-height: none;
+  overflow-y: visible;
+  gap: 8px;
+}

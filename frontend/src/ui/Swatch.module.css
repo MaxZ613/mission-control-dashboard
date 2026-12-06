@@ -1,0 +1,37 @@
+.group {
+  display: inline-flex;
+  gap: 4px;
+}
+
+/* A 36px colour disc inside a 44px touch target: the padding is part of the button, the disc is its background. */
+.sw {
+  all: unset;
+  box-sizing: border-box;
+  width: var(--target);
+  height: var(--target);
+  padding: 4px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: var(--swatch-color);
+  background-clip: content-box;
+  background-origin: content-box;
+  position: relative;
+}
+
+.sw::after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  pointer-events: none;
+}
+
+.sw[data-state="on"]::after {
+  border-color: var(--text);
+}
+
+.sw:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}

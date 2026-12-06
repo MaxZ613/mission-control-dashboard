@@ -1,0 +1,181 @@
+/* B6b: the run tree. Tokens only. */
+
+.tree,
+.group {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tree > .item + .item {
+  border-top: 1px solid var(--card-border);
+  padding-top: 4px;
+  margin-top: 4px;
+}
+
+/* thin connector lines: one rail per level, a short tick into each row */
+.group {
+  margin-left: 10px;
+  padding-left: 10px;
+  border-left: 1px solid var(--card-border);
+}
+
+.group > .item > .row {
+  position: relative;
+}
+
+.group > .item > .row::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  width: 8px;
+  border-top: 1px solid var(--card-border);
+}
+
+.item {
+  min-width: 0;
+  border-radius: var(--radius-chip);
+}
+
+.item:focus-visible {
+  outline: none;
+}
+
+.item:focus-visible > .row {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  border-radius: var(--radius-chip);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 20px auto minmax(0, 1fr) auto auto auto auto auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: var(--fs-body);
+  min-width: 0;
+}
+
+/* the count of a closed family sits before the pill; without it the grid keeps its columns */
+.row:not(:has(.count)) {
+  grid-template-columns: 20px auto minmax(0, 1fr) auto auto auto auto;
+}
+
+.toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-chip);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.toggle:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+/* the status cells (pill, time, tokens) take the row's own columns on a wide row */
+.meta {
+  display: contents;
+}
+
+/* the pill and, on a closed family, what still works inside it: one cell, so the grid keeps its columns */
+.status {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  min-width: 0;
+}
+
+/* s4-tree-busy: smaller than the pill, the same dot colours; the words carry the meaning. An outlined tag (the user,
+   2026-11-22): one unit beside the parent's filled pill, which stays the stronger mark */
+.busy {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+  white-space: nowrap;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  padding: 2px 8px;
+}
+
+.busyPart {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  --dot: var(--muted);
+}
+
+.busyPart[data-tone="ok"] {
+  --dot: var(--green);
+}
+
+.busyPart[data-tone="warn"] {
+  --dot: var(--amber);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--dot);
+  flex: none;
+}
+
+.leaf {
+  width: 20px;
+}
+
+.who {
+  min-width: 0;
+}
+
+/* an ended (or stale) run kept for its live family: its names in the muted colour (never opacity: contrast holds) */
+.item[data-dimmed] > .row .who > span {
+  color: var(--muted);
+}
+
+.note,
+.count {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* a narrow row: the names keep the width, the status cells go to a second line under them */
+@media (max-width: 520px) {
+  .row,
+  .row:not(:has(.count)) {
+    grid-template-columns: 20px auto minmax(0, 1fr) auto;
+    column-gap: 6px;
+    row-gap: 2px;
+  }
+
+  .meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    grid-column: 3 / -1;
+    grid-row: 2;
+    min-width: 0;
+  }
+
+  .tokens,
+  .count {
+    display: none;
+  }
+}

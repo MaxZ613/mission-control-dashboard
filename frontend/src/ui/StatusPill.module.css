@@ -1,0 +1,29 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-meta);
+  color: var(--text);
+  background: var(--track);
+  border-radius: var(--radius-toggle);
+  padding: 4px 10px;
+  --dot: var(--muted);
+}
+
+.pill[data-tone="ok"] {
+  --dot: var(--green);
+}
+.pill[data-tone="warn"] {
+  --dot: var(--amber);
+}
+.pill[data-tone="bad"] {
+  --dot: var(--red);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dot);
+  flex: none;
+}

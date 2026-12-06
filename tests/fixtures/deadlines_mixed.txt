@@ -1,0 +1,17 @@
+# Synthetic fixture: invented tasks only, never real data
+Write Alpha Report | Alpha | 2026-11-10 09:00 | 2026-11-14 17:00
+Beta Review | Beta | 2026-11-12 00:00 | 2026-11-12 18:00
+  Gamma Pending  |  Gamma  | 2026-11-13 09:00 | 2026-11-13 10:00 |
+Delta Done | Delta | 2026-11-11 09:00 | 2026-11-12 12:30 | done
+Epsilon Grace | Eps | 2026-11-12 08:00 | 2026-11-12 11:30
+Zeta Expired | Zeta | 2026-11-10 08:00 | 2026-11-12 10:30
+Eta Invalid | Eta | 2026-11-12 09:00 | 2026-11-12 09:00
+Theta Date Only | Theta | 2026-11-12 | 2026-11-15
+Too | Few | Fields
+Bad Date | Bad | not-a-date | 2026-11-12 18:00
+
+# a comment
+Iota Extra | Iota | 2026-11-11 10:00:00 | 2026-11-12 20:00:00 | TRUE | ignored extra
+Tie One | T1 | 2026-11-11 10:00 | 2026-11-13 10:00
+Tie Two | T2 | 2026-11-11 10:00 | 2026-11-13 10:00
+Beta Review | Beta | 2026-11-12 00:00 | 2026-11-12 18:00

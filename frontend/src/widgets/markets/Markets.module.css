@@ -1,0 +1,120 @@
+/* Fills the card; the ticker rows share its height equally, so a tall card gets air between rows, not an empty tail. */
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.list,
+.missing {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.row {
+  display: grid;
+  /* The symbol always keeps its own width and the price its own; the sparkline takes what is left (user, 2026-11-15: in a
+     narrow card the line used to slide over the symbol). */
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, 1.6fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--card-border);
+}
+
+.row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* The sparkline takes the room between the name and the price: it measures its column (useWidth) and draws to fit, so
+   it never covers the symbol. Not clipped: the hover card opens beyond the line. */
+.line {
+  min-width: 0;
+  height: 32px;
+  line-height: 0;
+}
+
+.id {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+}
+
+.symbol {
+  font: inherit;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  color: var(--text);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: help;
+  border-radius: var(--radius-chip);
+}
+
+.values {
+  display: grid;
+  justify-items: end;
+  gap: 4px;
+}
+
+.price {
+  font-size: var(--fs-price);
+  font-weight: var(--fw-medium);
+  color: var(--text);
+}
+
+.change {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.missing {
+  gap: 4px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.empty {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-body);
+}
+
+.list {
+  flex: 1;
+  grid-auto-rows: 1fr;
+}
+
+/* The line's hover card: price, change from the first point, time. */
+.tipPrice {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+}
+
+.tipChange {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+}
+
+.tipTime {
+  color: var(--muted);
+}
+
+/* "Not tracked" and "Waiting for data": small notes under the rows, in the muted text colour. */
+.note {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}

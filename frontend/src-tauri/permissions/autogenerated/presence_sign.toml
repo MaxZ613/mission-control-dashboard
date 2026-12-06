@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-presence-sign"
+description = "Enables the presence_sign command without any pre-configured scope."
+commands.allow = ["presence_sign"]
+
+[[permission]]
+identifier = "deny-presence-sign"
+description = "Denies the presence_sign command without any pre-configured scope."
+commands.deny = ["presence_sign"]

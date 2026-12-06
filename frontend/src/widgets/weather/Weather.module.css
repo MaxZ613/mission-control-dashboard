@@ -1,0 +1,57 @@
+/* Fills the card and centres its content: a short card beside a tall one has even space above and below. */
+.root {
+  flex: 1;
+  display: grid;
+  align-content: center;
+  gap: 16px;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.temp {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.temp-value {
+  font-size: var(--fs-big);
+  font-weight: var(--fw-medium);
+}
+
+.temp-unit {
+  font-size: 24px;
+  color: var(--muted);
+  margin-left: 2px;
+}
+
+.condition {
+  margin: 6px 0 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+  border-top: 1px solid var(--card-border);
+  padding-top: 12px;
+}
+
+.source {
+  color: var(--muted);
+}
+
+/* A card whose place has no reading (not tracked, or still being fetched): one muted line. */
+.note {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}

@@ -1,0 +1,78 @@
+/* B4: the attention card's three sections (the rows themselves use agents-status/Agents.module.css). */
+
+.section + .section {
+  margin-top: 8px;
+}
+
+.heading {
+  margin: 0 0 2px;
+  font-size: var(--fs-secondary);
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+/* a "your turn" row: icon, names, time, its controls (Seen and Open in Claude; no pill: the heading says it) */
+.withAction {
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+}
+
+/* a "needs you" or "may be stuck" row: icon, names, pill, time, Open in Claude (B5 follow-up). `li` outranks the shared
+   row rule's narrow-screen `.run.attention`, which would otherwise drop it to four columns */
+.section li.withOpen {
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+}
+
+/* 5.2 RW: on a narrow card (a phone, a small grid cell) a five-column row has no room: the pill ("Needs approval")
+   overflowed its column and sat under "Snooze", and the names shrank to nothing. There, the row takes two lines: the
+   names beside the icon, then the pill, the time and the controls under the names, wrapping onto a further line rather
+   than overlapping when even that line is too narrow. On a wide card the group is not a box at all (display: contents):
+   its three parts are the row's own columns, as before. */
+.narrowable {
+  container: attention / inline-size;
+}
+
+.facts {
+  display: contents;
+}
+
+@container attention (max-width: 480px) {
+  .section li.withOpen {
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: 4px;
+  }
+
+  .section li.withOpen > :first-child {
+    grid-row: 1 / span 2;
+    align-self: start;
+  }
+
+  .section li.withOpen > .facts {
+    grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+    min-width: 0;
+  }
+
+  /* the controls keep to the right edge, on whichever line they land */
+  .section li.withOpen > .facts > :last-child {
+    margin-left: auto;
+  }
+}
+
+/* (5.3 E2b) also Seen on a failed row, a .withOpen row: the same small button as Snooze beside it */
+.withAction .seen,
+.withOpen .seen {
+  padding: 2px 10px;
+  min-height: 0;
+  line-height: 1.4;
+  font-size: var(--fs-secondary);
+}
+
+.problem {
+  margin: 4px 0 0;
+  font-size: var(--fs-secondary);
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}

@@ -1,0 +1,31 @@
+/* B1: Settings → Security. Tokens only. */
+
+.note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: var(--fs-secondary);
+}
+
+.warning {
+  margin: 8px 0 0;
+  font-size: var(--fs-secondary);
+}
+
+.fingerprint {
+  word-break: break-all;
+  font-size: var(--fs-secondary);
+}
+
+.alerts {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: var(--fs-secondary);
+}
+
+.alert-time {
+  color: var(--muted);
+  margin-left: 8px;
+}

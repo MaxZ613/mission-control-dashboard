@@ -1,0 +1,45 @@
+[package]
+name = "mission-control"
+version = "0.1.0"
+description = "Mission Control dashboard"
+edition = "2021"
+publish = false
+
+[lib]
+name = "mission_control_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+tauri-plugin-window-state = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hmac = "0.12"
+sha2 = "0.10"
+tauri-plugin-notification = "2"
+
+[target.'cfg(windows)'.dependencies]
+tauri-plugin-single-instance = "2"
+windows-sys = { version = "0.61.2", features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_System_JobObjects",
+  "Win32_System_Threading",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_Registry",
+  "Win32_UI_WindowsAndMessaging", # B1: bring the Hello dialog to the front (FindWindowW + SetForegroundWindow)
+  "Win32_UI_Shell", # s4-open-link: AssocQueryStringW finds a packaged app's claude: handler
+] }
+# B1 (P1, approved 2026-11-18): Windows Hello keys (KeyCredentialManager). Already in Cargo.lock through Tauri; these
+# features only, nothing new downloaded.
+windows = { version = "=0.62.2", features = [
+  "Security_Credentials",
+  "Security_Cryptography",
+  "Security_Cryptography_Core",
+  "Storage_Streams",
+  "Foundation",
+] }

@@ -1,0 +1,43 @@
+[
+  {
+    "icaoId": "KBOS",
+    "receiptTime": "2026-11-13T02:58:11.877Z",
+    "obsTime": 1794538440,
+    "reportTime": "2026-11-13T03:00:00.000Z",
+    "temp": 8.3,
+    "dewp": 6.1,
+    "wdir": 70,
+    "wspd": 16,
+    "wgst": 26,
+    "visib": "10+",
+    "altim": 1000.1,
+    "slp": 1000,
+    "qcField": 4,
+    "wxString": "-RA",
+    "presTend": -2,
+    "precip": 0.02,
+    "pcp3hr": 0.02,
+    "metarType": "METAR",
+    "rawOb": "METAR KBOS 130254Z 07016G26KT 10SM -RA SCT031 BKN038 OVC060 08/06 A2953 RMK AO2 PK WND 08033/0211 SLP000 P0002 60002 T00830061 58020",
+    "lat": 42.3606,
+    "lon": -71.0097,
+    "elev": 4,
+    "name": "Boston/Logan Intl, MA, US",
+    "cover": "OVC",
+    "clouds": [
+      {
+        "cover": "SCT",
+        "base": 3100
+      },
+      {
+        "cover": "BKN",
+        "base": 3800
+      },
+      {
+        "cover": "OVC",
+        "base": 6000
+      }
+    ],
+    "fltCat": "VFR"
+  }
+]

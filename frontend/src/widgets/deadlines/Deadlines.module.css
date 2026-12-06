@@ -1,0 +1,235 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.task {
+  display: grid;
+  gap: 6px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+}
+
+.dot[data-tone="amber"] {
+  background: var(--amber);
+}
+
+.dot[data-tone="red"] {
+  background: var(--red);
+}
+
+.dot[data-tone="muted"] {
+  background: var(--muted);
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--fs-body);
+  overflow-wrap: anywhere;
+}
+
+.alias {
+  color: var(--muted);
+  margin-left: 6px;
+  font-size: var(--fs-secondary);
+}
+
+.times {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.left {
+  white-space: nowrap;
+}
+
+.left[data-tone="red"] {
+  color: var(--red);
+}
+
+.left[data-tone="muted-red"] {
+  color: color-mix(in srgb, var(--red) 65%, var(--muted));
+}
+
+.note {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.times > :first-child {
+  white-space: nowrap;
+}
+
+.times > :last-child {
+  text-align: right;
+}
+
+/* "Mark complete": a small check at the end of the title line (24px, the WCAG 2.2 minimum), no taller than the text. */
+.check {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin: -4px 0;
+  padding: 0;
+  color: var(--muted);
+  background: none;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+  cursor: pointer;
+}
+
+.check:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+.check:focus-visible,
+.undo:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* The Undo bar and the error note live in a status region at the end of the card, so a screen reader hears them. */
+.notice:empty {
+  display: none;
+}
+
+.notice {
+  margin-top: 14px;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  font-size: var(--fs-secondary);
+  color: var(--text);
+  background: var(--hover);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-chip);
+}
+
+.barText {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+  color: var(--muted);
+}
+
+.barName {
+  min-width: 0;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.undo {
+  flex: none;
+  font: inherit;
+  font-size: var(--fs-secondary);
+  font-weight: var(--fw-medium);
+  color: var(--chip-text);
+  background: none;
+  border: 0;
+  padding: 2px 6px;
+  border-radius: var(--radius-chip);
+  cursor: pointer;
+}
+
+.undo:hover {
+  text-decoration: underline;
+}
+
+.error {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--red);
+}
+
+/* wi-b: the card body's footer with "Add deadline", and a row's "More actions" menu. The pill is drawn 32px high so the
+   Overview's six demo tasks still fit the card at its default size (grid.spec); an invisible strip above it makes its
+   target the full 44px (WCAG 2.5.5). The strip goes up only (into the footer's padding and the last bar's edge, where
+   nothing can be clicked): below, it would make the body scroll. */
+.footer {
+  margin-top: auto;
+  padding-top: 9px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.footer .add {
+  position: relative;
+  min-height: 32px;
+  padding: 4px 14px;
+  font-size: var(--fs-secondary);
+}
+
+.footer .add::before {
+  content: "";
+  position: absolute;
+  inset: -12px 0 0;
+}
+
+.footer .add:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.menu {
+  min-width: 160px;
+  padding: 6px;
+  background: var(--bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-nav);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  color: var(--text);
+  z-index: 60;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-seg);
+  font-size: var(--fs-body);
+  cursor: pointer;
+  outline: none;
+}
+
+.menuItem[data-highlighted] {
+  background: var(--hover);
+}
+
+.danger {
+  color: color-mix(in srgb, var(--red) 70%, var(--text));
+}
+
+.check[data-state="open"] {
+  color: var(--text);
+  background: var(--hover);
+}

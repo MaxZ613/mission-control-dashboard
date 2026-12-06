@@ -1,0 +1,381 @@
+"""Stage 5.2 TQ: one heavy test run at a time on this PC (docs/briefs/s5-2-tq-mp-dev-speed.md).
+
+Builders and the planner used to start full suites, `pnpm verify`, Playwright passes and mutation sets side by side; each
+then ran 2-4x slower and load-only failures appeared. Now a heavy run takes the one slot first and waits when it is
+taken. The slot is shared by the main checkout and every worktree of the repo: it lives in `<git common dir>/mc-test-queue/`.
+
+  * Heavy: a pytest run of scope "suite" (no test file, node id or -k) or with `-n` above 2; `pnpm verify`; a Playwright
+    run of anything but one spec file; a `tools/mutation_check.py` run (the whole run holds the slot, its own per-mutant
+    pytest runs inherit it). Light runs (a focused pytest, `-n 1` or `-n 2`, one spec) never wait and never take the slot.
+  * The slot is `slot.json`: {"pid", "created", "started", "label"} of its holder. A short OS-held lock on `guard.lock`
+    (msvcrt / fcntl, freed by the OS when its owner dies) makes the check-and-take one step. A holder that is gone
+    (no such pid, or the pid now belongs to a younger process) no longer holds the slot, so a killed run never blocks.
+  * Waiting: one line at once ("waiting for another heavy test run (pid N, started HH:MM)"), then one a minute. No FIFO:
+    the waiters poll every POLL_S and the first to see a free slot takes it (a run waits at most a few polls longer than
+    its turn; with a few runs on one PC that is simpler and as good).
+  * Inheritance: the holder puts its pid in MC_TEST_QUEUE_SLOT. A process that finds that pid is the live holder never
+    waits and never takes anything, so test runs started by tests, mutation_check's per-mutant runs and xdist workers
+    cannot deadlock on their parent.
+  * MC_TEST_QUEUE=0 skips the queue for one command (an emergency escape: no slot, no waiting).
+  * The holder is the process that asked (pytest, mutation_check, or for Node the Playwright / pnpm-verify process,
+    through this file's command line); its end frees the slot, and release() frees it earlier.
+
+Command line (what the Node side calls): `python tools/test_queue.py acquire --owner-pid N [--label TEXT]` blocks until
+the slot is N's (waiting lines on stderr); `release --owner-pid N`; `status`.
+
+Stdlib only (psutil is used for process start times when it is there, as tests/children.py already does), plus pytest
+itself for the plugin hook at the bottom (loaded from tests/conftest.py).
+"""
+
+from __future__ import annotations
+
+import argparse
+import contextlib
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import pytest
+
+ENV_OFF = "MC_TEST_QUEUE"  # "0": skip the queue
+ENV_SLOT = "MC_TEST_QUEUE_SLOT"  # the live holder's pid, inherited by everything it starts
+ENV_PRIORITY = "MC_TEST_PRIORITY"  # "normal": keep the process priority as it is
+ENV_DIR = "MC_TEST_QUEUE_DIR"  # tests: a folder to use instead of the git common dir's
+DIR_NAME = "mc-test-queue"
+SLOT_FILE = "slot.json"
+GUARD_FILE = "guard.lock"
+POLL_S = 0.5
+ANNOUNCE_EVERY_S = 60.0
+GUARD_WAIT_S = 20.0  # the guard is held for a few file operations: past this something is wrong, so go on without it
+CREATED_SLACK_S = 2.0  # a pid's start time may differ this much from the recorded one and still be the same process
+GIT_TIMEOUT_S = 10.0
+REPLACE_TRIES, REPLACE_PAUSE_S = 50, 0.02
+HEAVY_WORKERS_ABOVE = 2  # -n above this is heavy
+SCOPE_SUITE = "suite"
+TEST_FILE_EXT = (".py",)  # a positional argument ending so names a test file (the record plugin's rule)
+
+
+# --- where the slot lives ---------------------------------------------------------------------------------------------
+
+def queue_dir(start: Path | None = None, env=None) -> Path:
+    """MC_TEST_QUEUE_DIR if set; else `<git common dir>/mc-test-queue` (shared by every worktree); else `<start>/.mc/`."""
+    env = os.environ if env is None else env
+    override = env.get(ENV_DIR)
+    if override:
+        return Path(override)
+    start = Path(start) if start else Path.cwd()
+    try:
+        done = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=start,
+                              capture_output=True, text=True, timeout=GIT_TIMEOUT_S)
+        text = done.stdout.strip() if done.returncode == 0 else ""
+    except (OSError, subprocess.SubprocessError):
+        text = ""
+    if text and Path(text).is_dir():
+        return Path(text) / DIR_NAME
+    return start / ".mc" / DIR_NAME
+
+
+# --- is a process alive ---------------------------------------------------------------------------------------------
+
+def process_created(pid: int) -> float | None:
+    """The process's start time (epoch seconds), or None when it cannot be told (psutil missing or the pid gone)."""
+    try:
+        import psutil
+
+        return float(psutil.Process(pid).create_time())
+    except Exception:  # noqa: BLE001 - no psutil, or no such process
+        return None
+
+
+def pid_alive(pid: int) -> bool:
+    try:
+        import psutil
+
+        return bool(psutil.pid_exists(pid)) and psutil.Process(pid).status() != psutil.STATUS_ZOMBIE
+    except ImportError:
+        pass
+    except psutil.AccessDenied:  # alive, only not ours to look at (an elevated holder): its slot is not up for taking
+        return True
+    except Exception:  # noqa: BLE001 - gone between the two calls
+        return False
+    if os.name == "nt":
+        import ctypes
+
+        handle = ctypes.windll.kernel32.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not handle:
+            return False
+        code = ctypes.c_ulong()
+        ok = ctypes.windll.kernel32.GetExitCodeProcess(handle, ctypes.byref(code))
+        ctypes.windll.kernel32.CloseHandle(handle)
+        return bool(ok) and code.value == 259  # STILL_ACTIVE
+    try:
+        os.kill(pid, 0)
+        return True
+    except OSError:
+        return False
+
+
+def holder_alive(info: dict) -> bool:
+    """Whether the recorded holder still exists as the same process (its pid is not reused by a younger one)."""
+    pid = info.get("pid")
+    if not isinstance(pid, int) or pid <= 0 or not pid_alive(pid):
+        return False
+    recorded, now = info.get("created"), process_created(pid)
+    if isinstance(recorded, (int, float)) and now is not None and abs(now - recorded) > CREATED_SLACK_S:
+        return False
+    return True
+
+
+# --- the guard: a short OS lock around check-and-take ---------------------------------------------------------------
+
+@contextlib.contextmanager
+def guard(directory: Path):
+    directory.mkdir(parents=True, exist_ok=True)
+    handle = open(directory / GUARD_FILE, "a+b")
+    locked = False
+    try:
+        deadline = time.monotonic() + GUARD_WAIT_S
+        while True:
+            try:
+                if os.name == "nt":
+                    import msvcrt
+
+                    handle.seek(0)
+                    msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+                else:
+                    import fcntl
+
+                    fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                locked = True
+                break
+            except OSError:
+                if time.monotonic() > deadline:
+                    break
+                time.sleep(0.02)
+        yield
+    finally:
+        if locked:
+            try:
+                if os.name == "nt":
+                    import msvcrt
+
+                    handle.seek(0)
+                    msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+                else:
+                    import fcntl
+
+                    fcntl.flock(handle.fileno(), fcntl.LOCK_UN)
+            except OSError:
+                pass
+        handle.close()
+
+
+def read_slot(directory: Path) -> dict | None:
+    try:
+        data = json.loads((directory / SLOT_FILE).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def try_take(directory: Path, pid: int, label: str) -> dict | None:
+    """One step: take the slot for `pid` if it is free (or its holder is gone). Returns the live holder's record when
+    taken by another, None when taken now."""
+    with guard(directory):
+        current = read_slot(directory)
+        if current is not None and current.get("pid") != pid and holder_alive(current):
+            return current
+        record = {"pid": pid, "created": process_created(pid), "started": time.time(), "label": label[:80]}
+        tmp = directory / f"{SLOT_FILE}.{os.getpid()}.tmp"
+        tmp.write_text(json.dumps(record), encoding="utf-8")
+        for attempt in range(REPLACE_TRIES):  # Windows refuses the replace while a reader (inherited(), status) has it open
+            try:
+                os.replace(tmp, directory / SLOT_FILE)
+                break
+            except PermissionError:
+                if attempt == REPLACE_TRIES - 1:
+                    raise
+                time.sleep(REPLACE_PAUSE_S)
+        return None
+
+
+def release_slot(directory: Path, pid: int) -> None:
+    """Free the slot if `pid` holds it (never somebody else's)."""
+    try:
+        with guard(directory):
+            current = read_slot(directory)
+            if current is not None and current.get("pid") == pid:
+                (directory / SLOT_FILE).unlink(missing_ok=True)
+    except OSError:
+        pass
+
+
+# --- lower priority: the user's own apps always go first ----------------------------------------------------------
+
+POSIX_NICE = 5
+
+
+def lower_priority(env=None) -> bool:
+    """Put this process at "below normal" priority (Windows: BELOW_NORMAL_PRIORITY_CLASS; elsewhere nice +5). Every process
+    it starts (xdist workers, test-started runs, Playwright and Vitest workers, browsers) inherits it. Skipped when
+    MC_TEST_PRIORITY=normal. Returns whether it changed anything; never fails a run."""
+    env = os.environ if env is None else env
+    if env.get(ENV_PRIORITY) == "normal":
+        return False
+    try:
+        import psutil
+
+        me = psutil.Process()
+        if os.name == "nt":
+            if me.nice() == psutil.BELOW_NORMAL_PRIORITY_CLASS:
+                return False
+            me.nice(psutil.BELOW_NORMAL_PRIORITY_CLASS)
+        else:
+            if me.nice() >= POSIX_NICE:
+                return False
+            me.nice(POSIX_NICE)
+        return True
+    except Exception:  # noqa: BLE001 - a priority is a courtesy, never a reason to stop a test run
+        return False
+
+
+# --- the public step ------------------------------------------------------------------------------------------------
+
+def inherited(env, directory: Path) -> bool:
+    """Whether the environment says a live holder (this process's ancestor) already has the slot."""
+    text = env.get(ENV_SLOT)
+    if not text or not text.isdigit():
+        return False
+    current = read_slot(directory)
+    return current is not None and current.get("pid") == int(text) and holder_alive(current)
+
+
+def say_stderr(line: str) -> None:
+    print(line, file=sys.stderr, flush=True)
+
+
+def acquire(label: str, *, owner_pid: int | None = None, start: Path | None = None, env=None, say=say_stderr,
+            poll_s: float = POLL_S, announce_every_s: float = ANNOUNCE_EVERY_S, clock=time.monotonic, sleep=time.sleep):
+    """Take the heavy-run slot for `owner_pid` (default: this process), waiting while another live run holds it.
+
+    Returns a Slot (call .release(); the end of the process frees it too), or None when nothing was taken: the queue is
+    off (MC_TEST_QUEUE=0) or the slot is inherited from a live parent. On a take, MC_TEST_QUEUE_SLOT is set in os.environ
+    when `env` is os.environ (the default), so every child inherits it."""
+    real_env = env is None
+    env = os.environ if env is None else env
+    if env.get(ENV_OFF) == "0":
+        return None
+    directory = queue_dir(start, env)
+    if inherited(env, directory):
+        return None
+    pid = os.getpid() if owner_pid is None else owner_pid
+    last_said = None
+    while True:
+        other = try_take(directory, pid, label)
+        if other is None:
+            break
+        now = clock()
+        if last_said is None or now - last_said >= announce_every_s:
+            began = time.strftime("%H:%M", time.localtime(other.get("started", time.time())))
+            say(f"waiting for another heavy test run (pid {other.get('pid')}, started {began})")
+            last_said = now
+        sleep(poll_s)
+    set_dir = False
+    if real_env:
+        os.environ[ENV_SLOT] = str(pid)
+        if ENV_DIR not in os.environ:  # a child in another folder (mutation_check's scratch copy) must find this queue
+            os.environ[ENV_DIR] = str(directory)
+            set_dir = True
+    return Slot(directory, pid, set_dir)
+
+
+class Slot:
+    def __init__(self, directory: Path, pid: int, set_dir: bool = False):
+        self.directory, self.pid, self.set_dir = directory, pid, set_dir
+
+    def release(self) -> None:
+        release_slot(self.directory, self.pid)
+        if os.environ.get(ENV_SLOT) == str(self.pid):
+            del os.environ[ENV_SLOT]
+        if self.set_dir:
+            os.environ.pop(ENV_DIR, None)
+
+
+# --- the pytest side ----------------------------------------------------------------------------------------------
+
+def is_heavy_pytest(args, keyword, workers) -> bool:
+    """A suite-scope run (no test file or node id among the arguments, no -k) or one with more than 2 workers."""
+    if workers is not None:
+        text = str(workers).strip().lower()
+        if text.isdigit():
+            if int(text) > HEAVY_WORKERS_ABOVE:
+                return True
+        elif text not in ("", "0", "no"):  # "auto", "logical": as many as the cores
+            return True
+    if isinstance(keyword, str) and keyword.strip():
+        return False
+    for arg in args or ():
+        text = str(arg)
+        if "::" in text or text.lower().endswith(TEST_FILE_EXT):
+            return False
+    return True
+
+
+def pytest_configure(config) -> None:
+    """Early in the controller (never an xdist worker, never --collect-only): a heavy run waits here, before the record's
+    start line and the progress file, so the wait is not counted as test time and the ring is not frozen by it."""
+    lower_priority()  # every pytest run, light or heavy, and so its workers and children
+    if hasattr(config, "workerinput") or getattr(config.option, "collectonly", False):
+        return
+    if any(getattr(config.option, name, False) for name in ("help", "showfixtures", "markers")):  # prints and exits
+        return
+    if not is_heavy_pytest(getattr(config, "args", ()), getattr(config.option, "keyword", ""),
+                           getattr(config.option, "numprocesses", None)):
+        return
+    capman = config.pluginmanager.getplugin("capturemanager")
+
+    def say(line: str) -> None:
+        if capman is not None:
+            with capman.global_and_fixture_disabled():
+                say_stderr(line)
+        else:
+            say_stderr(line)
+
+    slot = acquire("pytest", start=config.rootpath, say=say)
+    if slot is not None:
+        config.add_cleanup(slot.release)
+
+
+pytest_configure = pytest.hookimpl(tryfirst=True)(pytest_configure)
+
+
+# --- the command line (the Node side) -------------------------------------------------------------------------------
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    sub = parser.add_subparsers(dest="command", required=True)
+    for name in ("acquire", "release"):
+        p = sub.add_parser(name)
+        p.add_argument("--owner-pid", type=int, required=True, help="the process that holds the slot (its end frees it)")
+        p.add_argument("--label", default="", help="what is running (shown nowhere private)")
+    sub.add_parser("status")
+    args = parser.parse_args(argv)
+    if args.command == "status":
+        directory = queue_dir()
+        current = read_slot(directory)
+        print("free" if current is None or not holder_alive(current) else f"held by pid {current['pid']} ({current.get('label', '')})")
+        return 0
+    if args.command == "acquire":
+        # the caller sets MC_TEST_QUEUE_SLOT itself (this process ends at once): the env is passed so none is set here
+        slot = acquire(args.label, owner_pid=args.owner_pid, env=dict(os.environ))
+        print("taken" if slot is not None else "skipped")  # skipped: the queue is off, or a live parent holds the slot
+        return 0
+    release_slot(queue_dir(), args.owner_pid)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

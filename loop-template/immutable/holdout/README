@@ -1,0 +1,8 @@
+Unseen items (the holdout). Sealed: the most recent items, never copied into data/.
+
+The proposer never sees this folder: its work folder is a sparse checkout without immutable/, and its permission rules
+deny reading any immutable/ folder and the loop repo's .git. Each candidate is scored here once, only after it beat its
+parent on the check items, and every look is counted.
+
+Changing anything in immutable/ changes the grader's hash, so the dashboard refuses to run it until a new pin is
+approved with Windows Hello.

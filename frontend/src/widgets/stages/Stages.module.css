@@ -1,0 +1,175 @@
+/* One block per project; on a wide card (Focus: 12 columns) they sit side by side. */
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  /* wi-g: min() keeps a single column no wider than a narrow card (a fixed 240 px pushed it out sideways) */
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: 14px 24px;
+}
+
+.project {
+  min-width: 0;
+  display: grid;
+  /* (review R1) the one track never grows to its content's min width: a masked bar (up to 40ch) or a long chip */
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  align-content: start;
+}
+
+/* (R-G1) the name anchors each entry: semibold, above the medium stage line */
+.name {
+  margin: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+/* wi-g: one step above the step text, not a display size; words in the UI font, numbers mono (.mono parts). At most two
+   lines, then an ellipsis; the full line is in the tooltip. */
+.stage {
+  margin: 0;
+  font-size: var(--fs-price);
+  font-weight: var(--fw-medium); /* (R-G1) a weight below the name */
+  line-height: 1.3;
+  color: var(--text);
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+/* From semi up a word part (.words) holds a redaction bar of up to 40ch: kept a little under the line's width, so the
+   sub-stage's bar fits beside the " · " on the second line instead of being clamped away as "·…". */
+.words > span {
+  max-width: calc(100% - 2ch);
+}
+
+/* (review R5) the sub-stage after the " · ", a weight lighter than the stage */
+.sub {
+  font-weight: var(--fw-regular);
+}
+
+/* wi-f (R-F5): "Not set up" under the name, the same on both cards (Tests.module.css .unset): body size, semibold */
+.unset {
+  margin: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+
+/* wi-g: the step takes the room and is clamped to two lines; the state chip sits at the end of its first line, outside
+   the clamp, so a long step never hides it. (review R4) When the step would get less than about 14 characters beside the
+   chip, the chip wraps below it instead of squeezing the step to a word per line. */
+.stepLine {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  font-size: var(--fs-body);
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.step {
+  flex: 1 1 14ch;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+/* The state chip: the token pulled toward --text keeps 4.5:1 on its own tint in both themes (as the shared Chip). */
+/* (wi-g) one line: a known state is a single short word; free text is cut with an ellipsis, never past the entry. */
+.state {
+  flex: none;
+  max-width: 100%;
+  box-sizing: border-box; /* the padding counts inside the 100% */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-medium);
+  border-radius: var(--radius-chip);
+  padding: 2px 8px;
+  color: color-mix(in srgb, var(--muted) 70%, var(--text));
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
+}
+
+.state[data-tone="accent"] {
+  color: var(--chip-text);
+  background: var(--chip);
+}
+
+.state[data-tone="amber"] {
+  color: color-mix(in srgb, var(--amber) 60%, var(--text));
+  background: color-mix(in srgb, var(--amber) 16%, transparent);
+}
+
+.state[data-tone="green"] {
+  color: color-mix(in srgb, var(--green) 65%, var(--text));
+  background: color-mix(in srgb, var(--green) 14%, transparent);
+}
+
+.state[data-tone="red"] {
+  color: color-mix(in srgb, var(--red) 65%, var(--text));
+  background: color-mix(in srgb, var(--red) 14%, transparent);
+}
+
+.meta {
+  margin: 2px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.strip {
+  display: inline-flex;
+  flex-wrap: wrap; /* wi-g: on a very narrow card the three dots wrap instead of running past the edge */
+  gap: 0 8px;
+}
+
+.dotItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+  box-sizing: border-box;
+}
+
+.dot[data-done="true"] {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.empty {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--muted);
+}
+
+/* wi-j1: a broken case's hint of the fix, or what is wrong with progress.md beside the briefs: secondary size, muted */
+.fileNote {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}

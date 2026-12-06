@@ -1,0 +1,8 @@
+{
+ "by": "robotresearcher",
+ "id": 50488606,
+ "parent": 50487185,
+ "text": "There\u2019s a repeated theme here that I don\u2019t understand. For example:<p>&gt; (3) That&#x27;s where I decided to build a harder test, where each task takes its start from one demonstration and its goal from another<p>&gt; (4)  I also built an interactive demo where I could place the block anywhere and pick any goal. [but]\nThe goals in the harder test are frames from expert demonstrations<p>Why lean so hard on the demonstration examples? Surely the actual task here is to move between any two arbitrary poses.<p>So if the demonstration set is statistically strange in any way, you keep banging into that. And even if you get great results, you still haven\u2019t shown that it generalizes to the generic system. And the one thing you know 100% about a physical robot system is that you will never encounter exactly the same situation twice.<p>Is there actually a reason to pick examples from the demonstrations instead of arbitrary examples?",
+ "time": 1794598596,
+ "type": "comment"
+}

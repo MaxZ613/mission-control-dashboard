@@ -1,0 +1,258 @@
+/* C1b: saved jobs (the list, the form, the run detail's result). Tokens only. */
+
+.list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.legend {
+  padding: 0;
+  margin-bottom: 6px;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.option {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  padding: 8px 10px;
+  min-height: var(--target);
+  box-sizing: border-box;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  cursor: pointer;
+}
+
+.option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--hover);
+}
+
+.option:has(input:focus-visible) {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.option input {
+  margin: 3px 0 0;
+  accent-color: var(--accent);
+}
+
+.optionText {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.optionTitle {
+  margin: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  color: var(--text);
+}
+
+.hint {
+  margin: 0;
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.picked {
+  display: grid;
+  gap: 2px;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.filled,
+.filledProblem {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--text);
+  min-height: var(--target);
+  display: flex;
+  align-items: center;
+}
+
+.filledProblem {
+  color: var(--amber);
+}
+
+/* wi-h1: the stepper is one grouped control (− field +, one shared border) with quiet −10 / +10 text buttons beside it */
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  justify-self: start;
+  max-width: 100%;
+}
+
+.stepGroup {
+  display: inline-flex;
+  align-items: stretch;
+  height: var(--target);
+  box-sizing: border-box;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-toggle);
+  background: var(--hover);
+}
+
+.stepButton {
+  font: inherit;
+  font-size: var(--fs-body);
+  line-height: 1;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  width: var(--target);
+  padding: 0;
+  cursor: pointer;
+}
+
+.stepButton:first-child {
+  border-radius: var(--radius-toggle) 0 0 var(--radius-toggle);
+}
+
+.stepButton:last-child {
+  border-radius: 0 var(--radius-toggle) var(--radius-toggle) 0;
+}
+
+.stepButton:hover:not(:disabled, [aria-disabled="true"]) {
+  background: var(--hover);
+}
+
+.stepValue {
+  font: inherit;
+  font-family: var(--font-mono);
+  font-size: var(--fs-body);
+  color: var(--text);
+  background: transparent;
+  width: 6ch;
+  padding: 0 4px;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+  border: 0;
+  border-inline: 1px solid var(--card-border);
+  border-radius: 0;
+}
+
+/* inside the group the focus ring is drawn inset, so the shared border isn't covered */
+.stepButton:focus-visible,
+.stepValue:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+}
+
+/* the secondary ten-at-a-time steps: smaller and quieter, still a full-height target */
+.stepTen {
+  font: inherit;
+  font-family: var(--font-mono);
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-toggle);
+  min-height: var(--target);
+  min-width: var(--target);
+  padding: 0 6px;
+  cursor: pointer;
+}
+
+.stepTen:hover:not(:disabled, [aria-disabled="true"]) {
+  color: var(--text);
+  background: var(--hover);
+}
+
+.stepTen:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* (only while the control is enabled: a disabled stepper is dimmed once, as a whole, never twice at a bound) */
+.stepper:not([data-disabled]) .stepButton[aria-disabled="true"],
+.stepper:not([data-disabled]) .stepTen[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* the whole control disabled (a launch request's values): inert, and it looks it */
+.stepper[data-disabled] {
+  opacity: 0.5;
+}
+
+.stepper[data-disabled] button,
+.stepper[data-disabled] input {
+  cursor: not-allowed;
+}
+
+.readOnly {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.readOnly > div {
+  min-width: 0;
+}
+
+.readOnly dt {
+  font-size: var(--fs-secondary);
+  color: var(--muted);
+}
+
+.readOnly dd {
+  margin: 0;
+  font-size: var(--fs-body);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.notes {
+  display: grid;
+  gap: 4px;
+}
+
+.notes p {
+  margin: 0;
+}
+
+.result {
+  display: grid;
+  gap: 6px;
+  padding: 8px 0;
+}
+
+.resultLine {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: var(--fs-body);
+}
+
+.headButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* raw labels (e.g. every_answer_verified_and_under_budget) wrap inside their cell instead of running into the next */
+.numbers > div,
+.numbers dt,
+.numbers dd {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
